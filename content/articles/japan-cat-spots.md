@@ -29,7 +29,7 @@ draft: true
 
 <span class="todo">【船票和班次會變動，出發前去網地島ライン官網查最新的，再補在這裡。】</span>
 
-<div class="photo"><b>放照片</b>田代島的貓或貓神社</div>
+<figure class="photo-real"><img src="/img/photo-tashirojima.jpg" alt="田代島港口的歡迎門，柱子上有貓的圖案" loading="lazy"><figcaption>田代島港口的歡迎門——下船第一眼，就知道自己來到貓島。照片：ブルーノ・プラス／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tashiro.island.port.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 青島（愛媛）
 
@@ -41,7 +41,7 @@ draft: true
 
 <span class="todo">【船班時間和票價出發前再確認一次，補在這裡。】</span>
 
-<div class="photo"><b>放照片</b>青島港口的貓</div>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島餵食時間，幾十隻貓聚集在巷子裡" loading="lazy"><figcaption>青島的餵食時間，島上的貓幾乎全員到齊。照片：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 豪德寺（東京）
 
@@ -51,7 +51,7 @@ draft: true
 
 <span class="todo">【參拜時間和招財貓價格可能會變，去之前查一下，或寫你去的時候看到的。】</span>
 
-<div class="photo"><b>放照片</b>一整排招財貓</div>
+<figure class="photo-real"><img src="/img/photo-gotokuji.jpg" alt="豪德寺裡成排的招財貓" loading="lazy"><figcaption>豪德寺裡信眾奉納的招財貓，排滿了一整面架子。照片：John Gillespie／<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2015-10-20_Maneki_neko_in_Gotokuji_02.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放 KKday 的日本行程、交通票券連結 -->
 

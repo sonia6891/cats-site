@@ -13,6 +13,8 @@ draft: true
 
 這篇是我們 [全球貓咪夢幻景點總整理](/world-cat-destinations/) 的深度篇，專門留給這座貓之城。
 
+<figure class="photo-real"><img src="/img/photo-istanbul.jpg" alt="伊斯坦堡的橘貓躺在石台上，背景是清真寺" loading="lazy"><figcaption>伊斯坦堡的橘貓，背景是海峽邊的清真寺。照片：Jakub Hałun／<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_near_Kabata%C5%9F_in_Istanbul,_20260605_1734_1298.jpg">Wikimedia Commons</a></figcaption></figure>
+
 ## 為什麼伊斯坦堡這麼多貓？
 
 伊斯坦堡橫跨歐亞兩洲，幾百年來是港口與貿易城市。船帶來貨物，也帶來貓——貓幫忙守倉庫、抓老鼠，久而久之成為城市生活的一部分。當地文化與宗教傳統也鼓勵善待動物：許多居民認為照顧街貓是日常善行，社區餵食、放水碗、在店門口留一個紙箱貓窩，都是再普通不過的畫面。
@@ -28,6 +30,8 @@ draft: true
 ### 2. 亞洲岸卡德柯伊（Kadıköy）：市場與咖啡廳
 
 搭渡輪到亞洲岸的卡德柯伊，市場、唱片行、二手書店與咖啡廳密度高，貓也多。這裡生活感強、遊客相對少，很適合排一個下午：逛市場、喝土耳其茶、看貓在書店書堆旁睡覺。街區裡還有知名的貓雕像，紀念一隻曾紅遍網路的街貓——貓在這裡，是會被城市記住的居民。
+
+<figure class="photo-real"><img src="/img/photo-istanbul-kadikoy.jpg" alt="卡德柯伊的草地上，兩隻橘貓面對面" loading="lazy"><figcaption>亞洲岸卡德柯伊，兩隻橘貓在草地上碰頭。照片：Matti Blume／<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats,_Kadikoey,_Istanbul_(P1100168).jpg">Wikimedia Commons</a></figcaption></figure>
 
 ### 3. 渡輪與碼頭：看海的貓
 

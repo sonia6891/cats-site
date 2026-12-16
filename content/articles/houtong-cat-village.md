@@ -11,7 +11,7 @@ draft: true
 
 猴硐以前是挖煤礦的小鎮，礦業沒落之後，留下來的貓越來越多，後來就變成大家說的「貓村」。現在不只台灣人，很多外國觀光客也會專程來看貓。
 
-<div class="photo wide"><b>放照片</b>貓村裡的貓，越多張越好</div>
+<figure class="photo-real"><img src="/img/photo-houtong-calico.jpg" alt="猴硐貓村的三花貓坐在石階上" loading="lazy"><figcaption>猴硐貓村的三花貓，坐在老宿舍區的石階上。照片：4300streetcar／<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Calico_cat_at_Houtong_Cat_Village_February_2026_02.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 怎麼去
 
