@@ -415,3 +415,4 @@ main section { margin-bottom: 38px; }
   .sparks { display: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+.finder-head .cat-icon { width: 56px; height: 56px; position: relative; z-index: 1; }
