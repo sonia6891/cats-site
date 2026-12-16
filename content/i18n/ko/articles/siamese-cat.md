@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 샴고양이 편이에요.
 
-<div class="photo wide"><b>放照片</b>暹羅貓的藍眼睛和深色臉</div>
+<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="파란 눈과 짙은 얼굴의 샴 고양이" loading="lazy"></figure>
 
 ## 샴고양이는 어떻게 생겨났을까?
 
@@ -77,7 +77,7 @@ draft: true
 
 샴은 인기가 많아서 버려지는 아이도 적지 않고, 보호소나 임시 보호처에 샴이나 샴 피가 섞인 고양이가 자주 있어요. 포인트 컬러를 가진 [믹스묘](/ko/mixed-breed-cats/)도 많은데, 똑같이 말 많고 치대요. 꼭 분양받아야 한다면, 부모 고양이와 건강검진 기록을 보여 주는 합법적인 브리더를 찾으세요.
 
-<div class="photo"><b>放照片</b>暹羅貓跟人互動或「講話」的樣子</div>
+<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="소파의 사람에게 말 거는 샴 고양이" loading="lazy"></figure>
 
 ## 자주 묻는 질문
 

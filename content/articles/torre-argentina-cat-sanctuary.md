@@ -40,7 +40,7 @@ draft: true
 
 這裡也不是一路順利。2012 年，考古主管單位曾要求庇護所搬離遺跡，引起很大的反彈，據報導有超過三萬人連署支持留下。後來雙方妥協，庇護所留了下來。
 
-<div class="photo wide"><b>放照片</b>庇護所的樓梯入口，或在遺跡石柱上睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="在羅馬遺跡石柱上睡覺的貓" loading="lazy"></figure>
 
 ## 怎麼去、什麼時候去
 

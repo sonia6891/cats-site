@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のスフィンクス編です。
 
-<div class="photo wide"><b>放照片</b>無毛貓的大耳朵和皺皺的額頭</div>
+<figure class="illust wide"><img src="/img/ill-sphynx-cat-1.svg" alt="大きな耳とおでこのしわのスフィンクス" loading="lazy"></figure>
 
 ## スフィンクスはどうやって生まれたの？
 

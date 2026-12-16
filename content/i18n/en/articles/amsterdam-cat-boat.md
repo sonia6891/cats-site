@@ -12,7 +12,7 @@ Amsterdam's canals are lined with houseboats. Some are homes, some are cafés, a
 
 We gave it a short introduction in our [roundup of dream cat destinations around the world](/en/world-cat-destinations/). This post tells the whole story: a woman, a tree, a few boats, and how it keeps going to this day.
 
-<div class="photo wide"><b>放照片</b>貓船停在運河邊的樣子，或船艙裡睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="Cats on a canal houseboat" loading="lazy"></figure>
 
 ## It Started With a Mother Cat Under a Tree
 

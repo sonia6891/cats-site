@@ -12,7 +12,7 @@ A flat little face, big round eyes, an "I didn't do anything" expression, and a 
 
 This is the Exotic Shorthair post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>加菲貓扁扁的臉和大眼睛</div>
+<figure class="illust wide"><img src="/img/ill-exotic-shorthair-1.svg" alt="Flat-faced, round-eyed Exotic Shorthair" loading="lazy"></figure>
 
 ## Where Do Exotic Shorthairs Come From?
 

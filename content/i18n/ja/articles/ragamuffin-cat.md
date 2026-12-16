@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のラガマフィン編です。
 
-<div class="photo wide"><b>放照片</b>襤褸貓圓圓的大眼睛和蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="丸い大きな目のふわふわラガマフィン" loading="lazy"></figure>
 
 ## ラガマフィンはどうやって生まれたの？
 

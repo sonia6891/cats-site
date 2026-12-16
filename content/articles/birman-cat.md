@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的伯曼貓篇。
 
-<div class="photo wide"><b>放照片</b>伯曼貓的藍眼睛和白手套</div>
+<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="藍眼睛、戴白手套的伯曼貓" loading="lazy"></figure>
 
 ## 伯曼貓是怎麼來的？
 

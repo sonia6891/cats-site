@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的緬甸貓篇。
 
-<div class="photo wide"><b>放照片</b>深咖啡色緬甸貓的金黃色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-burmese-cat-1.svg" alt="金黃眼睛的深咖啡色緬甸貓" loading="lazy"></figure>
 
 ## 緬甸貓是怎麼來的？
 

@@ -12,7 +12,7 @@ draft: true
 
 Japan has quite a few places that are all about cats. This post rounds up three of the better-known ones. For some you need to catch a boat, and one you can reach right inside Tokyo.
 
-<div class="photo wide"><b>放照片</b>日本的貓或貓景點（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="Cat under a torii beside a lucky cat" loading="lazy"></figure>
 
 ## The Three Spots Side by Side
 

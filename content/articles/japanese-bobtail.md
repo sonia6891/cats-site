@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的日本短尾貓篇。
 
-<div class="photo wide"><b>放照片</b>三花日本短尾貓的短尾巴</div>
+<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="舉起前腳的三花短尾貓" loading="lazy"></figure>
 
 ## 日本短尾貓是怎麼來的？
 

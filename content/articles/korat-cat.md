@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的呵叻貓篇。
 
-<div class="photo wide"><b>放照片</b>呵叻貓的心形臉和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-korat-cat-1.svg" alt="心形臉、綠眼睛的銀藍呵叻貓" loading="lazy"></figure>
 
 ## 呵叻貓是怎麼來的？
 

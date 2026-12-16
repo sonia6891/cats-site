@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 아메리칸 컬 편이에요.
 
-<div class="photo wide"><b>放照片</b>美國捲耳貓往後捲的耳朵側面</div>
+<figure class="illust wide"><img src="/img/ill-american-curl-1.svg" alt="귀가 뒤로 말린 아메리칸 컬 옆모습" loading="lazy"></figure>
 
 ## 아메리칸 컬은 어떻게 생겨났을까?
 

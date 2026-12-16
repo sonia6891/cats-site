@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 먼치킨의 유래, 짧은 다리의 원리, 건강을 둘러싼 논란을 정리해서 직접 판단하실 수 있게 했어요. 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 먼치킨 편이에요.
 
-<div class="photo wide"><b>放照片</b>曼赤肯站起來的樣子</div>
+<figure class="illust wide"><img src="/img/ill-munchkin-cat-1.svg" alt="뒷발로 일어선 짧은 다리 먼치킨" loading="lazy"></figure>
 
 ## 먼치킨은 어떻게 생겨났을까?
 

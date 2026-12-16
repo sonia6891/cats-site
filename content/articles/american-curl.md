@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的美國捲耳貓篇。
 
-<div class="photo wide"><b>放照片</b>美國捲耳貓往後捲的耳朵側面</div>
+<figure class="illust wide"><img src="/img/ill-american-curl-1.svg" alt="捲耳貓側臉，耳朵往後捲" loading="lazy"></figure>
 
 ## 美國捲耳貓是怎麼來的？
 

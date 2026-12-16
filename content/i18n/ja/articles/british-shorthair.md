@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のブリティッシュショートヘア編です。
 
-<div class="photo wide"><b>放照片</b>英短圓圓的臉</div>
+<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="クッションに座る丸顔のブリティッシュ" loading="lazy"></figure>
 
 ## ブリティッシュショートヘアはどうやって生まれたの？
 

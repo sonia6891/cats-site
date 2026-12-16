@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 노르웨이 숲 고양이 편이에요.
 
-<div class="photo wide"><b>放照片</b>挪威森林貓蓬蓬的胸前毛和大尾巴</div>
+<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="가슴털 풍성한 노르웨이 숲 고양이" loading="lazy"></figure>
 
 ## 노르웨이 숲 고양이는 어떻게 생겨났을까?
 

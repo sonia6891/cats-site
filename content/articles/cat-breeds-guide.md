@@ -12,7 +12,7 @@ draft: true
 
 先說我們的立場：品種只是參考，**每隻貓的個性差很多**，而且最常見、最需要家的，其實是沒有品種的 [米克斯](/mixed-breed-cats/)。這部分我們放在最後好好聊。
 
-<div class="photo wide"><b>放照片</b>幾種不同品種的貓排在一起，或一張你喜歡的貓照片</div>
+<figure class="illust wide"><img src="/img/ill-cat-breeds-guide-1.svg" alt="六種不同品種的貓排排坐" loading="lazy"></figure>
 
 ## 15 種熱門品種一覽表
 
@@ -135,7 +135,7 @@ draft: true
 
 **如果真的想買品種貓**，請找合法登記、願意讓你看父母貓和健康檢查紀錄的繁殖者，不要因為便宜或「可以馬上帶走」就買來路不明的貓，也不要支持刻意放大外型特徵、讓貓痛苦的繁殖。
 
-<div class="photo"><b>放照片</b>收容所或中途的貓</div>
+<figure class="illust"><img src="/img/ill-cat-breeds-guide-2.svg" alt="收容所裡等待領養的貓咪" loading="lazy"></figure>
 
 不管選哪一隻，牠都會陪你 15 年左右甚至更久。選一隻適合你生活的貓，比選一個熱門品種重要得多。
 

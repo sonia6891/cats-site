@@ -12,7 +12,7 @@ draft: true
 
 [世界の猫スポットまとめ](/ja/world-cat-destinations/) でも少しだけ紹介しましたが、この記事ではその物語を最後までお話しします。ひとりの女性、1本の木、何艘かの船、そして今もどうやって続いているのか。
 
-<div class="photo wide"><b>放照片</b>貓船停在運河邊的樣子，或船艙裡睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="運河のボートでくつろぐ猫たち" loading="lazy"></figure>
 
 ## はじまりは木の下の母猫
 

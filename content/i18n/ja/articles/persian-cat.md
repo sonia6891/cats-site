@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のペルシャ猫編です。
 
-<div class="photo wide"><b>放照片</b>波斯貓蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="クッションでくつろぐふわふわのペルシャ" loading="lazy"></figure>
 
 ## ペルシャ猫はどうやって生まれたの？
 

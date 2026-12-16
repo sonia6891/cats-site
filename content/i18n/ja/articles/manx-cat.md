@@ -12,7 +12,7 @@ draft: true
 
 ただ、「しっぽがない」のは見た目だけの話ではなく、背骨の発達に影響する遺伝子によるものです。この記事では、かわいいところも、気をつけたいところも、どちらもきちんとお伝えします。この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のマンクス編です。
 
-<div class="photo wide"><b>放照片</b>曼島貓圓圓的屁股和後腿</div>
+<figure class="illust wide"><img src="/img/ill-manx-cat-1.svg" alt="しっぽのないマンクスの丸いおしり" loading="lazy"></figure>
 
 ## マンクスはどうやって生まれたの？
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 오리엔탈 숏헤어 편이에요.
 
-<div class="photo wide"><b>放照片</b>東方短毛貓的大耳朵和側臉</div>
+<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="큰 귀의 오리엔탈 숏헤어 옆모습" loading="lazy"></figure>
 
 ## 오리엔탈 숏헤어는 어떻게 생겨났을까?
 

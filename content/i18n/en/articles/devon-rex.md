@@ -12,7 +12,7 @@ Huge ears, big round eyes and a soft, wavy, curly coat: the Devon Rex is often d
 
 This is the Devon Rex post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>德文捲毛貓的大耳朵和大眼睛</div>
+<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="Big-eared, curly-coated Devon Rex" loading="lazy"></figure>
 
 ## Where Does the Devon Rex Come From?
 
@@ -37,7 +37,7 @@ Because they love people so much, the GCCF points out that Devons don't do well 
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<div class="photo"><b>放照片</b>德文捲毛貓身上波浪狀的捲毛</div>
+<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="Big-eared Devon Rex with wavy coat" loading="lazy"></figure>
 
 ## How to Care for a Devon Rex
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 버만 고양이 편이에요.
 
-<div class="photo wide"><b>放照片</b>伯曼貓的藍眼睛和白手套</div>
+<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="파란 눈에 흰 장갑을 낀 버먼" loading="lazy"></figure>
 
 ## 버만 고양이는 어떻게 생겨났을까?
 

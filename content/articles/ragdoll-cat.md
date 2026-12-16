@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的布偶貓篇。
 
-<div class="photo wide"><b>放照片</b>布偶貓的藍眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="藍眼睛的重點色布偶貓" loading="lazy"></figure>
 
 ## 布偶貓是怎麼來的？
 

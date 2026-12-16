@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 페르시안 편이에요.
 
-<div class="photo wide"><b>放照片</b>波斯貓蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="쿠션 위 복슬복슬한 페르시안" loading="lazy"></figure>
 
 ## 페르시안 고양이는 어떻게 생겨났을까?
 

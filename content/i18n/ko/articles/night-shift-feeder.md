@@ -12,7 +12,7 @@ keywords: 고양이 자동급식기 추천, 직장인 고양이, 야간근무 �
 
 남들과 생활 리듬이 반대여도 고양이는 충분히 잘 돌볼 수 있어요. 고양이는 원래 혼자서도 잘 지내요. 좀 번거로운 건 **밥 시간**이랑 **물 마시기**예요. 이 두 가지를 기계한테 맡기면 사람이 훨씬 편해져요.
 
-<div class="photo wide"><b>放照片</b>你下班回家時貓在門口等的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-1.svg" alt="새벽 현관에서 기다리는 치즈 고양이" loading="lazy"></figure>
 
 ## 먼저 생각해 보세요: 기계에 뭘 맡기고 싶은지
 
@@ -34,7 +34,7 @@ keywords: 고양이 자동급식기 추천, 직장인 고양이, 야간근무 �
 <li><b>앱이 필요한지</b><br>앱이 있으면 회사에서도 시간을 바꾸고 급식 기록을 볼 수 있어요. 앱이 없으면 설정은 좀 번거롭지만 인터넷이 끊길 걱정은 없어요.</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你家的餵食器</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-2.svg" alt="밤에 자동 급식기 옆 치즈 고양이" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動餵食器的連結 -->
 
@@ -44,7 +44,7 @@ keywords: 고양이 자동급식기 추천, 직장인 고양이, 야간근무 �
 
 자세한 내용은 따로 글을 썼어요. [세척하기 쉬운 고양이 정수기 고르는 법](/ko/cat-water-fountain/)
 
-<div class="photo"><b>放照片</b>貓在飲水機喝水</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="밤에 급수기에서 물 마시는 고양이" loading="lazy"></figure>
 
 ## 기계가 다 해 주지는 않아요
 
@@ -60,4 +60,4 @@ keywords: 고양이 자동급식기 추천, 직장인 고양이, 야간근무 �
 
 <span class="todo">【寫你們家實際的時間表，例如：幾點出第一餐、幾點出第二餐、下班回家先做什麼。這段最有參考價值。】</span>
 
-<div class="photo wide"><b>放照片</b>你下班回家後陪貓的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-4.svg" alt="야간 근무 후 무릎 위 고양이 쓰다듬기" loading="lazy"></figure>

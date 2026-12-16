@@ -12,7 +12,7 @@ A cream-colored body, a dark face and ears, blue eyes, and a mouth that never st
 
 This is the Siamese cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>暹羅貓的藍眼睛和深色臉</div>
+<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="Siamese with blue eyes and dark face" loading="lazy"></figure>
 
 ## Where Do Siamese Cats Come From?
 
@@ -77,7 +77,7 @@ Not such a good fit: people who are often out all day, people who like a very qu
 
 Siamese are very popular, and quite a few get abandoned too, so shelters and foster homes often have Siamese or cats with Siamese in them. Lots of [mixed-breed cats](/en/mixed-breed-cats/) have pointed coloring too, and they're just as chatty and clingy. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and their health check records.
 
-<div class="photo"><b>放照片</b>暹羅貓跟人互動或「講話」的樣子</div>
+<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="Siamese cat chatting with a person" loading="lazy"></figure>
 
 ## FAQ
 

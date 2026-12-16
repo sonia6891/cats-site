@@ -12,7 +12,7 @@ draft: true
 
 這篇想好好介紹這些「台灣貓」：常見的毛色是怎麼來的、哪些說法是真的、哪些只是傳說，最後是領養的實際建議。想看品種貓的可以回到 [熱門貓咪品種總整理](/cat-breeds-guide/)。
 
-<div class="photo wide"><b>放照片</b>巷子裡的米克斯，或你家米克斯的全身照</div>
+<figure class="illust wide"><img src="/img/ill-mixed-breed-cats-1.svg" alt="巷子裡的橘貓、三花和虎斑貓" loading="lazy"></figure>
 
 ## 米克斯是什麼？
 
@@ -61,7 +61,7 @@ draft: true
 
 全白的貓要特別注意聽力。白貓，尤其是兩隻眼睛都是藍色的白貓，天生耳聾的比例比較高。美國康乃爾大學貓健康中心引用的說法是：兩眼都是藍色的白貓，約八成會出現聽力問題。領養白貓時可以請獸醫檢查聽力，聽不到的貓一樣可以過得很好，只是要多用震動、手勢跟牠溝通，而且不適合放出門。
 
-<div class="photo"><b>放照片</b>不同毛色的米克斯，橘、三花、賓士各一張</div>
+<figure class="illust"><img src="/img/ill-mixed-breed-cats-2.svg" alt="橘貓、三花和賓士貓坐在長椅上" loading="lazy"></figure>
 
 ## 「毛色決定個性」是真的嗎？
 

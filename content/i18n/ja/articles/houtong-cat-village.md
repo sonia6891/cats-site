@@ -26,7 +26,7 @@ draft: true
 
 ## 猫村で見られるもの
 
-<div class="photo"><b>放照片</b>貓橋</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="猴硐の猫橋でくつろぐ猫たち" loading="lazy"></figure>
 
 - **猫橋**：駅から猫村へ渡る橋で、橋そのものがフォトスポットです。
 - **猫村の旧宿舎エリア**：昔、炭鉱で働く人たちが住んでいた宿舎です。今は路地にも階段にも、あちこちに猫がいます。
@@ -34,7 +34,7 @@ draft: true
 - **猫カフェ**：猫村の上のほうの路地に何軒かあって、歩き疲れたらひと休みできます。看板猫がいるお店もあります。
 - **猴硐炭鉱博物園区**：猫村が昔どんな場所だったのか知りたい人は、ついでに寄ってみてください。
 
-<div class="photo"><b>放照片</b>老宿舍區的巷子和貓</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="古い宿舎の路地にいる三毛猫" loading="lazy"></figure>
 
 ## 猫に会う前に知っておきたいこと
 

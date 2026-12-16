@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のデボンレックス編です。
 
-<div class="photo wide"><b>放照片</b>德文捲毛貓的大耳朵和大眼睛</div>
+<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="大きな耳と巻き毛のデボンレックス" loading="lazy"></figure>
 
 ## デボンレックスはどうやって生まれたの？
 
@@ -37,7 +37,7 @@ draft: true
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<div class="photo"><b>放照片</b>德文捲毛貓身上波浪狀的捲毛</div>
+<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="毛布で寝そべる巻き毛のデボンレックス" loading="lazy"></figure>
 
 ## デボンレックスの飼い方
 

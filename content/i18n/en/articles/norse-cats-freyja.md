@@ -12,7 +12,7 @@ A goddess sits in a chariot, and pulling it aren't horses but two big fluffy cat
 
 But open up the earliest written records, and there's surprisingly little about these two cats. We touched briefly on Freyja's cat chariot in [Cats in World Myths and Legends](/en/cats-in-world-myths/). In this post we'll dig a layer deeper: how many lines do the original sources actually give them? Were there really cats in the Vikings' world? And what's the story with the Norwegian "forest cat"?
 
-<div class="photo wide"><b>放照片</b>長毛大貓坐在雪地、森林或木屋窗邊（自家貓或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-norse-cats-freyja-1.svg" alt="Fluffy forest cat in snow by a cabin" loading="lazy"></figure>
 
 ## Freyja and Her Cats in the Original Sources — Only Three Mentions
 

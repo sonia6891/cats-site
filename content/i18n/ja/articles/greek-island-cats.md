@@ -12,7 +12,7 @@ draft: true
 
 [世界の猫スポットまとめ](/ja/world-cat-destinations/) では、サントリーニ島とイドラ島の見どころをすでに紹介しました。この記事では、もう一歩ふみこんでみます。きれいな写真の外側で、猫たちはふだんどんなふうに暮らしているのか。誰が世話をしているのか。旅人の私たちは、どうすれば本当に力になれるのか。
 
-<div class="photo wide"><b>放照片</b>希臘小島的貓，最好有藍白牆或港口</div>
+<figure class="illust wide"><img src="/img/ill-greek-island-cats-1.svg" alt="青と白の家と海辺にいる二匹の猫" loading="lazy"></figure>
 
 ## ギリシャの島にはなぜ猫が多いの？
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的塞爾凱克捲毛貓篇。
 
-<div class="photo wide"><b>放照片</b>塞爾凱克捲毛貓蓬蓬的捲毛特寫</div>
+<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="一身蓬鬆捲毛的塞爾凱克捲毛貓" loading="lazy"></figure>
 
 ## 塞爾凱克捲毛貓是怎麼來的？
 

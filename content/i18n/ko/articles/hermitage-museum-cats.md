@@ -12,7 +12,7 @@ draft: true
 
 이곳은 러시아 상트페테르부르크의 국립 에르미타주 박물관(State Hermitage Museum)이고, 본관 건물은 옛날 차르가 살던 겨울 궁전이에요. 이 글에서는 박물관 고양이들의 내력과 지금의 생활을 정리하고, 마지막으로 러시아 민담 속 고양이 이야기도 나눠 볼게요. 미리 말씀드리면, 박물관 고양이들의 초기 이야기에는 '그렇다고 전해지는' 것이 꽤 많아서, 확실히 표시해 둘게요.
 
-<div class="photo wide"><b>放照片</b>冬宮建築或聖彼得堡街頭的貓</div>
+<figure class="illust wide"><img src="/img/ill-hermitage-museum-cats-1.svg" alt="겨울 궁전 앞 눈밭의 고양이들" loading="lazy"></figure>
 
 ## 여제의 명령에서 시작됐어요
 

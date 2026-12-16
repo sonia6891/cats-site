@@ -12,7 +12,7 @@ draft: true
 
 這篇我們挑了七隻查得到可靠紀錄的名貓，也老實標出哪一隻的故事「有點可疑」。準備好了嗎？我們從最近的日本開始。
 
-<div class="photo"><b>放照片</b>你心目中「最有名」的一隻貓（自家貓也可以）</div>
+<figure class="illust"><img src="/img/ill-famous-cats-in-history-1.svg" alt="戴皇冠坐在軟墊上的貓" loading="lazy"></figure>
 
 ## 1. 小玉站長：救了一條鐵路的三花貓
 

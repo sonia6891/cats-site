@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 고양이와 관련된 신사와 절 몇 곳을 정리했어요. 곳곳마다 먼저 전설을 이야기하고, 그다음 확인할 수 있는 자료를 이야기할게요. 마네키네코 발상지인 고토쿠지와 이마도 신사 이야기는 [마네키네코 유래](/ko/maneki-neko-legend/)에 이미 썼으니 여기서는 되풀이하지 않고, 비교적 덜 알려진 곳들로 안내할게요.
 
-<div class="photo wide"><b>放照片</b>神社裡的貓、貓造型的石像或繪馬（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-cat-shrines-japan-1.svg" alt="도리이 앞 삼색 고양이와 돌고양이, 에마" loading="lazy"></figure>
 
 ## 일본 사람들은 왜 고양이를 모실까요? 누에, 생선, 그리고 쥐
 

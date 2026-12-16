@@ -12,7 +12,7 @@ Picture this: late at night in the Scottish Highlands, mist creeping up out of t
 
 This is the Cat Sìth of Scottish legend (also spelled Cait Sìth or Cat Sidhe). We gave it a short introduction in [Cats in World Myths and Legends](/en/cats-in-world-myths/). In this post we'll lay out its stories, where they come from, and that black cat that was "actually caught" in the 1980s, all in one place.
 
-<div class="photo wide"><b>放照片</b>一隻胸口有白斑的黑貓（自家貓或朋友的貓），或蘇格蘭高地的風景</div>
+<figure class="illust wide"><img src="/img/ill-cat-sith-legend-1.svg" alt="White-chested black cat in the Highlands" loading="lazy"></figure>
 
 ## What Is the Cat Sìth?
 

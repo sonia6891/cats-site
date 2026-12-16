@@ -12,7 +12,7 @@ draft: true
 
 [세계 고양이 여행지 총정리](/ko/world-cat-destinations/)에서 산토리니와 이드라섬의 볼거리는 이미 소개했어요. 이 글에서는 한 걸음 더 들어가 보고 싶어요. 예쁜 사진 말고, 이 고양이들은 평소에 어떻게 지낼까요? 누가 돌보고 있을까요? 여행자인 우리는 어떻게 해야 정말 도움이 될까요?
 
-<div class="photo wide"><b>放照片</b>希臘小島的貓，最好有藍白牆或港口</div>
+<figure class="illust wide"><img src="/img/ill-greek-island-cats-1.svg" alt="파랑 하양 집과 바다 앞 고양이 두 마리" loading="lazy"></figure>
 
 ## 그리스 섬엔 왜 이렇게 고양이가 많을까요?
 

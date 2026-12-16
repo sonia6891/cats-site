@@ -29,7 +29,7 @@ Automatic litter boxes aren't cheap, and it really stings if you buy one and can
 <li><b>How easy it is to clean</b><br>The waste drawer should be easy to pull out and empty. Also look at how often the whole unit needs to be taken apart and washed, and how much of a pain that is.</li>
 </ol>
 
-<div class="photo"><b>放照片</b>自動砂盆放在家裡的位置</div>
+<figure class="illust"><img src="/img/ill-auto-litter-box-1.svg" alt="Cat walking to an auto litter box corner" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動貓砂盆的連結 -->
 
@@ -37,7 +37,7 @@ Automatic litter boxes aren't cheap, and it really stings if you buy one and can
 
 A lot of cats get spooked the first time they see one. Try **leaving it switched off** at first and using it as a regular litter box for a few days, and don't put the old box away yet either. Once your cat is happy going in, turn on automatic mode.
 
-<div class="photo"><b>放照片</b>貓第一次探頭看砂盆</div>
+<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="Curious cat sniffing a new litter box" loading="lazy"></figure>
 
 ## Things You Still Have to Do Yourself
 

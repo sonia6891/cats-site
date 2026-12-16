@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のベンガル猫編です。
 
-<div class="photo wide"><b>放照片</b>孟加拉貓身上的豹紋斑點</div>
+<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="丸太に寝そべるヒョウ柄のベンガル猫" loading="lazy"></figure>
 
 ## ベンガル猫はどうやって生まれたの？
 

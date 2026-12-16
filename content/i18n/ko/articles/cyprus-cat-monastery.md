@@ -14,7 +14,7 @@ draft: true
 
 [세계 고양이 여행지 총정리](/ko/world-cat-destinations/)에서 짧게 소개했는데, 이 글에서는 전설과 사료, 지금의 모습을 나눠서 제대로 정리해 볼게요.
 
-<div class="photo wide"><b>放照片</b>修道院的石頭迴廊，或在庭院裡曬太陽的貓</div>
+<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="수도원 회랑 앞에서 햇볕 쬐는 고양이" loading="lazy"></figure>
 
 ## 전설, 배 한 척의 고양이 대 섬 하나의 뱀
 

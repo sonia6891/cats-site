@@ -12,7 +12,7 @@ draft: true
 
 日本には、猫にまつわる場所がいくつもあります。この記事では、特に有名な3か所をまとめてみました。船で渡る島もあれば、東京の街なかから行けるところもあります。
 
-<div class="photo wide"><b>放照片</b>日本的貓或貓景點（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="鳥居の下の猫と招き猫" loading="lazy"></figure>
 
 ## 3か所をくらべてみると
 

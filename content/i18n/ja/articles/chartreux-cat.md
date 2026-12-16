@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のシャルトリュー編です。
 
-<div class="photo wide"><b>放照片</b>夏特爾貓的藍灰色毛和銅橘色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-chartreux-cat-1.svg" alt="銅色の目をした青灰色のシャルトリュー" loading="lazy"></figure>
 
 ## シャルトリューはどうやって生まれたの？
 

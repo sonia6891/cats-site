@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 셀커크 렉스 편이에요.
 
-<div class="photo wide"><b>放照片</b>塞爾凱克捲毛貓蓬蓬的捲毛特寫</div>
+<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="복슬복슬 곱슬털 셀커크 렉스" loading="lazy"></figure>
 
 ## 셀커크 렉스는 어떻게 생겨났을까?
 

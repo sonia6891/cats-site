@@ -12,7 +12,7 @@ A round face, big eyes, and ears folded forward flat against the head: the Scott
 
 This post isn't meant to scare anyone, or to criticize people who already have a Fold. It's about laying out clearly what we know so far, so people thinking of getting one can think it through, and people who already have one know what to watch for. This is the Scottish Fold post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>摺耳貓側臉，看得到耳朵的樣子</div>
+<figure class="illust wide"><img src="/img/ill-scottish-fold-1.svg" alt="Scottish Fold profile with folded ears" loading="lazy"></figure>
 
 ## Where Do Scottish Folds Come From?
 

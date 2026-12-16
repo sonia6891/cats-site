@@ -26,7 +26,7 @@ draft: true
 
 ## 貓村可以看什麼
 
-<div class="photo"><b>放照片</b>貓橋</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="猴硐貓橋上散步休息的貓咪" loading="lazy"></figure>
 
 - **貓橋**：從車站通往貓村的那座橋，本身就是拍照點。
 - **貓村老宿舍區**：以前礦工住的宿舍，現在巷子裡、樓梯上到處都是貓。
@@ -34,7 +34,7 @@ draft: true
 - **貓咪咖啡廳**：貓村上面的小巷有好幾家，走累了可以坐下來休息，有些店裡也有店貓。
 - **猴硐煤礦博物園區**：想了解貓村以前是什麼樣子，可以順便去看。
 
-<div class="photo"><b>放照片</b>老宿舍區的巷子和貓</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="老宿舍巷子裡的三花貓" loading="lazy"></figure>
 
 ## 看貓之前一定要知道的事
 

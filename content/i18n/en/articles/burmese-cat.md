@@ -12,7 +12,7 @@ A deep brown coat that feels like silk, and a body that's much heavier than it l
 
 This is the Burmese post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>深咖啡色緬甸貓的金黃色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-burmese-cat-1.svg" alt="Dark brown Burmese with golden eyes" loading="lazy"></figure>
 
 ## Where Does the Burmese Cat Come From?
 

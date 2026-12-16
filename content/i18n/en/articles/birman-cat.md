@@ -12,7 +12,7 @@ Blue eyes, a dark face and tail, and four paws that look like they're wearing wh
 
 This is the Birman post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>伯曼貓的藍眼睛和白手套</div>
+<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="Blue-eyed Birman with white gloves" loading="lazy"></figure>
 
 ## Where Does the Birman Cat Come From?
 

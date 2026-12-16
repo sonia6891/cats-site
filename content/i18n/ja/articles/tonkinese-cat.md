@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のトンキニーズ編です。
 
-<div class="photo wide"><b>放照片</b>東奇尼貓藍綠色的眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="青緑の目でのぞくトンキニーズ" loading="lazy"></figure>
 
 ## トンキニーズはどうやって生まれたの？
 
@@ -78,7 +78,7 @@ draft: true
 
 トンキニーズは台湾ではとても珍しい品種ですが、台湾の保護施設や預かりボランティアのところには、シャムの血が入った猫がよくいて、なかにはきれいな淡いグラデーションの毛を持つ子もいます。[ミックス猫](/ja/mixed-breed-cats/) にも、元気で人が大好きな子はたくさんいます。どうしても買う場合は、親猫の遺伝子検査や健康の記録を見せてくれる、きちんとしたブリーダーを選びましょう。
 
-<div class="photo"><b>放照片</b>貂色、重點色、單色三種東奇尼放在一起比較</div>
+<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="ミンク、ポイント、ソリッドのトンキニーズ" loading="lazy"></figure>
 
 ## よくある質問
 

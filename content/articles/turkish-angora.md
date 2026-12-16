@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的土耳其安哥拉貓篇。
 
-<div class="photo wide"><b>放照片</b>白色土耳其安哥拉貓的異色眼睛和蓬鬆尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="異色眼、尾巴蓬鬆的白色安哥拉貓" loading="lazy"></figure>
 
 ## 土耳其安哥拉貓是怎麼來的？
 
@@ -74,7 +74,7 @@ draft: true
 
 台灣的純種安哥拉不多，但收容所和中途常常有白色長毛的貓，其中也有異色瞳的 [米克斯](/mixed-breed-cats/)，一樣漂亮、一樣有個性。如果真的要買，請找願意讓你看父母貓、說明聽力和健康檢查的合法繁殖者。
 
-<div class="photo"><b>放照片</b>安哥拉貓待在高處或貓跳台上的樣子</div>
+<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="白色安哥拉貓坐在貓跳台頂端" loading="lazy"></figure>
 
 ## 常見問題
 

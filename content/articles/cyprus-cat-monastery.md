@@ -14,7 +14,7 @@ draft: true
 
 我們在 [全球貓咪夢幻景點總整理](/world-cat-destinations/) 簡單提過這裡，這篇把它的傳說、史料和現況分開講清楚。
 
-<div class="photo wide"><b>放照片</b>修道院的石頭迴廊，或在庭院裡曬太陽的貓</div>
+<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="修道院石迴廊前曬太陽的貓" loading="lazy"></figure>
 
 ## 傳說：一船的貓，對上一島的蛇
 

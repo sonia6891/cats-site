@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のメインクーン編です。
 
-<div class="photo wide"><b>放照片</b>緬因貓耳朵上的簇毛和蓬蓬的尾巴</div>
+<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="耳の飾り毛とふさふさ尻尾のメインクーン" loading="lazy"></figure>
 
 ## メインクーンはどうやって生まれたの？
 

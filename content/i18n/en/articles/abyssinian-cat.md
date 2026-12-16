@@ -12,7 +12,7 @@ Big ears, almond-shaped eyes and a warm, reddish-brown short coat: the Abyssinia
 
 This is the Abyssinian post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>阿比西尼亞貓的大耳朵和紅棕色毛</div>
+<figure class="illust wide"><img src="/img/ill-abyssinian-cat-1.svg" alt="Ruddy big-eared Abyssinian on a cat tree" loading="lazy"></figure>
 
 ## Where Does the Abyssinian Cat Come From?
 

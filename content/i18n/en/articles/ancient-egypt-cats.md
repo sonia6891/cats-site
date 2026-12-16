@@ -12,7 +12,7 @@ When it comes to "when did humans start keeping cats," the first thing many of u
 
 In this post we want to play curious detectives. We'll start with how cats came into human life, follow the trail to Bastet the cat goddess and her sacred city, and finally line up "legend" and "evidence" side by side.
 
-<div class="photo"><b>放照片</b>博物館裡的貓木乃伊或芭絲特雕像</div>
+<figure class="illust"><img src="/img/ill-ancient-egypt-cats-1.svg" alt="Cat mummy and Bastet statue in a museum" loading="lazy"></figure>
 
 ## When Were Cats Domesticated? How Cats Came Into Human Life
 

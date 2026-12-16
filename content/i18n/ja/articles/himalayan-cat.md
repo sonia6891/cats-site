@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のヒマラヤン編です。
 
-<div class="photo wide"><b>放照片</b>喜馬拉雅貓的藍眼睛和深色的臉</div>
+<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="椅子に座る青い目のヒマラヤン" loading="lazy"></figure>
 
 ## ヒマラヤンはどうやって生まれたの？
 

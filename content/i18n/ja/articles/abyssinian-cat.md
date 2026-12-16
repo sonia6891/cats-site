@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のアビシニアン編です。
 
-<div class="photo wide"><b>放照片</b>阿比西尼亞貓的大耳朵和紅棕色毛</div>
+<figure class="illust wide"><img src="/img/ill-abyssinian-cat-1.svg" alt="猫タワーに座る大きな耳のアビシニアン" loading="lazy"></figure>
 
 ## アビシニアンはどうやって生まれたの？
 

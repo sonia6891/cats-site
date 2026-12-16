@@ -12,7 +12,7 @@ draft: true
 
 이건 벨기에 이에퍼르(네덜란드어 Ieper, 영어로는 흔히 Ypres, 우리말로는 이프르라고도 해요)의 고양이 축제, 카텐스토트(Kattenstoet)예요. 대략 '고양이 행렬'이라는 뜻이에요. 지금은 신나고 귀여운 카니발이지만, 이 축제가 기억하는 건 고양이에게는 전혀 귀엽지 않았던 역사예요. 이 글에서는 그 역사를 분명하게 짚고, 보러 가고 싶은 분들이 알아야 할 것도 정리할게요.
 
-<div class="photo wide"><b>放照片</b>貓節遊行的巨型貓偶，或伊珀爾布料大廳與鐘樓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-ypres-cat-parade-1.svg" alt="직물 회관 앞 거대 고양이 퍼레이드" loading="lazy"></figure>
 
 ## 어두운 역사부터, 종탑에서 정말 고양이를 던졌어요
 

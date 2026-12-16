@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のシャム猫編です。
 
-<div class="photo wide"><b>放照片</b>暹羅貓的藍眼睛和深色臉</div>
+<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="青い目と濃い顔のシャム猫" loading="lazy"></figure>
 
 ## シャム猫はどうやって生まれたの？
 
@@ -77,7 +77,7 @@ draft: true
 
 シャム猫は人気の品種で、飼育放棄される子も少なくなく、保護施設や預かりボランティアのところには、シャム猫やシャムの血が入った猫がよくいます。ポイントカラーの [ミックス猫](/ja/mixed-breed-cats/) もたくさんいて、同じようにおしゃべり好きで甘えん坊です。どうしても買う場合は、親猫や健康診断の記録を見せてくれるきちんとしたブリーダーを選びましょう。
 
-<div class="photo"><b>放照片</b>暹羅貓跟人互動或「講話」的樣子</div>
+<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="ソファの人に話しかけるシャム猫" loading="lazy"></figure>
 
 ## よくある質問
 

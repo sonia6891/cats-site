@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 벵갈 고양이 편이에요.
 
-<div class="photo wide"><b>放照片</b>孟加拉貓身上的豹紋斑點</div>
+<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="통나무에 엎드린 표범 무늬 벵갈 고양이" loading="lazy"></figure>
 
 ## 벵갈 고양이는 어떻게 생겨났을까?
 

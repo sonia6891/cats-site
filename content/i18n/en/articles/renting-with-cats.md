@@ -20,7 +20,7 @@ If you rent and have a cat, it's best to **be upfront with your landlord from th
 <li><b>Ask exactly how move-out works</b><br>For example, whether the walls need repainting and how the cleaning fee is calculated. Agreeing on it upfront means less arguing later.</li>
 </ol>
 
-<div class="photo wide"><b>放照片</b>剛搬進來空房間的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-1.svg" alt="Cats exploring boxes in an empty room" loading="lazy"></figure>
 
 ## Keeping Cats From Scratching the Furniture
 
@@ -32,7 +32,7 @@ If you rent and have a cat, it's best to **be upfront with your landlord from th
 
 Scratching is pure instinct, and scolding won't help. The trick is to give them **something better to scratch**. Try both upright and flat scratchers and see which kind your cat likes.
 
-<div class="photo"><b>放照片</b>貓在抓板上抓的樣子</div>
+<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="Tabby stretching on a scratching post" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ Most of the smell comes from the litter box.
 
 If anything's damaged, talk it through with your landlord: will you hire someone to fix it, or will it come out of your deposit? Agree on that first, then deal with it.
 
-<div class="photo wide"><b>放照片</b>貓在新家窩著的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="Cat napping in its bed among moving boxes" loading="lazy"></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

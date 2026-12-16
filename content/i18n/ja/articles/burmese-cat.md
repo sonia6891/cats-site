@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のバーミーズ編です。
 
-<div class="photo wide"><b>放照片</b>深咖啡色緬甸貓的金黃色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-burmese-cat-1.svg" alt="金色の目のブラウンのバーミーズ" loading="lazy"></figure>
 
 ## バーミーズはどうやって生まれたの？
 

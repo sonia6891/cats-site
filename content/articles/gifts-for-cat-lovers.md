@@ -21,7 +21,7 @@ draft: true
 <li><img src="/img/i-hideout.svg" alt=""><b>貓窩、貓毯</b><span>冬天特別受歡迎</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>你家貓玩玩具的樣子</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-1.svg" alt="橘貓伸手撥逗貓棒的羽毛" loading="lazy"></figure>
 
 **小提醒**：飼料和貓砂比較不建議當禮物，每隻貓吃的、用的都不一樣，換了可能不吃不用。
 
@@ -34,7 +34,7 @@ draft: true
 <li><img src="/img/i-plane.svg" alt=""><b>貓咪景點的行程</b><span>一起去看貓</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>貓周邊小物擺在一起</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="貓咪馬克杯、帆布袋等周邊小物" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 
@@ -50,4 +50,4 @@ draft: true
 
 <span class="todo">【寫你家貓最愛的玩具或用品，配一張照片。讀者會想知道「真的有貓喜歡」的東西。】</span>
 
-<div class="photo wide"><b>放照片</b>你家貓跟最愛的東西</div>
+<figure class="illust wide"><img src="/img/ill-gifts-for-cat-lovers-3.svg" alt="紙箱裡的虎斑貓和毛線球、逗貓棒" loading="lazy"></figure>

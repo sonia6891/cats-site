@@ -12,7 +12,7 @@ draft: true
 
 聽起來像童話，但主角是真有其人。只是真實的他，和故事裡的他，幾乎是兩個人。這篇我們先講大家熟悉的傳說，再看歷史上的理查・惠廷頓，最後聊聊這隻貓是怎麼「黏」到他身上的。
 
-<div class="photo wide"><b>放照片</b>一隻在窗邊或屋頂上望向遠方的貓</div>
+<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="屋頂上望著遠方城市的貓" loading="lazy"></figure>
 
 ## 傳說：一隻貓換來的人生
 

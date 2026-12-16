@@ -12,7 +12,7 @@ Writers seem especially drawn to cats. Maybe it's because cats always sit quietl
 
 In this post we've picked a few of the most famous "cat books" in world literature, from Japan to Britain to Russia. We'll talk about how these cats came to be written, whether the authors really had cats of their own, and how the cats live on today beyond the bookshelf. We'll sum up the stories briefly in our own words. If you want the real thing, it's always best to read the books themselves.
 
-<div class="photo wide"><b>放照片</b>家裡的貓趴在書本或書架上的樣子</div>
+<figure class="illust wide"><img src="/img/ill-cats-in-literature-1.svg" alt="Tabby cat asleep on an open book" loading="lazy"></figure>
 
 ## Japan — Natsume Sōseki's I Am a Cat
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇我們挑了幾本世界文學裡最有名的「貓書」，從日本、英國到俄羅斯，聊聊這些貓是怎麼被寫出來的、作者身邊是不是真的有貓，還有牠們今天怎麼繼續活在書架以外的地方。故事內容我們都用自己的話簡單說，想看原文，還是去讀書本身最好。
 
-<div class="photo wide"><b>放照片</b>家裡的貓趴在書本或書架上的樣子</div>
+<figure class="illust wide"><img src="/img/ill-cats-in-literature-1.svg" alt="趴在打開的書上睡覺的虎斑貓" loading="lazy"></figure>
 
 ## 日本：夏目漱石《我是貓》
 

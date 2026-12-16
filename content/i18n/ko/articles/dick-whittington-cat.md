@@ -12,7 +12,7 @@ draft: true
 
 동화처럼 들리지만, 주인공은 실제로 있었던 사람이에요. 다만 실제의 그와 이야기 속의 그는 거의 다른 사람이에요. 이 글에서는 먼저 익숙한 전설을 이야기하고, 이어서 역사 속 리처드 휘팅턴을 살펴본 다음, 이 고양이가 어떻게 그에게 '딱 붙게' 됐는지 이야기해 볼게요.
 
-<div class="photo wide"><b>放照片</b>一隻在窗邊或屋頂上望向遠方的貓</div>
+<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="지붕 위에서 도시를 바라보는 고양이" loading="lazy"></figure>
 
 ## 런던 시장 고양이 이야기, 고양이 한 마리로 바뀐 인생
 

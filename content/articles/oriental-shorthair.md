@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的東方短毛貓篇。
 
-<div class="photo wide"><b>放照片</b>東方短毛貓的大耳朵和側臉</div>
+<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="大耳朵東方短毛貓的側臉" loading="lazy"></figure>
 
 ## 東方短毛貓是怎麼來的？
 

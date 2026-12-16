@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のシンガプーラ編です。
 
-<div class="photo wide"><b>放照片</b>新加坡貓的大眼睛和大耳朵</div>
+<figure class="illust wide"><img src="/img/ill-singapura-cat-1.svg" alt="大きな目と耳のシンガプーラ" loading="lazy"></figure>
 
 ## シンガプーラはどうやって生まれたの？
 
@@ -76,7 +76,7 @@ TICAは1979年に、CFAは1988年にチャンピオンシップのステータ�
 
 シンガプーラは台湾ではとても珍しい品種です。でも、多くの人が本当にほしいのは「小さくてかわいくて人なつこい」猫で、そういう子なら台湾の保護施設や預かりボランティアのところにいる [ミックス猫](/ja/mixed-breed-cats/) のなかにも見つかります。どうしても買う場合は、親猫のPK欠損症やPRAの遺伝子検査、健康の記録を見せてくれる、きちんとしたブリーダーを選びましょう。
 
-<div class="photo"><b>放照片</b>新加坡貓坐在高處往下看</div>
+<figure class="illust"><img src="/img/ill-singapura-cat-2.svg" alt="本棚の上から見下ろすシンガプーラ" loading="lazy"></figure>
 
 ## よくある質問
 

@@ -21,7 +21,7 @@ When you're buying a gift for a friend with a cat, the safest bets are **everyda
 <li><img src="/img/i-hideout.svg" alt=""><b>Cat beds and blankets</b><span>Extra popular in winter</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>你家貓玩玩具的樣子</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-1.svg" alt="Orange cat batting a feather toy" loading="lazy"></figure>
 
 **Quick tip**: food and litter don't really make good gifts. Every cat eats and uses something different, and if you switch it up, they might refuse to eat it or use it.
 
@@ -34,7 +34,7 @@ When you're buying a gift for a friend with a cat, the safest bets are **everyda
 <li><img src="/img/i-plane.svg" alt=""><b>A trip to a cat spot</b><span>Go see cats together</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>貓周邊小物擺在一起</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="Cat mug, tote, socks and other gifts" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 
@@ -50,4 +50,4 @@ When you're buying a gift for a friend with a cat, the safest bets are **everyda
 
 <span class="todo">【寫你家貓最愛的玩具或用品，配一張照片。讀者會想知道「真的有貓喜歡」的東西。】</span>
 
-<div class="photo wide"><b>放照片</b>你家貓跟最愛的東西</div>
+<figure class="illust wide"><img src="/img/ill-gifts-for-cat-lovers-3.svg" alt="Tabby in a box with yarn and toys" loading="lazy"></figure>

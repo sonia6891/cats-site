@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 코니시 렉스 편이에요.
 
-<div class="photo wide"><b>放照片</b>柯尼斯捲毛貓側面，看得到波浪捲毛和拱起來的背</div>
+<figure class="illust wide"><img src="/img/ill-cornish-rex-1.svg" alt="등이 굽은 곱슬털 코니시 렉스" loading="lazy"></figure>
 
 ## 코니시 렉스는 어떻게 생겨났을까?
 
@@ -77,7 +77,7 @@ CFA의 글에 따르면 많은 보호자가 코니시 렉스를 '벨크로 고�
 
 코니시 렉스는 대만에서 흔한 편은 아니지만, 품종묘가 버려지는 일은 여전히 있으니 보호소나 임시 보호처에 먼저 물어보세요. 좋아하는 게 장난 많고 사람 잘 따르는 성격이라면, 그만큼 열정적인 [믹스묘](/ko/mixed-breed-cats/)도 많아요. 꼭 분양받아야 한다면 부모 고양이의 건강 상태를 설명해 주고 혈액형 검사를 마친 합법적인 브리더를 찾으세요.
 
-<div class="photo"><b>放照片</b>柯尼斯捲毛貓窩在毯子裡取暖</div>
+<figure class="illust"><img src="/img/ill-cornish-rex-2.svg" alt="담요를 두른 코니시 렉스" loading="lazy"></figure>
 
 ## 자주 묻는 질문
 

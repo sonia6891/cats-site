@@ -12,7 +12,7 @@ Ear tips that bend back in a little arc, so the face always looks curious and ha
 
 This is the American Curl post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>美國捲耳貓往後捲的耳朵側面</div>
+<figure class="illust wide"><img src="/img/ill-american-curl-1.svg" alt="American Curl profile with curled-back ear" loading="lazy"></figure>
 
 ## Where Does the American Curl Come From?
 

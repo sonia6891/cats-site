@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のエジプシャンマウ編です。
 
-<div class="photo wide"><b>放照片</b>銀色埃及貓身上的斑點和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="緑の目と斑点の銀色エジプシャンマウ" loading="lazy"></figure>
 
 ## エジプシャンマウはどうやって生まれたの？
 
@@ -78,7 +78,7 @@ draft: true
 
 台湾ではエジプシャンマウはとても珍しい猫です。でも保護施設には、斑点やトラ柄の [ミックス猫](/ja/mixed-breed-cats/) がたくさんいて、同じように活発で、同じように美しい子たちです。どうしても買う場合は、親猫や健康診断の記録を見せてくれる、きちんとしたブリーダーを選びましょう。ふつうの斑点のミックス猫をエジプシャンマウだといって売る人もいるので、気をつけてください。
 
-<div class="photo"><b>放照片</b>埃及貓在跑跳或玩逗貓棒的樣子</div>
+<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="猫じゃらしに飛びつくエジプシャンマウ" loading="lazy"></figure>
 
 ## よくある質問
 

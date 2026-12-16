@@ -12,7 +12,7 @@ draft: true
 
 可是翻開最早的文字紀錄，關於這兩隻貓的描述其實少得驚人。我們在 [世界神話與傳說裡的貓](/cats-in-world-myths/) 簡單提過芙蕾雅的貓車，這篇再往下挖一層：原典到底寫了幾句？維京人身邊真的有貓嗎？挪威人說的「森林貓」又是怎麼回事？
 
-<div class="photo wide"><b>放照片</b>長毛大貓坐在雪地、森林或木屋窗邊（自家貓或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-norse-cats-freyja-1.svg" alt="木屋旁雪地裡的長毛大貓" loading="lazy"></figure>
 
 ## 原典裡的芙蕾雅與貓：其實只有三處
 

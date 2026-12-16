@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的俄羅斯藍貓篇。
 
-<div class="photo wide"><b>放照片</b>俄羅斯藍貓的綠眼睛和銀藍色毛</div>
+<figure class="illust wide"><img src="/img/ill-russian-blue-1.svg" alt="窗台上綠眼睛的俄羅斯藍貓" loading="lazy"></figure>
 
 ## 俄羅斯藍貓是怎麼來的？
 
@@ -72,7 +72,7 @@ draft: true
 
 俄藍不是到處都有的品種，但收容所和中途偶爾也會有灰藍色的品種貓或混到俄藍血統的貓。也可以看看 [米克斯](/mixed-breed-cats/)，灰色的米克斯一樣安靜可愛，個性也很多樣。如果真的要買，請找願意讓你看父母貓和健康檢查紀錄的合法繁殖者，不要只看「純種」兩個字。
 
-<div class="photo"><b>放照片</b>俄藍坐在窗邊或高處</div>
+<figure class="illust"><img src="/img/ill-russian-blue-2.svg" alt="坐在窗邊層架上的綠眼俄羅斯藍貓" loading="lazy"></figure>
 
 ## 常見問題
 

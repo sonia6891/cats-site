@@ -20,7 +20,7 @@ draft: true
 <li><b>問清楚退租怎麼算</b><br>例如牆壁要不要重新粉刷、清潔費怎麼算，先講好比較不會吵架。</li>
 </ol>
 
-<div class="photo wide"><b>放照片</b>剛搬進來空房間的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-1.svg" alt="剛搬進空房，貓坐在紙箱上" loading="lazy"></figure>
 
 ## 防抓
 
@@ -32,7 +32,7 @@ draft: true
 
 貓抓東西是天性，罵也沒用。重點是給牠**更好抓的東西**：直立的、橫放的都可以試試看，看你家貓喜歡哪種。
 
-<div class="photo"><b>放照片</b>貓在抓板上抓的樣子</div>
+<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="站起來抓貓抓柱的虎斑貓" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ draft: true
 
 有損壞的地方，跟房東討論是自己找人修、還是從押金扣，先講好再處理。
 
-<div class="photo wide"><b>放照片</b>貓在新家窩著的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="新家紙箱旁睡在窩裡的貓" loading="lazy"></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

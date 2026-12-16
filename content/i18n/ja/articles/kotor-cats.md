@@ -40,7 +40,7 @@ draft: true
 
 さらに2018年には、旅行で訪れた人たちが Kotor Kitties という公益団体をつくり、外猫の不妊・去勢手術やごはん、診察をしています。2022年にはモンテネグロで正式に登録されました。猫が多い場所の裏には、必ず世話をしている人がいて、数が増えすぎないようにがんばっている人もいるんです。
 
-<div class="photo wide"><b>放照片</b>科托爾老城台階上的貓，或貓博物館、貓紀念品店的櫥窗</div>
+<figure class="illust wide"><img src="/img/ill-kotor-cats-1.svg" alt="旧市街の階段の猫と猫雑貨の窓" loading="lazy"></figure>
 
 ## 行き方とおすすめの時期
 

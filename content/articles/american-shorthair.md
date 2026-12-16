@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的美短篇。
 
-<div class="photo wide"><b>放照片</b>美短身上的虎斑花紋</div>
+<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="銀色美短身上的漩渦虎斑" loading="lazy"></figure>
 
 ## 美短是怎麼來的？
 

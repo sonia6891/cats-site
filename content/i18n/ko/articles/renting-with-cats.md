@@ -20,7 +20,7 @@ keywords: 원룸 고양이 키우기, 고양이 스크래치 방지, 고양이 �
 <li><b>나갈 때 정산 방식 미리 묻기</b><br>벽을 다시 칠해야 하는지, 청소비는 어떻게 계산하는지 같은 걸 미리 정해 두면 다툴 일이 줄어요.</li>
 </ol>
 
-<div class="photo wide"><b>放照片</b>剛搬進來空房間的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-1.svg" alt="빈 방 상자 위를 탐험하는 고양이들" loading="lazy"></figure>
 
 ## 고양이 스크래치 방지
 
@@ -32,7 +32,7 @@ keywords: 원룸 고양이 키우기, 고양이 스크래치 방지, 고양이 �
 
 긁는 건 고양이 본능이라 혼내도 소용없어요. 핵심은 **더 긁기 좋은 걸** 주는 거예요. 세워 두는 것도, 눕혀 두는 것도 다 놓아 보고 우리 고양이가 어떤 걸 좋아하는지 보세요.
 
-<div class="photo"><b>放照片</b>貓在抓板上抓的樣子</div>
+<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="스크래처 기둥을 긁는 고양이" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ keywords: 원룸 고양이 키우기, 고양이 스크래치 방지, 고양이 �
 
 망가진 곳이 있다면 직접 사람을 불러 고칠지, 보증금에서 뺄지 집주인과 먼저 이야기해서 정한 다음 처리하세요.
 
-<div class="photo wide"><b>放照片</b>貓在新家窩著的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="이삿짐 상자 옆 쿠션에서 자는 고양이" loading="lazy"></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

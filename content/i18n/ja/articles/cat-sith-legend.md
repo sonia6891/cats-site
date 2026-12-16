@@ -12,7 +12,7 @@ draft: true
 
 これがスコットランドの伝説に出てくる Cat Sìth（Cait Sìth、Cat Sidhe とも書き、日本語ではよく「ケット・シー」と呼ばれます）です。[世界の神話と伝説のなかの猫](/ja/cats-in-world-myths/) では短く紹介しましたが、この記事では、この猫の物語と出典、そして1980年代に「本当につかまった」黒猫のことまで、まとめてお話しします。
 
-<div class="photo wide"><b>放照片</b>一隻胸口有白斑的黑貓（自家貓或朋友的貓），或蘇格蘭高地的風景</div>
+<figure class="illust wide"><img src="/img/ill-cat-sith-legend-1.svg" alt="高地に座る胸の白い黒猫とミルク" loading="lazy"></figure>
 
 ## ケット・シーとは？
 

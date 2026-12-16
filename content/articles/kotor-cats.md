@@ -40,7 +40,7 @@ draft: true
 
 另外，2018 年幾位來玩的遊客成立了一個叫 Kotor Kitties 的公益團體，替街貓結紮、餵食、看病，2022 年在蒙特內哥羅正式登記。貓多，背後一定有人在照顧，也有人在努力讓數量不要失控。
 
-<div class="photo wide"><b>放照片</b>科托爾老城台階上的貓，或貓博物館、貓紀念品店的櫥窗</div>
+<figure class="illust wide"><img src="/img/ill-kotor-cats-1.svg" alt="老城台階上的貓和貓擺飾櫥窗" loading="lazy"></figure>
 
 ## 怎麼去、什麼時候去
 

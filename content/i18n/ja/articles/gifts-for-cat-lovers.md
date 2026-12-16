@@ -21,7 +21,7 @@ keywords: 猫好き プレゼント, 猫 グッズ ギフト
 <li><img src="/img/i-hideout.svg" alt=""><b>猫用ベッド、ブランケット</b><span>冬は特に喜ばれます</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>你家貓玩玩具的樣子</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-1.svg" alt="猫じゃらしの羽にじゃれる茶トラ" loading="lazy"></figure>
 
 **ひとこと**：フードや猫砂はプレゼントにはあまりおすすめしません。猫によって食べるものも使うものも違うので、変わると食べない、使わないということもあります。
 
@@ -34,7 +34,7 @@ keywords: 猫好き プレゼント, 猫 グッズ ギフト
 <li><img src="/img/i-plane.svg" alt=""><b>猫スポットへの旅</b><span>一緒に猫に会いに行く</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>貓周邊小物擺在一起</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="猫のマグやトートなどの雑貨" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 
@@ -50,4 +50,4 @@ keywords: 猫好き プレゼント, 猫 グッズ ギフト
 
 <span class="todo">【寫你家貓最愛的玩具或用品，配一張照片。讀者會想知道「真的有貓喜歡」的東西。】</span>
 
-<div class="photo wide"><b>放照片</b>你家貓跟最愛的東西</div>
+<figure class="illust wide"><img src="/img/ill-gifts-for-cat-lovers-3.svg" alt="毛糸とおもちゃと箱の中の猫" loading="lazy"></figure>

@@ -12,7 +12,7 @@ The youngest son of a poor family gets nothing when the inheritance is divided u
 
 That's how "Puss in Boots" begins. Lots of people know this cat from cartoons or movies, but it's actually a European folktale that's been passed around for hundreds of years. In this post we'll skip the movies and go back to the story itself: where it was first written down, how the versions differ, and why the Brothers Grimm eventually dropped it.
 
-<div class="photo wide"><b>放照片</b>一隻坐得很挺、像在「談生意」的貓（自家貓也可以）</div>
+<figure class="illust wide"><img src="/img/ill-puss-in-boots-story-1.svg" alt="Orange cat in a feathered hat and boots" loading="lazy"></figure>
 
 ## What's the Story Actually About?
 

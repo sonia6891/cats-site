@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 메인쿤 편이에요.
 
-<div class="photo wide"><b>放照片</b>緬因貓耳朵上的簇毛和蓬蓬的尾巴</div>
+<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="귀 끝 장모와 풍성한 꼬리의 메인쿤" loading="lazy"></figure>
 
 ## 메인쿤은 어떻게 생겨났을까?
 

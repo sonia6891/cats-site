@@ -12,7 +12,7 @@ On the outskirts of Wakayama there's a small single-track railway, and at the en
 
 Lots of people first heard of Kishi Station through the story of "Stationmaster Tama, the cat who saved a railway." We wrote a little about Tama's life in [Famous Cats in History](/en/famous-cats-in-history/), and this post goes a bit further: how she was chosen, how the station remembered her after she was gone, who's sitting behind the glass now, and what you should know first if you want to go.
 
-<div class="photo wide"><b>放照片</b>貴志站的貓臉站房，或站長室裡的貓站長（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-kishi-station-tama-1.svg" alt="Calico stationmaster by cat-faced station" loading="lazy"></figure>
 
 ## It All Started With a Group of Cats by the Station
 

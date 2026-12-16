@@ -12,7 +12,7 @@ draft: true
 
 Even if your schedule is the exact opposite of everyone else's, you can still take good care of a cat. Cats are pretty good at keeping themselves company anyway. The trickier parts are **mealtimes** and **drinking water**. Hand those two jobs to machines and things get a lot easier for you.
 
-<div class="photo wide"><b>放照片</b>你下班回家時貓在門口等的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-1.svg" alt="Ginger cat waiting at the door at dawn" loading="lazy"></figure>
 
 ## First, Figure Out What You Need the Machine to Do
 
@@ -34,7 +34,7 @@ You don't need all of these. If all you want is meals on time, a basic timed fee
 <li><b>App or no app?</b><br>With an app, you can change the schedule and check the feeding log from work. Without one, setup is more of a hassle, but you don't have to worry about the internet going down.</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你家的餵食器</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-2.svg" alt="Orange cat by an auto feeder at night" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動餵食器的連結 -->
 
@@ -44,7 +44,7 @@ Cats aren't big fans of still water, and a lot of them are more willing to drink
 
 We wrote a separate post with all the details: [How to Choose a Cat Water Fountain That's Easy to Clean](/en/cat-water-fountain/).
 
-<div class="photo"><b>放照片</b>貓在飲水機喝水</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="Cat drinking from a fountain at night" loading="lazy"></figure>
 
 ## Machines Can't Do Everything
 
@@ -60,4 +60,4 @@ When you first start using one, I'd suggest watching it at home for a few days. 
 
 <span class="todo">【寫你們家實際的時間表，例如：幾點出第一餐、幾點出第二餐、下班回家先做什麼。這段最有參考價值。】</span>
 
-<div class="photo wide"><b>放照片</b>你下班回家後陪貓的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-4.svg" alt="Petting the cat at home after a night shift" loading="lazy"></figure>

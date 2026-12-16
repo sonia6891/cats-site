@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のセルカークレックス編です。
 
-<div class="photo wide"><b>放照片</b>塞爾凱克捲毛貓蓬蓬的捲毛特寫</div>
+<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="ふわふわ巻き毛のセルカークレックス" loading="lazy"></figure>
 
 ## セルカークレックスはどうやって生まれたの？
 

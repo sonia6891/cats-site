@@ -12,7 +12,7 @@ In Taiwan, the orange cat at the end of the alley, the calico at the market, the
 
 In this post we want to properly introduce these "Taiwan cats": where the common coat colors come from, which claims are true and which are just folklore, and finally some practical advice on adoption. If you're looking for purebred cats, head back to our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>巷子裡的米克斯，或你家米克斯的全身照</div>
+<figure class="illust wide"><img src="/img/ill-mixed-breed-cats-1.svg" alt="Ginger, calico and tabby cats in an alley" loading="lazy"></figure>
 
 ## What Is a Mixed-Breed Cat?
 
@@ -61,7 +61,7 @@ An all-black cat actually has its stripes "covered up," and on some black cats y
 
 With an all-white cat, pay special attention to their hearing. White cats, especially those with two blue eyes, are more likely to be born deaf. Cornell University's Feline Health Center cites a figure that about 80% of white cats with two blue eyes will have hearing problems. When you adopt a white cat, you can ask the vet to check their hearing. A deaf cat can live a perfectly good life too, you just need to communicate more through vibrations and hand signals, and they shouldn't be let outside.
 
-<div class="photo"><b>放照片</b>不同毛色的米克斯，橘、三花、賓士各一張</div>
+<figure class="illust"><img src="/img/ill-mixed-breed-cats-2.svg" alt="Orange, calico and tuxedo cats on a bench" loading="lazy"></figure>
 
 ## Does Coat Color Really Decide Personality?
 

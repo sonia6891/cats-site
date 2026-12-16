@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のラグドール編です。
 
-<div class="photo wide"><b>放照片</b>布偶貓的藍眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="青い目のポイントカラーのラグドール" loading="lazy"></figure>
 
 ## ラグドールはどうやって生まれたの？
 

@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のノルウェージャンフォレストキャット編です。
 
-<div class="photo wide"><b>放照片</b>挪威森林貓蓬蓬的胸前毛和大尾巴</div>
+<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="胸毛ふさふさのノルウェージャン" loading="lazy"></figure>
 
 ## ノルウェージャンフォレストキャットはどうやって生まれたの？
 

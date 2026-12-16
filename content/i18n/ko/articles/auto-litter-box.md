@@ -29,7 +29,7 @@ keywords: 고양이 자동화장실 추천, 자동화장실 단점, 고양이 �
 <li><b>청소가 쉬운지</b><br>배변통은 꺼내서 비우기 편한지, 본체는 얼마나 자주 분해해서 씻어야 하는지, 씻기가 번거롭진 않은지 봐 두세요.</li>
 </ol>
 
-<div class="photo"><b>放照片</b>自動砂盆放在家裡的位置</div>
+<figure class="illust"><img src="/img/ill-auto-litter-box-1.svg" alt="조용한 구석 자동 화장실로 가는 고양이" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動貓砂盆的連結 -->
 
@@ -37,7 +37,7 @@ keywords: 고양이 자동화장실 추천, 자동화장실 단점, 고양이 �
 
 처음 보면 무서워하는 고양이가 많아요. 처음엔 **전원을 켜지 말고** 일반 화장실처럼 며칠 두세요. 원래 쓰던 화장실도 아직 치우지 말고요. 고양이가 들어가기 시작하면 그때 자동 모드를 켜면 돼요.
 
-<div class="photo"><b>放照片</b>貓第一次探頭看砂盆</div>
+<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="새 화장실을 살피는 고양이" loading="lazy"></figure>
 
 ## 그래도 내가 해야 하는 일
 

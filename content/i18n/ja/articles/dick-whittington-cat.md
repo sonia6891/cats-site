@@ -12,7 +12,7 @@ draft: true
 
 おとぎ話のようですが、主人公は実在の人物です。ただ、本当の彼と物語のなかの彼は、ほとんど別人といっていいくらい。この記事では、まずおなじみの伝説を紹介し、次に歴史上のリチャード・ホイッティントンを見て、最後にこの猫がどうやって彼に「くっついた」のかをお話しします。
 
-<div class="photo wide"><b>放照片</b>一隻在窗邊或屋頂上望向遠方的貓</div>
+<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="屋根の上から街を眺める猫" loading="lazy"></figure>
 
 ## イギリスの猫の民話：一匹の猫が変えた人生
 

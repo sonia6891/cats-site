@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 랙돌 편이에요.
 
-<div class="photo wide"><b>放照片</b>布偶貓的藍眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="파란 눈의 포인트 컬러 랙돌" loading="lazy"></figure>
 
 ## 랙돌은 어떻게 생겨났을까?
 

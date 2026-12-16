@@ -12,7 +12,7 @@ The long coat and round face of a Persian, plus the dark face, ears, paws and ta
 
 This is the Himalayan post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>喜馬拉雅貓的藍眼睛和深色的臉</div>
+<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="Blue-eyed Himalayan cat on an armchair" loading="lazy"></figure>
 
 ## Where Does the Himalayan Cat Come From?
 

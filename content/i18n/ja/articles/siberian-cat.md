@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のサイベリアン編です。
 
-<div class="photo wide"><b>放照片</b>西伯利亞貓蓬鬆的胸毛和大尾巴</div>
+<figure class="illust wide"><img src="/img/ill-siberian-cat-1.svg" alt="雪の中のふさふさシベリアン" loading="lazy"></figure>
 
 ## サイベリアンはどうやって生まれたの？
 

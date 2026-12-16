@@ -12,7 +12,7 @@ draft: true
 
 作息跟別人顛倒，其實還是可以把貓顧好。貓本來就很會自己待著，比較麻煩的是**吃飯時間**和**喝水**。這兩件事交給機器幫忙，人就輕鬆很多。
 
-<div class="photo wide"><b>放照片</b>你下班回家時貓在門口等的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-1.svg" alt="清晨在家門口等主人回來的橘貓" loading="lazy"></figure>
 
 ## 先想清楚：你需要機器幫你做什麼
 
@@ -34,7 +34,7 @@ draft: true
 <li><b>要不要 App</b><br>有 App 的可以在上班時改時間、看出飯紀錄；沒 App 的設定比較麻煩，但不用擔心網路斷掉。</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你家的餵食器</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-2.svg" alt="夜裡橘貓坐在自動餵食器旁" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動餵食器的連結 -->
 
@@ -44,7 +44,7 @@ draft: true
 
 細節我們另外寫了一篇：[貓咪飲水機怎麼選才好清洗](/cat-water-fountain/)。
 
-<div class="photo"><b>放照片</b>貓在飲水機喝水</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="夜裡在飲水機喝水的貓" loading="lazy"></figure>
 
 ## 機器不是萬能
 
@@ -60,4 +60,4 @@ draft: true
 
 <span class="todo">【寫你們家實際的時間表，例如：幾點出第一餐、幾點出第二餐、下班回家先做什麼。這段最有參考價值。】</span>
 
-<div class="photo wide"><b>放照片</b>你下班回家後陪貓的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-4.svg" alt="清晨下班回家摸摸腿上的貓" loading="lazy"></figure>

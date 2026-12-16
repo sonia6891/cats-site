@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 아메리칸 숏헤어 편이에요.
 
-<div class="photo wide"><b>放照片</b>美短身上的虎斑花紋</div>
+<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="소용돌이 무늬 실버 태비 고양이" loading="lazy"></figure>
 
 ## 아메숏은 어떻게 생겨났을까?
 

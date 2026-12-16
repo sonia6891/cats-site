@@ -28,7 +28,7 @@ The sitter comes to your place to feed your cat, scoop the litter and play with 
 
 **Things to ask**: how many times a day they'll come, how long each visit is, whether they'll send you photos or videos, and whether they've had cats or looked after cats before. The first time you work with someone, it's best to have them come over and meet first, so you can see whether your cat gets along with them.
 
-<div class="photo"><b>放照片</b>貓在家等人的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-care-when-traveling-1.svg" alt="Black cat waiting by the front door" loading="lazy"></figure>
 
 ## Pet Hotel (Boarding)
 
@@ -36,7 +36,7 @@ Your cat stays at the hotel, where someone is around all day. It's a good fit fo
 
 **Watch out for**: cats tend to get nervous in a new place, and some stop eating. Go see the place in person first, ask whether cats and dogs are kept apart, and bring along a blanket or toy your cat knows. Many hotels require vaccinations to be up to date, so ask what you need to get ready.
 
-<div class="photo"><b>放照片</b>貓窩在外出籠裡</div>
+<figure class="illust"><img src="/img/ill-cat-care-when-traveling-2.svg" alt="Calico napping in a pet carrier" loading="lazy"></figure>
 
 ## Just an Automatic Feeder? How Long Can a Cat Be Left Alone
 

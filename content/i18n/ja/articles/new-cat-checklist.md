@@ -14,7 +14,7 @@ keywords: 猫 飼い始め 必要なもの, 子猫 準備, 猫 初心者
 
 この記事は、わたしたちがまとめたリストです。「家に来る前に必ず用意したいもの」「最初の1週間にやること」「少しずつ買えばいいもの」の3つに分けています。
 
-<div class="photo wide"><b>放照片</b>你家貓第一天回家的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-1.svg" alt="キャリーから顔を出す新入り子猫" loading="lazy"></figure>
 
 ## 飼い始めに必要なもの：家に来る前にそろえたい6つ
 
@@ -35,7 +35,7 @@ keywords: 猫 飼い始め 必要なもの, 子猫 準備, 猫 初心者
 
 <span class="todo">【你家用哪種砂？豆腐砂、礦砂還是松木砂？用起來的感覺寫一句。】</span>
 
-<div class="photo"><b>放照片</b>你家的貓砂盆</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-2.svg" alt="トイレとスコップとハチワレ猫" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓砂盆、貓砂的連結 -->
 
@@ -59,7 +59,7 @@ keywords: 猫 飼い始め 必要なもの, 子猫 準備, 猫 初心者
 
 家に来たばかりの猫は、まずどこかに隠れることが多いです。これはごく普通のこと。段ボール箱や屋根つきのベッドを用意して安心できる場所をつくってあげて、無理に引っぱり出さないでくださいね。
 
-<div class="photo"><b>放照片</b>貓躲在紙箱或窩裡</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="段ボール箱から顔を出すハチワレ猫" loading="lazy"></figure>
 
 ## 最初の1週間にやること
 
@@ -90,7 +90,7 @@ keywords: 猫 飼い始め 必要なもの, 子猫 準備, 猫 初心者
 
 ## さいごに
 
-<div class="photo wide"><b>放照片</b>你和貓的合照，或貓現在的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-4.svg" alt="家で猫の頭をなでる飼い主" loading="lazy"></figure>
 
 最初の1週間は、猫が隠れたり、あまりごはんを食べなかったりするかもしれません。少し時間をあげれば大丈夫です。全部を一度に完璧にそろえる必要はありません。まずは上の6つを用意して、あとは猫の暮らしぶりに合わせて少しずつ足していきましょう。
 

@@ -12,7 +12,7 @@ A round face, a round body and a loose, messy coat of curls: the Selkirk Rex is 
 
 This is the Selkirk Rex post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>塞爾凱克捲毛貓蓬蓬的捲毛特寫</div>
+<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="Fluffy curly-coated Selkirk Rex" loading="lazy"></figure>
 
 ## Where Does the Selkirk Rex Come From?
 

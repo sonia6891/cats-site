@@ -12,7 +12,7 @@ White walls, blue windows, bougainvillea, and a cat sprawled on the steps, squin
 
 We already covered what to see on Santorini and Hydra in our [roundup of dream cat destinations around the world](/en/world-cat-destinations/). This post wants to go a step further: beyond the pretty photos, how do these cats actually get by day to day? Who looks after them? And what can we, as travelers, do that really helps?
 
-<div class="photo wide"><b>放照片</b>希臘小島的貓，最好有藍白牆或港口</div>
+<figure class="illust wide"><img src="/img/ill-greek-island-cats-1.svg" alt="Two cats by blue-white houses and sea" loading="lazy"></figure>
 
 ## Why Are There Cats All Over the Greek Islands?
 

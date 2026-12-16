@@ -29,7 +29,7 @@ draft: true
 <li><b>好不好清</b><br>集便盒要好拿好倒，整台多久要拆開洗一次，洗起來麻不麻煩。</li>
 </ol>
 
-<div class="photo"><b>放照片</b>自動砂盆放在家裡的位置</div>
+<figure class="illust"><img src="/img/ill-auto-litter-box-1.svg" alt="貓走向放在安靜角落的自動砂盆" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動貓砂盆的連結 -->
 
@@ -37,7 +37,7 @@ draft: true
 
 很多貓第一次看到會怕。可以先**不要開電源**，當成一般砂盆放幾天，舊的砂盆也先不要收。等貓願意進去了，再開自動模式。
 
-<div class="photo"><b>放照片</b>貓第一次探頭看砂盆</div>
+<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="橘貓好奇地探頭看新砂盆" loading="lazy"></figure>
 
 ## 還是要自己做的事
 

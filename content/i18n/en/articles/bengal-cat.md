@@ -12,7 +12,7 @@ A golden coat dotted with leopard-like spots, and muscles that ripple when it wa
 
 This is the Bengal cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>孟加拉貓身上的豹紋斑點</div>
+<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="Spotted Bengal cat lounging on a log" loading="lazy"></figure>
 
 ## Where Do Bengal Cats Come From?
 

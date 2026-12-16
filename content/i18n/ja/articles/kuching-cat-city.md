@@ -14,7 +14,7 @@ draft: true
 
 クチンという名前が本当に「猫」から来ているのかは、実は説が分かれています。いくつかの説は [世界の猫の神話と伝説](/ja/cats-in-world-myths/) にまとめたので、この記事では猫の像と猫博物館めぐりに集中しますね。
 
-<div class="photo wide"><b>放照片</b>古晉街頭的貓雕像，或貓博物館入口的大貓臉（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-kuching-cat-city-1.svg" alt="クチンの猫の像と猫顔の入口" loading="lazy"></figure>
 
 ## まずは街歩き：クチンの猫の像
 

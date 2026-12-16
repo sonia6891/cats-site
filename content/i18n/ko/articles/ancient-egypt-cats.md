@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 호기심 많은 탐정이 되어 볼게요. 고양이가 어떻게 사람 곁으로 들어왔는지에서 시작해, 고양이 여신 바스테트(Bastet)와 그녀의 성스러운 도시까지 따라가고, 마지막에 '전설'과 '증거'를 나란히 놓고 비교해 볼 거예요.
 
-<div class="photo"><b>放照片</b>博物館裡的貓木乃伊或芭絲特雕像</div>
+<figure class="illust"><img src="/img/ill-ancient-egypt-cats-1.svg" alt="박물관의 고양이 미라와 바스테트 조각상" loading="lazy"></figure>
 
 ## 고양이 가축화 기원, 고양이는 언제 사람 곁으로 왔을까요?
 

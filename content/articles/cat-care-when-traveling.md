@@ -28,7 +28,7 @@ draft: true
 
 **要問清楚**：一天來幾次、每次多久、會不會傳照片或影片回報、有沒有養貓或照顧貓的經驗。第一次合作，最好請對方先來家裡見個面，看貓跟他合不合。
 
-<div class="photo"><b>放照片</b>貓在家等人的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-care-when-traveling-1.svg" alt="黑貓坐在門口地墊上等主人" loading="lazy"></figure>
 
 ## 寵物旅館
 
@@ -36,7 +36,7 @@ draft: true
 
 **要注意**：貓換環境容易緊張，有的會不吃飯。先去現場看環境、問貓和狗是不是分開住，再帶貓熟悉的毯子或玩具一起去。很多旅館會要求打好疫苗，先問清楚要準備什麼。
 
-<div class="photo"><b>放照片</b>貓窩在外出籠裡</div>
+<figure class="illust"><img src="/img/ill-cat-care-when-traveling-2.svg" alt="三花貓窩在外出籠裡睡覺" loading="lazy"></figure>
 
 ## 只用自動餵食器
 

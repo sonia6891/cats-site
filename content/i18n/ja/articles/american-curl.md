@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のアメリカンカール編です。
 
-<div class="photo wide"><b>放照片</b>美國捲耳貓往後捲的耳朵側面</div>
+<figure class="illust wide"><img src="/img/ill-american-curl-1.svg" alt="耳が後ろに反ったアメリカンカールの横顔" loading="lazy"></figure>
 
 ## アメリカンカールはどうやって生まれたの？
 

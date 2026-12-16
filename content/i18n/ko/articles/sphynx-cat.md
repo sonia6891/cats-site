@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 스핑크스 고양이 편이에요.
 
-<div class="photo wide"><b>放照片</b>無毛貓的大耳朵和皺皺的額頭</div>
+<figure class="illust wide"><img src="/img/ill-sphynx-cat-1.svg" alt="큰 귀와 이마 주름의 스핑크스" loading="lazy"></figure>
 
 ## 스핑크스 고양이는 어떻게 생겨났을까?
 

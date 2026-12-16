@@ -12,7 +12,7 @@ draft: true
 
 這篇不是要嚇人，也不是要罵已經在養的人，而是把目前知道的事情講清楚：想養的人可以先想想，已經在養的人知道要注意什麼。這篇是 [熱門貓咪品種總整理](/cat-breeds-guide/) 的摺耳貓篇。
 
-<div class="photo wide"><b>放照片</b>摺耳貓側臉，看得到耳朵的樣子</div>
+<figure class="illust wide"><img src="/img/ill-scottish-fold-1.svg" alt="摺耳貓側臉，耳朵往前摺" loading="lazy"></figure>
 
 ## 摺耳貓是怎麼來的？
 

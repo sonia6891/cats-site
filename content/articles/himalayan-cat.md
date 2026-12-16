@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的喜馬拉雅貓篇。
 
-<div class="photo wide"><b>放照片</b>喜馬拉雅貓的藍眼睛和深色的臉</div>
+<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="坐在扶手椅上的藍眼喜馬拉雅貓" loading="lazy"></figure>
 
 ## 喜馬拉雅貓是怎麼來的？
 

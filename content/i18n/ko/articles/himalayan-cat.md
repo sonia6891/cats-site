@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 히말라얀 편이에요.
 
-<div class="photo wide"><b>放照片</b>喜馬拉雅貓的藍眼睛和深色的臉</div>
+<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="안락의자에 앉은 파란 눈 히말라얀" loading="lazy"></figure>
 
 ## 히말라얀은 어떻게 생겨났을까?
 

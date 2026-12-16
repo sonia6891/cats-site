@@ -14,7 +14,7 @@ Its name gets straight to the point: the Monastery of St Nicholas of the Cats (i
 
 We mentioned it briefly in our [roundup of dream cat destinations around the world](/en/world-cat-destinations/). This post untangles its legend, the historical records and how things stand today.
 
-<div class="photo wide"><b>放照片</b>修道院的石頭迴廊，或在庭院裡曬太陽的貓</div>
+<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="Cats sunbathing by a stone cloister" loading="lazy"></figure>
 
 ## The Legend — A Shipload of Cats vs. an Island of Snakes
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的埃及貓篇。
 
-<div class="photo wide"><b>放照片</b>銀色埃及貓身上的斑點和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="銀色斑點、綠眼睛的埃及貓" loading="lazy"></figure>
 
 ## 埃及貓是怎麼來的？
 
@@ -78,7 +78,7 @@ draft: true
 
 埃及貓在台灣很少見。其實收容所裡有很多斑點、虎斑的 [米克斯](/mixed-breed-cats/)，一樣好動、一樣漂亮。如果真的要買，請找願意讓你看父母貓和健康檢查紀錄的合法繁殖者，也要小心有人拿一般的斑點米克斯冒充。
 
-<div class="photo"><b>放照片</b>埃及貓在跑跳或玩逗貓棒的樣子</div>
+<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="跳起來撲逗貓棒的埃及貓" loading="lazy"></figure>
 
 ## 常見問題
 

@@ -26,7 +26,7 @@ draft: true
 
 ## 대만 고양이마을에서 볼 것들
 
-<div class="photo"><b>放照片</b>貓橋</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="허우퉁 고양이 다리 위의 고양이들" loading="lazy"></figure>
 
 - **고양이 다리**: 역에서 고양이마을로 이어지는 다리인데, 다리 자체가 사진 명소예요.
 - **고양이마을 옛 숙소 골목**: 예전에 광부들이 살던 숙소예요. 지금은 골목이며 계단이며 어디를 봐도 고양이가 있어요.
@@ -34,7 +34,7 @@ draft: true
 - **고양이 카페**: 고양이마을 위쪽 골목에 몇 군데 있어요. 걷다가 지치면 앉아서 쉬어 가기 좋고, 가게 고양이가 있는 곳도 있어요.
 - **허우통 탄광 박물관 단지**: 고양이마을의 옛 모습이 궁금하다면 같이 둘러보세요.
 
-<div class="photo"><b>放照片</b>老宿舍區的巷子和貓</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="오래된 숙소 골목의 삼색 고양이" loading="lazy"></figure>
 
 ## 고양이 보기 전에 꼭 알아 둘 것
 

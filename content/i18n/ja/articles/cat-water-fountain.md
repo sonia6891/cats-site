@@ -31,7 +31,7 @@ keywords: 猫 給水器 おすすめ, 自動給水器 猫, 給水器 掃除
 <li><img src="/img/i-water.svg" alt=""><b>水の量が見える</b><span>水がなくなってもひと目でわかる</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>飲水機拆開的所有零件</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="分解した給水器の部品を見る猫" loading="lazy"></figure>
 
 ## 給水器の掃除のしかた
 
@@ -42,7 +42,7 @@ keywords: 猫 給水器 おすすめ, 自動給水器 猫, 給水器 掃除
 <li><b>フィルターを交換する</b><br>パッケージに書いてある時期に交換して、先のばしにしないこと。</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你洗飲水機的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-2.svg" alt="給水器を洗う様子を見守る猫" loading="lazy"></figure>
 
 ## コードレスとコンセント式、どっちがいい？
 

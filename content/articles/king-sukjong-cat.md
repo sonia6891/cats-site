@@ -12,7 +12,7 @@ draft: true
 
 這是朝鮮第十九代國王肅宗（在位 1674–1720 年）和他的貓的故事，在韓國常被拿來說「貓也很重感情」。不過故事是怎麼流傳下來的？哪些寫在文獻裡、哪些是後來加的？這篇我們一段一段拆開來看。中國古人怎麼養貓，可以先看 [中國古代的貓](/cats-in-ancient-china/)。
 
-<div class="photo wide"><b>放照片</b>趴在窗邊、看起來在等人的貓</div>
+<figure class="illust wide"><img src="/img/ill-king-sukjong-cat-1.svg" alt="趴在窗邊望著外面等人的貓" loading="lazy"></figure>
 
 ## 從後花園撿回來的貓
 

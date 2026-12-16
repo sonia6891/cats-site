@@ -12,7 +12,7 @@ Cats don't write memoirs, but some cats' names got written down by humans anyway
 
 In this post we've picked seven famous cats with reliable records, and we'll be upfront about which one's story is "a little doubtful." Ready? Let's start close by, in Japan.
 
-<div class="photo"><b>放照片</b>你心目中「最有名」的一隻貓（自家貓也可以）</div>
+<figure class="illust"><img src="/img/ill-famous-cats-in-history-1.svg" alt="Crowned cat posing on a velvet cushion" loading="lazy"></figure>
 
 ## 1. Tama the Station Master — The Calico Who Saved a Railway Line
 

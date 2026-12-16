@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的波斯貓篇。
 
-<div class="photo wide"><b>放照片</b>波斯貓蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="趴在枕頭上毛蓬蓬的波斯貓" loading="lazy"></figure>
 
 ## 波斯貓是怎麼來的？
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 버미즈 편이에요.
 
-<div class="photo wide"><b>放照片</b>深咖啡色緬甸貓的金黃色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-burmese-cat-1.svg" alt="황금빛 눈의 갈색 버미즈" loading="lazy"></figure>
 
 ## 버미즈는 어떻게 생겨났을까?
 

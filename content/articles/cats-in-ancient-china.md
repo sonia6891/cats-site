@@ -12,7 +12,7 @@ draft: true
 
 這篇我們只用查得到出處的文獻和研究來講，傳說的部分會另外標出來。十二生肖為什麼沒有貓的民間故事，已經寫在 [世界神話與傳說裡的貓](/cats-in-world-myths/)，這裡就不重複了。
 
-<div class="photo wide"><b>放照片</b>窩在書堆或窗邊的貓</div>
+<figure class="illust wide"><img src="/img/ill-cats-in-ancient-china-1.svg" alt="睡在書堆上的貓和圓窗邊的貓" loading="lazy"></figure>
 
 ## 先說一個反轉：古書裡的「貓」，不一定是家貓
 

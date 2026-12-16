@@ -12,7 +12,7 @@ draft: true
 
 這篇我們把招財貓（日文「招き猫」）的幾個起源傳說、大家常聽到的「左手右手」與顏色說法，還有在日本可以去哪裡看牠們，一次整理清楚。先說在前面：**招財貓的「發源地」不只一個，而且每個都是傳說**，我們會把傳說和查得到的史料分開講。
 
-<div class="photo"><b>放照片</b>店家櫃台或家裡的招財貓</div>
+<figure class="illust"><img src="/img/ill-maneki-neko-legend-1.svg" alt="店家櫃台上的招財貓和橘貓" loading="lazy"></figure>
 
 ## 招財貓的起源傳說：不只一個「發源地」
 

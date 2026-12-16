@@ -12,7 +12,7 @@ draft: true
 
 田代島的基本資訊和交通，我們在 [日本貓咪景點整理](/japan-cat-spots/) 寫過。這篇想慢慢講：貓是怎麼在這座島上住下來的、那座貓神社背後的故事，還有這座島這十幾年經歷了什麼。
 
-<div class="photo wide"><b>放照片</b>田代島的港口、貓神社，或島上的貓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-tashirojima-cat-island-1.svg" alt="港口碼頭上的貓和山上貓神社" loading="lazy"></figure>
 
 ## 一座很小、人很少的島
 

@@ -12,7 +12,7 @@ draft: true
 
 일본에는 고양이와 관련된 곳이 여러 군데 있어요. 이번 글에서는 그중 비교적 유명한 세 곳을 먼저 정리했어요. 배를 타야 하는 곳도 있고, 도쿄 시내에서 바로 갈 수 있는 곳도 있어요.
 
-<div class="photo wide"><b>放照片</b>日本的貓或貓景點（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="도리이 아래 고양이와 마네키네코" loading="lazy"></figure>
 
 ## 세 곳 한눈에 비교
 

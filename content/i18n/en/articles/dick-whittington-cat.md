@@ -12,7 +12,7 @@ If you spend Christmas in Britain, there's a good chance you'll see one name on 
 
 It sounds like a fairy tale, but the main character really existed. It's just that the real man and the man in the story are almost two different people. In this post we'll start with the familiar legend, then look at the historical Richard Whittington, and finally talk about how this cat got "stuck" to him.
 
-<div class="photo wide"><b>放照片</b>一隻在窗邊或屋頂上望向遠方的貓</div>
+<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="Cat on a rooftop gazing at the city" loading="lazy"></figure>
 
 ## The Legend — A Life Changed by a Cat
 

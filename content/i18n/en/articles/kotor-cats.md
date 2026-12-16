@@ -40,7 +40,7 @@ The old town also has several cat-themed souvenir shops. Reportedly the first wa
 
 In addition, in 2018 a few visitors founded a charity called Kotor Kitties that spays, neuters, feeds and provides vet care for the street cats, and it was officially registered in Montenegro in 2022. Where there are lots of cats, there are always people behind the scenes caring for them, and people working to keep their numbers from getting out of hand.
 
-<div class="photo wide"><b>放照片</b>科托爾老城台階上的貓，或貓博物館、貓紀念品店的櫥窗</div>
+<figure class="illust wide"><img src="/img/ill-kotor-cats-1.svg" alt="Cats on old town steps by a cat shop window" loading="lazy"></figure>
 
 ## Getting There and When to Go
 

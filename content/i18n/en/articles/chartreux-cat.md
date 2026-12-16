@@ -12,7 +12,7 @@ A blue-gray coat, copper-orange eyes, and a mouth that curves up as if it's smil
 
 This is the Chartreux post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>夏特爾貓的藍灰色毛和銅橘色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-chartreux-cat-1.svg" alt="Blue-grey Chartreux with copper-orange eyes" loading="lazy"></figure>
 
 ## Where Does the Chartreux Cat Come From?
 

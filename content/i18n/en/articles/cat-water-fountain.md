@@ -31,7 +31,7 @@ A lot of cats drink very little, but they get more interested when the water is 
 <li><img src="/img/i-water.svg" alt=""><b>You can see the water level</b><span>Know at a glance when it's empty</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>飲水機拆開的所有零件</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="Cat watching water fountain parts laid out" loading="lazy"></figure>
 
 ## When You Clean It
 
@@ -42,7 +42,7 @@ A lot of cats drink very little, but they get more interested when the water is 
 <li><b>Replace the filter</b><br>Change it as often as the package says. Don't put it off.</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你洗飲水機的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-2.svg" alt="Washing a fountain while a cat watches" loading="lazy"></figure>
 
 ## Wireless Pet Fountain or Plug-In?
 

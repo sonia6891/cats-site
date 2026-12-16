@@ -12,7 +12,7 @@ draft: true
 
 [역사 속 유명한 고양이들](/ko/famous-cats-in-history/)에서 이 육손이 고양이들을 짧게 소개했어요. 이 글은 이 집만을 위해 따로 썼어요. 이야기가 어디서 시작됐는지, 무엇이 확인되고 무엇에 물음표를 붙여야 하는지, 그리고 직접 가 보고 싶다면 알아 둘 것들까지요.
 
-<div class="photo wide"><b>放照片</b>海明威故居的貓（花園、走廊或那雙大腳掌）</div>
+<figure class="illust wide"><img src="/img/ill-hemingway-home-cats-1.svg" alt="저택 앞 발가락 여섯 개 고양이" loading="lazy"></figure>
 
 ## 이 집과 헤밍웨이
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 터키시 앙고라 편이에요.
 
-<div class="photo wide"><b>放照片</b>白色土耳其安哥拉貓的異色眼睛和蓬鬆尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="오드아이 흰색 터키시 앙고라" loading="lazy"></figure>
 
 ## 터키시 앙고라는 어떻게 생겨났을까?
 
@@ -74,7 +74,7 @@ draft: true
 
 대만에는 순종 앙고라가 많지 않지만, 보호소나 임시 보호처에는 흰 장모 고양이가 자주 있고, 그중에는 오드아이인 [믹스묘](/ko/mixed-breed-cats/)도 있어요. 똑같이 예쁘고 똑같이 개성 넘쳐요. 꼭 분양받아야 한다면 부모 고양이를 보여 주고 청력과 건강검진에 대해 설명해 주는 합법적인 브리더를 찾으세요.
 
-<div class="photo"><b>放照片</b>安哥拉貓待在高處或貓跳台上的樣子</div>
+<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="캣타워 꼭대기의 하얀 앙고라" loading="lazy"></figure>
 
 ## 자주 묻는 질문
 

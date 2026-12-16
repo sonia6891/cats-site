@@ -12,7 +12,7 @@ A tiny body, big eyes and big ears, and a coat the color of ivory with a hint of
 
 This is the Singapura post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>新加坡貓的大眼睛和大耳朵</div>
+<figure class="illust wide"><img src="/img/ill-singapura-cat-1.svg" alt="Singapura cat with big eyes and ears" loading="lazy"></figure>
 
 ## Where Does the Singapura Cat Come From?
 
@@ -76,7 +76,7 @@ Less suited to: people who are often out all day, or homes that are very busy an
 
 Singapuras are very rare in Taiwan, and what many people really want is a cat that's "small, cute and affectionate," which you can also find among the [mixed-breed cats](/en/mixed-breed-cats/) in shelters and foster homes there. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats' PK deficiency and PRA DNA tests and health records.
 
-<div class="photo"><b>放照片</b>新加坡貓坐在高處往下看</div>
+<figure class="illust"><img src="/img/ill-singapura-cat-2.svg" alt="Singapura looking down from a bookcase" loading="lazy"></figure>
 
 ## FAQ
 

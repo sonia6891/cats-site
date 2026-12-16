@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 재패니즈 밥테일 편이에요.
 
-<div class="photo wide"><b>放照片</b>三花日本短尾貓的短尾巴</div>
+<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="앞발을 든 삼색 재패니즈 밥테일" loading="lazy"></figure>
 
 ## 재패니즈 밥테일은 어떻게 생겨났을까?
 

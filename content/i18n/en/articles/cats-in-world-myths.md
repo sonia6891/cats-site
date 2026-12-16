@@ -12,7 +12,7 @@ Cats followed humans all over the world, and along the way they walked into loca
 
 In this post we'll travel once around the world and pick out a few cat legends whose sources we can trace. In every section we'll make clear which parts are myth or folk tale and which are actually written in the texts. Bastet, the cat goddess of ancient Egypt, is so fascinating that we gave her a post of her own, [Cats in Ancient Egypt and Bastet the Cat Goddess](/en/ancient-egypt-cats/), and Japan's cat monsters are in [Japanese Cat Yokai](/en/japanese-cat-yokai/).
 
-<div class="photo"><b>放照片</b>星空下的貓，或各地的貓雕像</div>
+<figure class="illust"><img src="/img/ill-cats-in-world-myths-1.svg" alt="Ginger cat and cat statue under the stars" loading="lazy"></figure>
 
 ## Norse Mythology — Freyja's Cat Chariot
 

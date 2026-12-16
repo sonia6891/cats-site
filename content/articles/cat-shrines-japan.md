@@ -12,7 +12,7 @@ draft: true
 
 這篇我們整理幾個和貓有關的神社與寺院，每一個都先講傳說，再講查得到的資料。招財貓發源地豪德寺和今戶神社的故事，已經寫在 [招財貓的由來](/maneki-neko-legend/)，這裡就不重複，改帶你看比較少人聊的地方。
 
-<div class="photo wide"><b>放照片</b>神社裡的貓、貓造型的石像或繪馬（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-cat-shrines-japan-1.svg" alt="鳥居前的三花貓、石貓和繪馬" loading="lazy"></figure>
 
 ## 為什麼日本人會拜貓？蠶、魚和老鼠
 

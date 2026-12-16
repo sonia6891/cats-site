@@ -40,7 +40,7 @@ draft: true
 
 순탄하기만 했던 것도 아니에요. 2012년에는 고고학 당국이 보호소에 유적에서 나가 달라고 요구해서 큰 반발이 있었어요. 보도에 따르면 3만 명 넘는 사람이 보호소를 남겨 달라는 서명에 참여했대요. 결국 양쪽이 타협해서 보호소는 그대로 남게 됐어요.
 
-<div class="photo wide"><b>放照片</b>庇護所的樓梯入口，或在遺跡石柱上睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="로마 유적 기둥 위에서 자는 고양이들" loading="lazy"></figure>
 
 ## 가는 법과 가기 좋은 때
 

@@ -12,7 +12,7 @@ A silvery-gray coat, black tabby stripes and big round eyes. For a lot of people
 
 This is the American Shorthair post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>美短身上的虎斑花紋</div>
+<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="Silver tabby with a swirl pattern" loading="lazy"></figure>
 
 ## Where Do American Shorthairs Come From?
 

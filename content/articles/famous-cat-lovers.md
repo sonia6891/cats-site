@@ -12,7 +12,7 @@ draft: true
 
 這篇我們挑了幾位查得到可靠紀錄的愛貓名人，從美國、英國到日本和中國，也把一個流傳很廣、但其實**查不到證據**的故事拿出來講清楚：牛頓真的發明了貓門嗎？海明威和他的六趾貓太有名了，我們另外寫在 [海明威故居的六趾貓](/hemingway-home-cats/)，這裡就不重複。
 
-<div class="photo wide"><b>放照片</b>貓窩在書桌、筆記本或鍵盤旁邊</div>
+<figure class="illust wide"><img src="/img/ill-famous-cat-lovers-1.svg" alt="橘貓趴在書桌筆記本旁" loading="lazy"></figure>
 
 ## 馬克吐溫：出門旅行還要「租貓」
 

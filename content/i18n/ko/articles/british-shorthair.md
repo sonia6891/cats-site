@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 브리티시 숏헤어 편이에요.
 
-<div class="photo wide"><b>放照片</b>英短圓圓的臉</div>
+<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="쿠션에 앉은 동그란 얼굴 브리티시 숏헤어" loading="lazy"></figure>
 
 ## 브숏은 어떻게 생겨났을까?
 

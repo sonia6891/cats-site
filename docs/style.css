@@ -311,3 +311,5 @@ main section { margin-bottom: 38px; }
 .breed dt { color:var(--ink-2); }
 .breed dd { margin:0; font-weight:700; }
 .breed .more { font-weight:800; font-size:.9rem; }
+.illust { margin: 1.5rem 0; }
+.illust img { width: 100%; height: auto; border-radius: 18px; box-shadow: var(--shadow); display: block; background: #fffdf9; }

@@ -12,7 +12,7 @@ A fluffy long coat, big round eyes, lying quietly on the sofa. The Persian cat i
 
 This is the Persian cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>波斯貓蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="Fluffy Persian lounging on a cushion" loading="lazy"></figure>
 
 ## Where Do Persian Cats Come From?
 

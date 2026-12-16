@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 라가머핀 편이에요.
 
-<div class="photo wide"><b>放照片</b>襤褸貓圓圓的大眼睛和蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="동그란 눈의 복슬복슬한 라가머핀" loading="lazy"></figure>
 
 ## 라가머핀은 어떻게 생겨났을까?
 

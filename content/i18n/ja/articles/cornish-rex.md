@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のコーニッシュレックス編です。
 
-<div class="photo wide"><b>放照片</b>柯尼斯捲毛貓側面，看得到波浪捲毛和拱起來的背</div>
+<figure class="illust wide"><img src="/img/ill-cornish-rex-1.svg" alt="背中が弓なりの巻き毛の猫" loading="lazy"></figure>
 
 ## コーニッシュレックスはどうやって生まれたの？
 
@@ -77,7 +77,7 @@ CFAの記事によると、多くの飼い主がコーニッシュレックス�
 
 台湾ではコーニッシュレックスはあまり見かけませんが、品種猫が飼育放棄されることもあるので、まずは保護施設や預かりボランティアに聞いてみてください。遊び好きで甘えん坊な性格にひかれたのなら、同じように人なつこい [ミックス猫](/ja/mixed-breed-cats/) もたくさんいます。どうしても買う場合は、親猫の健康状態を説明してくれて、血液型検査もしている、きちんとしたブリーダーを選びましょう。
 
-<div class="photo"><b>放照片</b>柯尼斯捲毛貓窩在毯子裡取暖</div>
+<figure class="illust"><img src="/img/ill-cornish-rex-2.svg" alt="毛布にくるまるコーニッシュレックス" loading="lazy"></figure>
 
 ## よくある質問
 

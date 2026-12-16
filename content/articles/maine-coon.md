@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的緬因貓篇。
 
-<div class="photo wide"><b>放照片</b>緬因貓耳朵上的簇毛和蓬蓬的尾巴</div>
+<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="耳尖有簇毛、尾巴蓬蓬的緬因貓" loading="lazy"></figure>
 
 ## 緬因貓是怎麼來的？
 

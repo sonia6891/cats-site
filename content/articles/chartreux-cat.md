@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的夏特爾貓篇。
 
-<div class="photo wide"><b>放照片</b>夏特爾貓的藍灰色毛和銅橘色眼睛</div>
+<figure class="illust wide"><img src="/img/ill-chartreux-cat-1.svg" alt="藍灰毛、銅橘色眼睛的夏特爾貓" loading="lazy"></figure>
 
 ## 夏特爾貓是怎麼來的？
 

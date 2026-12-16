@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のコラット編です。
 
-<div class="photo wide"><b>放照片</b>呵叻貓的心形臉和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-korat-cat-1.svg" alt="ハート形の顔に緑の目のコラット" loading="lazy"></figure>
 
 ## タイの猫、コラットはどうやって生まれたの？
 

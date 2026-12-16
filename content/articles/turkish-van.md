@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的土耳其梵貓篇。
 
-<div class="photo wide"><b>放照片</b>土耳其梵貓白色身體配紅棕色頭部和尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="湖邊用腳掌碰水的土耳其梵貓" loading="lazy"></figure>
 
 ## 土耳其梵貓是怎麼來的？
 

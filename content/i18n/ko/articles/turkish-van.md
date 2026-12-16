@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 터키시 반 편이에요.
 
-<div class="photo wide"><b>放照片</b>土耳其梵貓白色身體配紅棕色頭部和尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="호숫가에서 물을 만지는 터키시 반" loading="lazy"></figure>
 
 ## 터키시 반은 어떻게 생겨났을까?
 

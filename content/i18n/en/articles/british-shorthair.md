@@ -12,7 +12,7 @@ A round face, a chunky body, a thick coat like a plush toy, and a look that says
 
 This is the British Shorthair post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>英短圓圓的臉</div>
+<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="Round-faced blue British Shorthair on cushion" loading="lazy"></figure>
 
 ## Where Do British Shorthairs Come From?
 

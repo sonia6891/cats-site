@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 코랏 편이에요.
 
-<div class="photo wide"><b>放照片</b>呵叻貓的心形臉和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-korat-cat-1.svg" alt="하트 얼굴에 초록 눈의 코랏" loading="lazy"></figure>
 
 ## 태국 고양이 코랏은 어떻게 생겨났을까?
 

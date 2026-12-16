@@ -12,7 +12,7 @@ If the Siamese feels too loud and too skinny, and the Burmese too stocky, the To
 
 This is the Tonkinese post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>東奇尼貓藍綠色的眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="Tonkinese peeking with aqua eyes" loading="lazy"></figure>
 
 ## Where Does the Tonkinese Cat Come From?
 
@@ -78,7 +78,7 @@ Less suited to: people who are often out all day, people who want a quiet, indep
 
 Tonkinese are very rare in Taiwan, but shelters and foster homes there often have cats with some Siamese in them, and some have beautiful pale, shaded coats too. There are also plenty of lively, people-loving [mixed-breed cats](/en/mixed-breed-cats/). If you really do want to buy, please find a legal breeder who's willing to show you the parent cats' DNA tests and health records.
 
-<div class="photo"><b>放照片</b>貂色、重點色、單色三種東奇尼放在一起比較</div>
+<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="Mink, point and solid Tonkinese cats" loading="lazy"></figure>
 
 ## FAQ
 

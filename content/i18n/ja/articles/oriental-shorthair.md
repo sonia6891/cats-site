@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のオリエンタルショートヘア編です。
 
-<div class="photo wide"><b>放照片</b>東方短毛貓的大耳朵和側臉</div>
+<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="大きな耳のオリエンタルの横顔" loading="lazy"></figure>
 
 ## オリエンタルショートヘアはどうやって生まれたの？
 

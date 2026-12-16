@@ -12,7 +12,7 @@ draft: true
 
 田代島の基本情報とアクセスは [日本の猫スポットまとめ](/ja/japan-cat-spots/) に書きました。この記事では、ゆっくりお話ししたいと思います。猫はどうやってこの島に住みついたのか、あの猫神社にはどんな物語があるのか、そしてこの島がここ十数年で何を経験してきたのか。
 
-<div class="photo wide"><b>放照片</b>田代島的港口、貓神社，或島上的貓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-tashirojima-cat-island-1.svg" alt="港の猫たちと丘の上の猫神社" loading="lazy"></figure>
 
 ## とても小さくて、人の少ない島
 

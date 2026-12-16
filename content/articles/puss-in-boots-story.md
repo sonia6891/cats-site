@@ -12,7 +12,7 @@ draft: true
 
 這就是〈穿長靴的貓〉的開頭。很多人是從卡通或電影認識這隻貓的，但牠其實是一個流傳了好幾百年的歐洲民間故事。這篇我們不談電影，只回頭看故事本身：它最早寫在哪裡、不同版本差在哪、為什麼格林兄弟後來把牠拿掉了。
 
-<div class="photo wide"><b>放照片</b>一隻坐得很挺、像在「談生意」的貓（自家貓也可以）</div>
+<figure class="illust wide"><img src="/img/ill-puss-in-boots-story-1.svg" alt="戴羽毛帽、穿長靴的橘貓" loading="lazy"></figure>
 
 ## 故事大概在說什麼？
 

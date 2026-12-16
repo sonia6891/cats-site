@@ -12,7 +12,7 @@ draft: true
 
 하지만 '꼬리가 없다'는 건 단순히 생김새만의 문제가 아니에요. 척추 발달에 영향을 주는 유전자에서 오는 특징이거든요. 이 글에서는 귀여운 점과 조심해야 할 점을 모두 분명하게 이야기할게요. 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 맹크스 편이에요.
 
-<div class="photo wide"><b>放照片</b>曼島貓圓圓的屁股和後腿</div>
+<figure class="illust wide"><img src="/img/ill-manx-cat-1.svg" alt="꼬리 없는 맹크스의 둥근 엉덩이" loading="lazy"></figure>
 
 ## 맹크스는 어떻게 생겨났을까?
 

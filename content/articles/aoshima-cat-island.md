@@ -14,7 +14,7 @@ draft: true
 
 青島的基本交通我們在 [日本貓咪景點整理](/japan-cat-spots/) 寫過。這篇想好好講這座島的故事：它從哪裡來、怎麼紅起來，以及現在去看貓，應該抱著什麼樣的心情。
 
-<div class="photo wide"><b>放照片</b>青島的港口、餵食區，或島上的貓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-aoshima-cat-island-1.svg" alt="青島港邊碼頭上等著吃飯的貓咪們" loading="lazy"></figure>
 
 ## 一座沙丁魚漁村
 

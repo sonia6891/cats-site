@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的阿比西尼亞貓篇。
 
-<div class="photo wide"><b>放照片</b>阿比西尼亞貓的大耳朵和紅棕色毛</div>
+<figure class="illust wide"><img src="/img/ill-abyssinian-cat-1.svg" alt="紅棕色大耳朵的阿比西尼亞貓坐在貓跳台上" loading="lazy"></figure>
 
 ## 阿比西尼亞貓是怎麼來的？
 

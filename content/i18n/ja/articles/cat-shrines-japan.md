@@ -12,7 +12,7 @@ draft: true
 
 この記事では、猫にまつわる神社やお寺をいくつか取り上げ、それぞれ先に伝説を、そのあとに確かめられる資料を紹介します。招き猫発祥の地とされる豪徳寺と今戸神社の話は [招き猫の由来](/ja/maneki-neko-legend/) に書いたので、ここでは繰り返さず、あまり話題にならない場所をご案内しますね。
 
-<div class="photo wide"><b>放照片</b>神社裡的貓、貓造型的石像或繪馬（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-cat-shrines-japan-1.svg" alt="鳥居の前の三毛猫と石の猫と絵馬" loading="lazy"></figure>
 
 ## 日本の人はなぜ猫をまつるの？カイコと魚とネズミ
 

@@ -12,7 +12,7 @@ A big body, soft, fluffy long fur and big round eyes, and when you pick one up i
 
 This is the RagaMuffin post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>襤褸貓圓圓的大眼睛和蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="Fluffy RagaMuffin with big round eyes" loading="lazy"></figure>
 
 ## Where Does the RagaMuffin Come From?
 

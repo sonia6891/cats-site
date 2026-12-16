@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のロシアンブルー編です。
 
-<div class="photo wide"><b>放照片</b>俄羅斯藍貓的綠眼睛和銀藍色毛</div>
+<figure class="illust wide"><img src="/img/ill-russian-blue-1.svg" alt="窓辺に座る緑の目のロシアンブルー" loading="lazy"></figure>
 
 ## ロシアンブルーはどうやって生まれたの？
 
@@ -72,7 +72,7 @@ draft: true
 
 ロシアンブルーはどこにでもいる品種ではありませんが、保護施設や預かりボランティアのところで、グレーがかったブルーの品種猫や、ロシアンブルーの血が入った猫に出会えることもあります。[ミックス猫](/ja/mixed-breed-cats/) にも目を向けてみてください。グレーのミックス猫も同じように静かでかわいく、性格もいろいろです。どうしても買う場合は、親猫や健康診断の記録を見せてくれるきちんとしたブリーダーを選び、「純血種」という言葉だけで決めないようにしましょう。
 
-<div class="photo"><b>放照片</b>俄藍坐在窗邊或高處</div>
+<figure class="illust"><img src="/img/ill-russian-blue-2.svg" alt="窓辺の棚に座る緑の目のロシアンブルー" loading="lazy"></figure>
 
 ## よくある質問
 

@@ -12,7 +12,7 @@ When people start thinking about getting a cat, one of the first questions is of
 
 First, where we stand: a breed is only a rough guide, **every cat's personality is different**, and the cats you'll see most often, and the ones that most need a home, are actually [mixed-breed cats](/en/mixed-breed-cats/) with no breed at all. We'll talk about them properly at the end.
 
-<div class="photo wide"><b>放照片</b>幾種不同品種的貓排在一起，或一張你喜歡的貓照片</div>
+<figure class="illust wide"><img src="/img/ill-cat-breeds-guide-1.svg" alt="Six cat breeds sitting in a row" loading="lazy"></figure>
 
 ## Cat Breed Comparison — 15 Popular Breeds at a Glance
 
@@ -135,7 +135,7 @@ After all this talk about breeds, this is the part we most want to get across.
 
 **If you really do want to buy a purebred cat**, please find a legally registered breeder who's willing to show you the parent cats and their health records. Don't buy a cat of unknown origin just because it's cheap or "you can take it home today," and don't support breeding that deliberately exaggerates physical features in ways that cause cats pain.
 
-<div class="photo"><b>放照片</b>收容所或中途的貓</div>
+<figure class="illust"><img src="/img/ill-cat-breeds-guide-2.svg" alt="Shelter cats waiting for a home" loading="lazy"></figure>
 
 Whichever cat you choose, they'll be with you for around 15 years, maybe longer. Choosing a cat that fits your life matters much more than choosing a popular breed.
 

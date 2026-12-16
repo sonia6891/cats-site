@@ -12,7 +12,7 @@ On Key West, the little island at the southernmost tip of Florida, there's an ol
 
 We briefly introduced these six-toed cats in [Famous Cats in History](/en/famous-cats-in-history/). This post is all about the house: where the story comes from, what's documented, what deserves a question mark, and what to know if you want to visit.
 
-<div class="photo wide"><b>放照片</b>海明威故居的貓（花園、走廊或那雙大腳掌）</div>
+<figure class="illust wide"><img src="/img/ill-hemingway-home-cats-1.svg" alt="Six-toed cat waving outside a villa" loading="lazy"></figure>
 
 ## The House and Hemingway
 

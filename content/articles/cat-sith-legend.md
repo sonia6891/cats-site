@@ -12,7 +12,7 @@ draft: true
 
 這就是蘇格蘭傳說裡的 Cat Sìth（也寫作 Cait Sìth、Cat Sidhe，中文常音譯成「凱特西」）。我們在 [世界神話與傳說裡的貓](/cats-in-world-myths/) 用一小段介紹過牠，這篇把牠的故事、出處，還有 1980 年代那隻「真的被抓到」的黑貓，一次講清楚。
 
-<div class="photo wide"><b>放照片</b>一隻胸口有白斑的黑貓（自家貓或朋友的貓），或蘇格蘭高地的風景</div>
+<figure class="illust wide"><img src="/img/ill-cat-sith-legend-1.svg" alt="蘇格蘭高地上胸口白斑的黑貓和一碟牛奶" loading="lazy"></figure>
 
 ## Cat Sìth 是什麼？
 

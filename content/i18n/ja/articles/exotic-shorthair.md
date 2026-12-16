@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のエキゾチックショートヘア編です。
 
-<div class="photo wide"><b>放照片</b>加菲貓扁扁的臉和大眼睛</div>
+<figure class="illust wide"><img src="/img/ill-exotic-shorthair-1.svg" alt="平たい顔と丸い目のエキゾチック" loading="lazy"></figure>
 
 ## エキゾチックショートヘアはどうやって生まれたの？
 

@@ -14,7 +14,7 @@ The easiest mistake to make with your first cat is buying way too much at once. 
 
 This is the checklist we put together. It's split into three parts: "must-haves before your cat comes home," "things to do in the first week," and "stuff you can buy later."
 
-<div class="photo wide"><b>放照片</b>你家貓第一天回家的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-1.svg" alt="New kitten peeking out of its carrier" loading="lazy"></figure>
 
 ## What to Buy for a New Cat — 6 Must-Haves Before Day One
 
@@ -35,7 +35,7 @@ Ask whoever was looking after the cat which litter they used, and start with the
 
 <span class="todo">【你家用哪種砂？豆腐砂、礦砂還是松木砂？用起來的感覺寫一句。】</span>
 
-<div class="photo"><b>放照片</b>你家的貓砂盆</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-2.svg" alt="Litter box, scoop, and a tuxedo cat" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓砂盆、貓砂的連結 -->
 
@@ -59,7 +59,7 @@ Your cat is going to scratch things, no question. Rather than letting them go at
 
 A cat that's just come home will usually hide first, and that's completely normal. Set out a cardboard box or a covered bed so they feel safe, and don't drag them out.
 
-<div class="photo"><b>放照片</b>貓躲在紙箱或窩裡</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="Tuxedo cat peeking out of a box" loading="lazy"></figure>
 
 ## Things to Do in the First Week
 
@@ -90,7 +90,7 @@ A cat that's just come home will usually hide first, and that's completely norma
 
 ## Wrapping Up
 
-<div class="photo wide"><b>放照片</b>你和貓的合照，或貓現在的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-4.svg" alt="Owner petting their cat at home" loading="lazy"></figure>
 
 In the first week, your cat might hide and not eat much. Just give them some time. You don't have to buy the best version of everything all at once. Get the 6 things above ready, and fill in the rest as you learn your cat's habits.
 

@@ -31,7 +31,7 @@ keywords: 고양이 정수기 추천, 무선 정수기, 고양이 정수기 세�
 <li><img src="/img/i-water.svg" alt=""><b>수위가 보임</b><span>물이 없으면 바로 알 수 있어요</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>飲水機拆開的所有零件</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="분해한 정수기 부품을 보는 고양이" loading="lazy"></figure>
 
 ## 고양이 정수기 세척할 때
 
@@ -42,7 +42,7 @@ keywords: 고양이 정수기 추천, 무선 정수기, 고양이 정수기 세�
 <li><b>필터 교체</b><br>포장에 적힌 주기대로 바꾸고, 미루지 마세요.</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你洗飲水機的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-2.svg" alt="급수기 세척을 지켜보는 고양이" loading="lazy"></figure>
 
 ## 무선 정수기, 아니면 유선?
 

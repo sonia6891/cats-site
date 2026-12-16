@@ -14,7 +14,7 @@ draft: true
 
 [世界の猫スポットまとめ](/ja/world-cat-destinations/) でも少しだけ紹介しましたが、この記事では伝説と史料と今のようすを、きちんと分けてお話しします。
 
-<div class="photo wide"><b>放照片</b>修道院的石頭迴廊，或在庭院裡曬太陽的貓</div>
+<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="修道院の回廊前で日向ぼっこする猫" loading="lazy"></figure>
 
 ## 伝説：船いっぱいの猫と、島じゅうの蛇
 

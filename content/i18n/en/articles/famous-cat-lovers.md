@@ -12,7 +12,7 @@ In history books, some people are great writers, great statesmen or pioneers of 
 
 In this post we've picked a few famous cat lovers with reliable records, from the US and Britain to Japan and China. We'll also set the record straight on a widely shared story that actually **has no evidence behind it**: did Newton really invent the cat flap? Hemingway and his six-toed cats are so famous that we've written about them separately in [The Six-Toed Cats of the Hemingway Home](/en/hemingway-home-cats/), so we won't repeat them here.
 
-<div class="photo wide"><b>放照片</b>貓窩在書桌、筆記本或鍵盤旁邊</div>
+<figure class="illust wide"><img src="/img/ill-famous-cat-lovers-1.svg" alt="Orange cat lying by a desk notebook" loading="lazy"></figure>
 
 ## Mark Twain — He Even "Rented" Cats When He Traveled
 

@@ -20,7 +20,7 @@ keywords: 賃貸 猫, 猫 壁 傷 対策, 猫 臭い 対策, 敷金
 <li><b>退去時の扱いを確認</b><br>たとえば壁を塗り直す必要があるか、クリーニング代はどう計算するかなど、先に決めておけば揉めにくくなります。</li>
 </ol>
 
-<div class="photo wide"><b>放照片</b>剛搬進來空房間的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-1.svg" alt="空き部屋の段ボールで遊ぶ猫たち" loading="lazy"></figure>
 
 ## 壁やソファの傷対策
 
@@ -32,7 +32,7 @@ keywords: 賃貸 猫, 猫 壁 傷 対策, 猫 臭い 対策, 敷金
 
 爪とぎは猫の本能なので、叱っても意味がありません。大事なのは、**もっとひっかきたくなるもの**を用意してあげること。縦置きタイプも横置きタイプも試してみて、うちの猫がどっちを気に入るか見てみましょう。
 
-<div class="photo"><b>放照片</b>貓在抓板上抓的樣子</div>
+<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="爪とぎポールで爪をとぐ猫" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ keywords: 賃貸 猫, 猫 壁 傷 対策, 猫 臭い 対策, 敷金
 
 傷んでいるところがあれば、自分で業者を探して直すのか、敷金から差し引いてもらうのか、大家さんと相談して、話がまとまってから進めましょう。
 
-<div class="photo wide"><b>放照片</b>貓在新家窩著的樣子</div>
+<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="引っ越し箱のそばでベッドで眠る猫" loading="lazy"></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

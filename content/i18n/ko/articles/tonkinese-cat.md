@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 통키니즈 편이에요.
 
-<div class="photo wide"><b>放照片</b>東奇尼貓藍綠色的眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="청록색 눈으로 엿보는 통키니즈" loading="lazy"></figure>
 
 ## 통키니즈 고양이는 어떻게 생겨났을까?
 
@@ -78,7 +78,7 @@ draft: true
 
 통키니즈는 대만에서 아주 보기 드물지만, 보호소나 임시 보호처에는 샴의 피가 섞인 고양이가 자주 있고, 그중에는 아주 예쁜 옅은 그러데이션 털을 가진 아이도 있어요. [믹스묘](/ko/mixed-breed-cats/) 중에도 활발하고 사람을 좋아하는 아이가 많아요. 꼭 분양받아야 한다면 부모 고양이의 유전자 검사와 건강 기록을 보여 주는 합법적인 브리더를 찾으세요.
 
-<div class="photo"><b>放照片</b>貂色、重點色、單色三種東奇尼放在一起比較</div>
+<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="밍크, 포인트, 솔리드 통키니즈" loading="lazy"></figure>
 
 ## 자주 묻는 질문
 

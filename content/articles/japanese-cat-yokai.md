@@ -12,7 +12,7 @@ draft: true
 
 同一種動物，怎麼會同時是福神和妖怪？這篇我們就來聊聊日本最有名的幾種貓妖怪：貓又、化貓，還有讓一個藩主頭痛的「鍋島化貓騷動」。故事有點毛，但我們保證不嚇人。
 
-<div class="photo"><b>放照片</b>夜裡的貓，或浮世繪風格的貓妖插畫（注意版權）</div>
+<figure class="illust"><img src="/img/ill-japanese-cat-yokai-1.svg" alt="月夜屋頂上的雙尾貓又" loading="lazy"></figure>
 
 ## 貓又（猫又／ねこまた）：從山裡的怪獸到家裡的老貓
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的暹羅貓篇。
 
-<div class="photo wide"><b>放照片</b>暹羅貓的藍眼睛和深色臉</div>
+<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="深色臉、藍眼睛的暹羅貓" loading="lazy"></figure>
 
 ## 暹羅貓是怎麼來的？
 
@@ -77,7 +77,7 @@ draft: true
 
 暹羅很熱門，被棄養的也不少，收容所和中途常常會有暹羅或帶有暹羅血統的貓。很多 [米克斯](/mixed-breed-cats/) 也有重點色，一樣愛講話、愛黏人。如果真的要買，請找願意讓你看父母貓和健康檢查紀錄的合法繁殖者。
 
-<div class="photo"><b>放照片</b>暹羅貓跟人互動或「講話」的樣子</div>
+<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="暹羅貓張嘴對沙發上的人說話" loading="lazy"></figure>
 
 ## 常見問題
 

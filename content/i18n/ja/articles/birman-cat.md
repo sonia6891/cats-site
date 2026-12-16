@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のバーマン編です。
 
-<div class="photo wide"><b>放照片</b>伯曼貓的藍眼睛和白手套</div>
+<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="青い目と白い手袋のバーマン" loading="lazy"></figure>
 
 ## バーマンはどうやって生まれたの？
 

@@ -12,7 +12,7 @@ draft: true
 
 ここはロシア・サンクトペテルブルクの国立エルミタージュ美術館（State Hermitage Museum）。本館は、かつて皇帝が暮らした冬宮です。この記事では館猫の由来といまの暮らしを紹介し、最後にロシアの民話に出てくる猫の話もします。先にお断りしておくと、館猫の初期の話には「といわれている」ものがかなり多いので、そこははっきり分けて書きますね。
 
-<div class="photo wide"><b>放照片</b>冬宮建築或聖彼得堡街頭的貓</div>
+<figure class="illust wide"><img src="/img/ill-hermitage-museum-cats-1.svg" alt="冬宮の前、雪の上の猫たち" loading="lazy"></figure>
 
 ## 始まりは女帝の命令
 

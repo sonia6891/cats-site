@@ -12,7 +12,7 @@ draft: true
 
 這篇把曼赤肯的由來、短腿的原理和健康上的爭議整理出來，讓你自己判斷。這篇是 [熱門貓咪品種總整理](/cat-breeds-guide/) 的曼赤肯篇。
 
-<div class="photo wide"><b>放照片</b>曼赤肯站起來的樣子</div>
+<figure class="illust wide"><img src="/img/ill-munchkin-cat-1.svg" alt="短腿曼赤肯站起來縮著前腳" loading="lazy"></figure>
 
 ## 曼赤肯是怎麼來的？
 

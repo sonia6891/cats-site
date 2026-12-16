@@ -40,7 +40,7 @@ draft: true
 
 ここもずっと順調だったわけではありません。2012年には、遺跡を管理する当局が保護区に遺跡からの立ち退きを求め、大きな反発が起きました。報道によると、3万人以上が残留を支持する署名をしたそうです。その後、両者が歩み寄り、保護区は残ることになりました。
 
-<div class="photo wide"><b>放照片</b>庇護所的樓梯入口，或在遺跡石柱上睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="ローマの遺跡の柱で眠る猫たち" loading="lazy"></figure>
 
 ## 行き方とおすすめの時期
 

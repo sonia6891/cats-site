@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のジャパニーズボブテイル編です。
 
-<div class="photo wide"><b>放照片</b>三花日本短尾貓的短尾巴</div>
+<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="前足を上げる三毛のジャパニーズボブテイル" loading="lazy"></figure>
 
 ## ジャパニーズボブテイルはどうやって生まれたの？
 

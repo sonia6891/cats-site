@@ -12,7 +12,7 @@ Blue eyes, long fur, soft and floppy when you pick them up: the Ragdoll is proba
 
 This is the Ragdoll post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>布偶貓的藍眼睛特寫</div>
+<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="Blue-eyed colorpoint Ragdoll" loading="lazy"></figure>
 
 ## Where Do Ragdolls Come From?
 

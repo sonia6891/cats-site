@@ -12,7 +12,7 @@ draft: true
 
 牠的工作是抓老鼠，保護船上的糧食、繩索和貨物；下了班，牠是水手們在漫長航程裡少數能抱一抱的溫暖。這篇我們來看看貓怎麼跟著人類出海、水手們對貓有哪些說法，還有幾隻真實存在、被寫進歷史的船貓。
 
-<div class="photo wide"><b>放照片</b>一隻趴在碼頭、船邊或漁港的貓</div>
+<figure class="illust wide"><img src="/img/ill-ships-cats-history-1.svg" alt="趴在漁港碼頭上的橘白貓" loading="lazy"></figure>
 
 ## 船上為什麼要養貓？
 

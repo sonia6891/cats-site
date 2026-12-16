@@ -12,7 +12,7 @@ keywords: 自動給餌器 猫 おすすめ, 夜勤 猫, 共働き 猫
 
 生活リズムがまわりの人と昼夜逆転していても、猫のお世話はちゃんとできます。猫はもともとひとりで過ごすのが得意なので、ちょっと大変なのは**ごはんの時間**と**水**のことくらい。この2つを機械に手伝ってもらえば、人のほうはずいぶん楽になります。
 
-<div class="photo wide"><b>放照片</b>你下班回家時貓在門口等的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-1.svg" alt="明け方に玄関で待つ茶トラ猫" loading="lazy"></figure>
 
 ## まず考えたい：機械に何をしてほしい？
 
@@ -34,7 +34,7 @@ keywords: 自動給餌器 猫 おすすめ, 夜勤 猫, 共働き 猫
 <li><b>アプリは必要？</b><br>アプリがあれば、仕事中でも時間を変えたり、ごはんが出た記録を見たりできます。アプリなしは設定が少し面倒ですが、ネットが切れる心配はありません。</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你家的餵食器</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-2.svg" alt="夜、自動給餌器のそばの茶トラ" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放自動餵食器的連結 -->
 
@@ -44,7 +44,7 @@ keywords: 自動給餌器 猫 おすすめ, 夜勤 猫, 共働き 猫
 
 くわしくは別の記事にまとめました：[猫の給水器、掃除しやすいのはどれ？](/ja/cat-water-fountain/)
 
-<div class="photo"><b>放照片</b>貓在飲水機喝水</div>
+<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="夜に給水器で水を飲む猫" loading="lazy"></figure>
 
 ## 機械にまかせきりはNG
 
@@ -60,4 +60,4 @@ keywords: 自動給餌器 猫 おすすめ, 夜勤 猫, 共働き 猫
 
 <span class="todo">【寫你們家實際的時間表，例如：幾點出第一餐、幾點出第二餐、下班回家先做什麼。這段最有參考價值。】</span>
 
-<div class="photo wide"><b>放照片</b>你下班回家後陪貓的樣子</div>
+<figure class="illust wide"><img src="/img/ill-night-shift-feeder-4.svg" alt="夜勤明けに膝の猫をなでる" loading="lazy"></figure>

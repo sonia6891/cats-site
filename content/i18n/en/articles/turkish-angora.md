@@ -12,7 +12,7 @@ A snow-white, silky long coat, a long, slender body, odd eyes (one blue, one gol
 
 This is the Turkish Angora post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>白色土耳其安哥拉貓的異色眼睛和蓬鬆尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="White odd-eyed Angora with plume tail" loading="lazy"></figure>
 
 ## Where Does the Turkish Angora Come From?
 
@@ -74,7 +74,7 @@ Less suited to: people who want a quiet cat that curls up in their lap, or homes
 
 There aren't many purebred Angoras in Taiwan, but shelters and foster homes there often have white longhaired cats, including odd-eyed [mixed-breed cats](/en/mixed-breed-cats/) that are just as beautiful and just as full of personality. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and explain their hearing and health checks.
 
-<div class="photo"><b>放照片</b>安哥拉貓待在高處或貓跳台上的樣子</div>
+<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="White Angora atop a tall cat tree" loading="lazy"></figure>
 
 ## FAQ
 

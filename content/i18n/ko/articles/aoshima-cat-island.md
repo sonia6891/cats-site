@@ -14,7 +14,7 @@ draft: true
 
 아오시마의 기본 교통편은 [일본 고양이섬과 고양이 신사, 마네키네코 절까지](/ko/japan-cat-spots/)에 썼어요. 이 글에서는 이 섬의 이야기를 제대로 해 보고 싶어요. 섬이 어디서 왔고, 어떻게 유명해졌고, 지금 고양이를 보러 간다면 어떤 마음으로 가야 할지요.
 
-<div class="photo wide"><b>放照片</b>青島的港口、餵食區，或島上的貓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-aoshima-cat-island-1.svg" alt="아오시마 항구에서 밥을 기다리는 고양이들" loading="lazy"></figure>
 
 ## 정어리잡이 어촌
 

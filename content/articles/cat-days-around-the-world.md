@@ -12,7 +12,7 @@ draft: true
 
 更有趣的是，這些貓節幾乎都不是政府訂的，而是由愛貓的人、雜誌、博物館或動物保護團體發起，後來慢慢大家都跟著過。這篇我們把幾個最常聽到的貓節整理起來，每一個都查了是**誰發起、哪一年開始、為什麼選這天**。查不到的地方，我們也會老實說。
 
-<div class="photo wide"><b>放照片</b>貓咪戴著小帽子或在生日蛋糕旁邊（自家貓也可以）</div>
+<figure class="illust wide"><img src="/img/ill-cat-days-around-the-world-1.svg" alt="戴派對帽的貓和生日蛋糕" loading="lazy"></figure>
 
 ## 先看一張表
 

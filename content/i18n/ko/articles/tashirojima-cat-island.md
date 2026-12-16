@@ -12,7 +12,7 @@ draft: true
 
 타시로지마의 기본 정보와 교통편은 [일본 고양이섬과 고양이 신사, 마네키네코 절까지](/ko/japan-cat-spots/)에 썼어요. 이 글에서는 천천히 이야기해 보고 싶어요. 고양이가 어떻게 이 섬에 자리를 잡았는지, 그 고양이 신사 뒤에 어떤 이야기가 있는지, 그리고 이 섬이 지난 십여 년 동안 무엇을 겪었는지요.
 
-<div class="photo wide"><b>放照片</b>田代島的港口、貓神社，或島上的貓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-tashirojima-cat-island-1.svg" alt="항구 고양이들과 언덕 위 고양이 신사" loading="lazy"></figure>
 
 ## 아주 작고, 사람도 적은 섬
 

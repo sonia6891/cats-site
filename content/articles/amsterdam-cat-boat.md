@@ -12,7 +12,7 @@ draft: true
 
 我們在 [全球貓咪夢幻景點總整理](/world-cat-destinations/) 介紹過它一小段。這篇把它的故事講完整：一位女士、一棵樹、幾艘船，還有它到今天怎麼繼續運作。
 
-<div class="photo wide"><b>放照片</b>貓船停在運河邊的樣子，或船艙裡睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="運河上的貓船，貓咪在船頂和窗邊" loading="lazy"></figure>
 
 ## 從一棵樹下的貓媽媽開始
 

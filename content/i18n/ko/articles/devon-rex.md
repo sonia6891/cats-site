@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 데본렉스 편이에요.
 
-<div class="photo wide"><b>放照片</b>德文捲毛貓的大耳朵和大眼睛</div>
+<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="큰 귀와 곱슬털의 데본렉스" loading="lazy"></figure>
 
 ## 데본렉스는 어떻게 생겨났을까?
 
@@ -37,7 +37,7 @@ draft: true
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<div class="photo"><b>放照片</b>德文捲毛貓身上波浪狀的捲毛</div>
+<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="담요 위 곱슬털 데본 렉스" loading="lazy"></figure>
 
 ## 어떻게 돌봐야 할까?
 

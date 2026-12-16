@@ -12,7 +12,7 @@ draft: true
 
 [歴史の有名な猫](/ja/famous-cats-in-history/) でもこの6本指の猫たちを少しだけ紹介しました。この記事は、この家のためだけに書いています。話はどこから来たのか、どこまでが記録でたしかめられて、どこに「？」をつけるべきか、そして訪ねるなら知っておきたいこと。
 
-<div class="photo wide"><b>放照片</b>海明威故居的貓（花園、走廊或那雙大腳掌）</div>
+<figure class="illust wide"><img src="/img/ill-hemingway-home-cats-1.svg" alt="洋館の前で六本指の足を見せる猫" loading="lazy"></figure>
 
 ## この家とヘミングウェイ
 

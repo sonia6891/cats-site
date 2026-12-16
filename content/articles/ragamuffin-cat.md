@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的襤褸貓篇。
 
-<div class="photo wide"><b>放照片</b>襤褸貓圓圓的大眼睛和蓬蓬的長毛</div>
+<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="大圓眼、毛蓬蓬的襤褸貓" loading="lazy"></figure>
 
 ## 襤褸貓是怎麼來的？
 

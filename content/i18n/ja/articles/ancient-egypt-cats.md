@@ -12,7 +12,7 @@ draft: true
 
 この記事では、好奇心いっぱいの探偵になったつもりで、猫が人間の暮らしに入ってきたところから、猫の女神バステト（Bastet）とその聖地まで順に見ていきます。最後に「伝説」と「証拠」を並べて比べてみましょう。
 
-<div class="photo"><b>放照片</b>博物館裡的貓木乃伊或芭絲特雕像</div>
+<figure class="illust"><img src="/img/ill-ancient-egypt-cats-1.svg" alt="博物館の猫のミイラとバステト像" loading="lazy"></figure>
 
 ## 猫の家畜化の起源：猫はいつ人間の暮らしに入ってきた？
 

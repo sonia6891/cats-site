@@ -12,7 +12,7 @@ Dark spots scattered across a silver coat, an "M" marking on the forehead, and a
 
 This is the Egyptian Mau post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>銀色埃及貓身上的斑點和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="Silver spotted Egyptian Mau with green eyes" loading="lazy"></figure>
 
 ## Where Does the Egyptian Mau Come From?
 
@@ -78,7 +78,7 @@ Less suited to: homes with lots of visitors, people who want a cat that cuddles 
 
 The Egyptian Mau is very rare in Taiwan. Shelters there actually have plenty of spotted and tabby [mixed-breed cats](/en/mixed-breed-cats/) that are just as active and just as beautiful. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and their health check records, and watch out for people passing off an ordinary spotted mixed-breed as an Egyptian Mau.
 
-<div class="photo"><b>放照片</b>埃及貓在跑跳或玩逗貓棒的樣子</div>
+<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="Egyptian Mau leaping at a feather toy" loading="lazy"></figure>
 
 ## FAQ
 

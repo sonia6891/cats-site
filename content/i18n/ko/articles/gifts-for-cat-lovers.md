@@ -21,7 +21,7 @@ keywords: 고양이 집사 선물, 고양이 굿즈 선물
 <li><img src="/img/i-hideout.svg" alt=""><b>숨숨집, 고양이 담요</b><span>겨울에 특히 인기예요</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>你家貓玩玩具的樣子</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-1.svg" alt="깃털 장난감을 치는 치즈 고양이" loading="lazy"></figure>
 
 **작은 팁**: 사료와 모래는 선물로는 별로 추천하지 않아요. 고양이마다 먹는 것, 쓰는 게 다 달라서 바꾸면 안 먹거나 안 쓸 수도 있어요.
 
@@ -34,7 +34,7 @@ keywords: 고양이 집사 선물, 고양이 굿즈 선물
 <li><img src="/img/i-plane.svg" alt=""><b>고양이 명소 여행</b><span>같이 고양이 보러 가기</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>貓周邊小物擺在一起</div>
+<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="고양이 머그컵, 에코백 등 소품들" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 
@@ -50,4 +50,4 @@ keywords: 고양이 집사 선물, 고양이 굿즈 선물
 
 <span class="todo">【寫你家貓最愛的玩具或用品，配一張照片。讀者會想知道「真的有貓喜歡」的東西。】</span>
 
-<div class="photo wide"><b>放照片</b>你家貓跟最愛的東西</div>
+<figure class="illust wide"><img src="/img/ill-gifts-for-cat-lovers-3.svg" alt="상자 속 고양이와 털실, 장난감" loading="lazy"></figure>

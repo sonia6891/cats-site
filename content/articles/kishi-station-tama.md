@@ -12,7 +12,7 @@ draft: true
 
 很多人是從「小玉站長救了一條鐵路」這個故事認識貴志站的。小玉的生平我們在 [歷史上的名貓](/famous-cats-in-history/) 寫過一段，這篇想往下多走一點：牠是怎麼被選上的、牠走了以後車站怎麼記得牠、現在坐在玻璃後面的又是誰，還有如果你想去，要先知道哪些事。
 
-<div class="photo wide"><b>放照片</b>貴志站的貓臉站房，或站長室裡的貓站長（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-kishi-station-tama-1.svg" alt="貓臉站房前戴站長帽的三花貓" loading="lazy"></figure>
 
 ## 一切從車站旁的一群貓開始
 

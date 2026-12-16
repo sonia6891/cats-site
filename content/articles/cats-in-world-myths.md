@@ -12,7 +12,7 @@ draft: true
 
 這篇我們繞世界一圈，挑出幾個查得到出處的貓傳說。每一段都會標清楚：哪些是神話或民間故事，哪些是文獻裡真的寫著的。古埃及的貓神芭絲特太精采，我們另外寫了一篇 [古埃及的貓與貓神芭絲特](/ancient-egypt-cats/)；日本的貓妖怪則在 [日本的貓妖怪](/japanese-cat-yokai/)。
 
-<div class="photo"><b>放照片</b>星空下的貓，或各地的貓雕像</div>
+<figure class="illust"><img src="/img/ill-cats-in-world-myths-1.svg" alt="星空下的橘貓和一尊貓雕像" loading="lazy"></figure>
 
 ## 北歐：女神芙蕾雅的貓車
 

@@ -31,7 +31,7 @@ draft: true
 <li><img src="/img/i-water.svg" alt=""><b>水位看得到</b><span>沒水一眼就知道</span></li>
 </ul>
 
-<div class="photo"><b>放照片</b>飲水機拆開的所有零件</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="貓看著拆開的飲水機零件" loading="lazy"></figure>
 
 ## 洗的時候
 
@@ -42,7 +42,7 @@ draft: true
 <li><b>換濾心</b><br>照包裝寫的時間換，不要拖。</li>
 </ol>
 
-<div class="photo"><b>放照片</b>你洗飲水機的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-water-fountain-2.svg" alt="在水槽洗飲水機，貓在旁邊看" loading="lazy"></figure>
 
 ## 無線還是插電？
 

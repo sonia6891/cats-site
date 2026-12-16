@@ -12,7 +12,7 @@ draft: true
 
 日本有好幾個跟貓有關的地方。這篇先整理三個比較有名的，有的要坐船，有的在東京市區就到得了。
 
-<div class="photo wide"><b>放照片</b>日本的貓或貓景點（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="鳥居下的貓和招財貓" loading="lazy"></figure>
 
 ## 三個地方比一比
 

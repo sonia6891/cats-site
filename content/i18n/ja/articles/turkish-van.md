@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のターキッシュバン編です。
 
-<div class="photo wide"><b>放照片</b>土耳其梵貓白色身體配紅棕色頭部和尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="湖の水に前足をつけるターキッシュバン" loading="lazy"></figure>
 
 ## ターキッシュバンはどうやって生まれたの？
 

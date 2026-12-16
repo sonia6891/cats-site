@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的德文捲毛貓篇。
 
-<div class="photo wide"><b>放照片</b>德文捲毛貓的大耳朵和大眼睛</div>
+<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="大耳朵大眼睛的捲毛德文捲毛貓" loading="lazy"></figure>
 
 ## 德文捲毛貓是怎麼來的？
 
@@ -37,7 +37,7 @@ draft: true
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<div class="photo"><b>放照片</b>德文捲毛貓身上波浪狀的捲毛</div>
+<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="大耳朵德文捲毛貓趴在毯子上" loading="lazy"></figure>
 
 ## 怎麼照顧？
 

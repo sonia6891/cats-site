@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的英短篇。
 
-<div class="photo wide"><b>放照片</b>英短圓圓的臉</div>
+<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="圓臉藍灰英短坐在坐墊上" loading="lazy"></figure>
 
 ## 英短是怎麼來的？
 

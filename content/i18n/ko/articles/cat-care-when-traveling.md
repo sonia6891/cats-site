@@ -28,7 +28,7 @@ keywords: 고양이 펫시터, 고양이 호텔, 여행 갈 때 고양이
 
 **꼭 물어볼 것**: 하루에 몇 번 오는지, 한 번에 얼마나 있는지, 사진이나 영상으로 소식을 보내 주는지, 고양이를 키우거나 돌본 경험이 있는지요. 처음 맡기는 거라면 먼저 집에 와서 한번 만나 보고, 고양이와 잘 맞는지 보는 게 좋아요.
 
-<div class="photo"><b>放照片</b>貓在家等人的樣子</div>
+<figure class="illust"><img src="/img/ill-cat-care-when-traveling-1.svg" alt="현관 매트에서 주인을 기다리는 검은 고양이" loading="lazy"></figure>
 
 ## 고양이 호텔
 
@@ -36,7 +36,7 @@ keywords: 고양이 펫시터, 고양이 호텔, 여행 갈 때 고양이
 
 **주의할 점**: 고양이는 환경이 바뀌면 긴장하기 쉬워서 밥을 안 먹는 아이도 있어요. 먼저 직접 가서 환경을 보고, 고양이와 강아지가 따로 지내는지 물어보세요. 고양이에게 익숙한 담요나 장난감도 같이 챙겨 가세요. 예방접종을 마쳐야 받아 주는 호텔이 많으니, 뭘 준비해야 하는지도 미리 물어보세요.
 
-<div class="photo"><b>放照片</b>貓窩在外出籠裡</div>
+<figure class="illust"><img src="/img/ill-cat-care-when-traveling-2.svg" alt="이동장 안에서 자는 삼색 고양이" loading="lazy"></figure>
 
 ## 자동급식기만 쓴다면
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的挪威森林貓篇。
 
-<div class="photo wide"><b>放照片</b>挪威森林貓蓬蓬的胸前毛和大尾巴</div>
+<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="胸前毛蓬鬆、大尾巴的挪威森林貓" loading="lazy"></figure>
 
 ## 挪威森林貓是怎麼來的？
 

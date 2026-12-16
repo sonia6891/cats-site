@@ -12,7 +12,7 @@ A short blue-gray coat with a touch of silver at the tips, a heart-shaped face a
 
 This is the Korat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>呵叻貓的心形臉和綠眼睛</div>
+<figure class="illust wide"><img src="/img/ill-korat-cat-1.svg" alt="Silver-blue Korat with a heart face" loading="lazy"></figure>
 
 ## Where Does the Korat Cat Come From?
 

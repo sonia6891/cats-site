@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のターキッシュアンゴラ編です。
 
-<div class="photo wide"><b>放照片</b>白色土耳其安哥拉貓的異色眼睛和蓬鬆尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="オッドアイの白いターキッシュアンゴラ" loading="lazy"></figure>
 
 ## ターキッシュアンゴラはどうやって生まれたの？
 
@@ -74,7 +74,7 @@ draft: true
 
 台湾には純血種のアンゴラはあまりいませんが、台湾の保護施設や預かりボランティアのところには白い長毛の猫がよくいて、オッドアイの [ミックス猫](/ja/mixed-breed-cats/) に出会えることもあります。同じようにきれいで、同じように個性的です。どうしても買う場合は、親猫を見せてくれて、聴力や健康診断について説明してくれる、きちんとしたブリーダーを選びましょう。
 
-<div class="photo"><b>放照片</b>安哥拉貓待在高處或貓跳台上的樣子</div>
+<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="キャットタワーの上の白いアンゴラ" loading="lazy"></figure>
 
 ## よくある質問
 

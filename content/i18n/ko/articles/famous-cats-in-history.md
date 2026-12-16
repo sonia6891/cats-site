@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 믿을 만한 기록을 찾을 수 있는 유명한 고양이 일곱 마리를 골랐고, 어느 고양이의 이야기가 '조금 수상한지'도 솔직하게 표시해 두었어요. 준비되셨나요? 가까운 일본부터 시작할게요.
 
-<div class="photo"><b>放照片</b>你心目中「最有名」的一隻貓（自家貓也可以）</div>
+<figure class="illust"><img src="/img/ill-famous-cats-in-history-1.svg" alt="왕관 쓰고 쿠션에 앉은 고양이" loading="lazy"></figure>
 
 ## 1. 타마 역장 고양이, 철도 노선 하나를 살린 삼색 고양이
 

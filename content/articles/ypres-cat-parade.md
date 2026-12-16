@@ -12,7 +12,7 @@ draft: true
 
 這是比利時伊珀爾（荷蘭語 Ieper，英文常寫 Ypres）的貓節 Kattenstoet，意思大概是「貓的遊行」。今天它是一場熱鬧可愛的嘉年華，但它紀念的，是一段對貓一點都不可愛的歷史。這篇把這段歷史講清楚，也整理想去看的人需要知道的事。
 
-<div class="photo wide"><b>放照片</b>貓節遊行的巨型貓偶，或伊珀爾布料大廳與鐘樓（自己拍的或可用的圖）</div>
+<figure class="illust wide"><img src="/img/ill-ypres-cat-parade-1.svg" alt="布料大廳前的巨型貓偶遊行" loading="lazy"></figure>
 
 ## 先說黑歷史：鐘樓上真的丟過貓
 

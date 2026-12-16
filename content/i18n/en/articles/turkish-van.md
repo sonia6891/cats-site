@@ -12,7 +12,7 @@ A white body, two auburn patches on the head and a big tail in the same color: t
 
 This is the Turkish Van post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>土耳其梵貓白色身體配紅棕色頭部和尾巴</div>
+<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="Turkish Van pawing at lake water" loading="lazy"></figure>
 
 ## Where Does the Turkish Van Cat Come From?
 

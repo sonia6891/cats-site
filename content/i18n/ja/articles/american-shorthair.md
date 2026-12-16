@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のアメリカンショートヘア編です。
 
-<div class="photo wide"><b>放照片</b>美短身上的虎斑花紋</div>
+<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="渦巻き模様のシルバータビー" loading="lazy"></figure>
 
 ## アメショーはどうやって生まれたの？
 

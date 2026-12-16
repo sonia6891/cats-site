@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的西伯利亞貓篇。
 
-<div class="photo wide"><b>放照片</b>西伯利亞貓蓬鬆的胸毛和大尾巴</div>
+<figure class="illust wide"><img src="/img/ill-siberian-cat-1.svg" alt="雪地裡胸毛蓬鬆的西伯利亞貓" loading="lazy"></figure>
 
 ## 西伯利亞貓是怎麼來的？
 

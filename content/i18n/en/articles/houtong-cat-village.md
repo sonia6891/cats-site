@@ -26,7 +26,7 @@ Houtong used to be a coal-mining town in Taiwan. After mining died out, more and
 
 ## What to See in the Cat Village
 
-<div class="photo"><b>放照片</b>貓橋</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="Cats resting on the Houtong cat bridge" loading="lazy"></figure>
 
 - **Cat Bridge**: the bridge from the station over to the cat village is a photo spot all on its own.
 - **The old dormitory area**: this is where the miners used to live. Now there are cats all over the alleys and stairways.
@@ -34,7 +34,7 @@ Houtong used to be a coal-mining town in Taiwan. After mining died out, more and
 - **Cat cafés**: there are several in the little lanes up in the village. Good for a break when your feet get tired, and some of them have their own resident cats.
 - **Houtong Coal Mine Museum Park**: if you want to see what the village used to be like, it's worth a look while you're there.
 
-<div class="photo"><b>放照片</b>老宿舍區的巷子和貓</div>
+<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="Calico cat in an old dormitory alley" loading="lazy"></figure>
 
 ## What to Know Before You Go See the Cats
 

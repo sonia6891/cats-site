@@ -12,7 +12,7 @@ A pair of huge ears, a long, slim body and almond-shaped green eyes: at first gl
 
 This is the Oriental Shorthair post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>東方短毛貓的大耳朵和側臉</div>
+<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="Oriental Shorthair profile with big ears" loading="lazy"></figure>
 
 ## Where Does the Oriental Shorthair Come From?
 

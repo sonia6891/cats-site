@@ -12,7 +12,7 @@ draft: true
 
 そのため、ほかの品種とはかなり事情が違います。性格、必要なスペース、地域ごとの規制、さらには繁殖そのものにかかわる動物福祉の問題まで、先によく考えておく必要があります。この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のサバンナキャット編です。
 
-<div class="photo wide"><b>放照片</b>薩凡納貓的大耳朵和斑點</div>
+<figure class="illust wide"><img src="/img/ill-savannah-cat-1.svg" alt="大きな耳と斑点のサバンナキャット" loading="lazy"></figure>
 
 ## サバンナキャットはどうやって生まれたの？
 

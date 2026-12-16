@@ -12,7 +12,7 @@ draft: true
 
 この記事では、信頼できる記録をたどれる有名な猫を7匹選びました。どの猫の話が「ちょっと怪しい」のかも、正直に書いておきます。準備はいいですか？まずは近くの日本から始めましょう。
 
-<div class="photo"><b>放照片</b>你心目中「最有名」的一隻貓（自家貓也可以）</div>
+<figure class="illust"><img src="/img/ill-famous-cats-in-history-1.svg" alt="王冠をかぶりクッションに座る猫" loading="lazy"></figure>
 
 ## 1. たま駅長：鉄道を救った三毛猫
 

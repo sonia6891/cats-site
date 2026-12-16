@@ -12,7 +12,7 @@ Short little legs, a run like a tiny dachshund, and a habit of sitting up on the
 
 In this post we've pulled together the Munchkin's origins, how the short legs come about, and the debate over their health, so you can make up your own mind. This is the Munchkin post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<div class="photo wide"><b>放照片</b>曼赤肯站起來的樣子</div>
+<figure class="illust wide"><img src="/img/ill-munchkin-cat-1.svg" alt="Short-legged Munchkin sitting up tall" loading="lazy"></figure>
 
 ## Where Do Munchkins Come From?
 

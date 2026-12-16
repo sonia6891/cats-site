@@ -14,7 +14,7 @@ keywords: 고양이 입양 준비물, 초보 집사, 고양이 키우기 필수�
 
 이 글은 저희가 정리한 체크리스트예요. '데려오기 전에 꼭 있어야 하는 것', '첫 주에 할 일', '천천히 사도 되는 것' 세 부분으로 나눠 봤어요.
 
-<div class="photo wide"><b>放照片</b>你家貓第一天回家的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-1.svg" alt="이동장에서 고개 내민 새끼 고양이" loading="lazy"></figure>
 
 ## 고양이 키우기 필수품, 데려오기 전에 꼭 있어야 할 6가지
 
@@ -35,7 +35,7 @@ keywords: 고양이 입양 준비물, 초보 집사, 고양이 키우기 필수�
 
 <span class="todo">【你家用哪種砂？豆腐砂、礦砂還是松木砂？用起來的感覺寫一句。】</span>
 
-<div class="photo"><b>放照片</b>你家的貓砂盆</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-2.svg" alt="화장실, 모래삽과 턱시도 고양이" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓砂盆、貓砂的連結 -->
 
@@ -59,7 +59,7 @@ keywords: 고양이 입양 준비물, 초보 집사, 고양이 키우기 필수�
 
 막 온 고양이는 보통 먼저 숨어요. 아주 정상이에요. 종이상자나 지붕 있는 숨숨집을 준비해서 안심할 수 있게 해 주고, 억지로 끌어내지 마세요.
 
-<div class="photo"><b>放照片</b>貓躲在紙箱或窩裡</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="상자에서 얼굴 내민 턱시도 고양이" loading="lazy"></figure>
 
 ## 첫 주에 할 일
 
@@ -90,7 +90,7 @@ keywords: 고양이 입양 준비물, 초보 집사, 고양이 키우기 필수�
 
 ## 마지막으로
 
-<div class="photo wide"><b>放照片</b>你和貓的合照，或貓現在的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-4.svg" alt="집에서 고양이 머리를 쓰다듬는 집사" loading="lazy"></figure>
 
 첫 일주일은 고양이가 숨어 지내거나 잘 안 먹을 수도 있어요. 시간을 조금만 주면 괜찮아져요. 처음부터 전부 제일 좋은 걸로 살 필요는 없어요. 위의 6가지만 먼저 준비하고, 나머지는 고양이 습관에 맞춰 천천히 채워 가면 돼요.
 

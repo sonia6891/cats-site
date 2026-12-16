@@ -14,7 +14,7 @@ draft: true
 
 這篇是我們整理的清單，分成「回家前一定要有」、「第一週要做的事」和「可以慢慢買」三段。
 
-<div class="photo wide"><b>放照片</b>你家貓第一天回家的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-1.svg" alt="新來的小貓從外出籠探頭" loading="lazy"></figure>
 
 ## 回家前一定要有的 6 樣
 
@@ -35,7 +35,7 @@ draft: true
 
 <span class="todo">【你家用哪種砂？豆腐砂、礦砂還是松木砂？用起來的感覺寫一句。】</span>
 
-<div class="photo"><b>放照片</b>你家的貓砂盆</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-2.svg" alt="貓砂盆、貓砂鏟和賓士貓" loading="lazy"></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓砂盆、貓砂的連結 -->
 
@@ -59,7 +59,7 @@ draft: true
 
 剛回家的貓通常會先躲起來，這很正常。準備一個紙箱或有蓋的窩，讓牠有安全感，不要硬把牠拉出來。
 
-<div class="photo"><b>放照片</b>貓躲在紙箱或窩裡</div>
+<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="從紙箱裡探出頭的黑白貓" loading="lazy"></figure>
 
 ## 第一週要做的事
 
@@ -90,7 +90,7 @@ draft: true
 
 ## 最後
 
-<div class="photo wide"><b>放照片</b>你和貓的合照，或貓現在的樣子</div>
+<figure class="illust wide"><img src="/img/ill-new-cat-checklist-4.svg" alt="在家摸摸貓咪頭的主人" loading="lazy"></figure>
 
 第一個禮拜貓可能會躲、會不太吃，給牠一點時間就好。東西不用一次買到最好，先把上面 6 樣準備好，剩下的跟著貓的習慣慢慢補。
 

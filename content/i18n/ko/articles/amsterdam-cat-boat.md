@@ -12,7 +12,7 @@ draft: true
 
 [세계 고양이 여행지 총정리](/ko/world-cat-destinations/)에서 짧게 소개했는데, 이 글에서는 이야기를 끝까지 들려드릴게요. 한 여성과 나무 한 그루, 몇 척의 배, 그리고 오늘날까지 어떻게 운영되고 있는지까지요.
 
-<div class="photo wide"><b>放照片</b>貓船停在運河邊的樣子，或船艙裡睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="운하 위 고양이 배와 고양이들" loading="lazy"></figure>
 
 ## 나무 아래 어미 고양이에서 시작됐어요
 

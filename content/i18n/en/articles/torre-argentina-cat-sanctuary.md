@@ -40,7 +40,7 @@ The number of cats keeps changing. Depending on the year and the source, you'll 
 
 It hasn't always been smooth sailing. In 2012, the archaeological authorities asked the sanctuary to move out of the ruins, which caused a big backlash. Reportedly more than 30,000 people signed a petition for it to stay. In the end the two sides reached a compromise, and the sanctuary stayed.
 
-<div class="photo wide"><b>放照片</b>庇護所的樓梯入口，或在遺跡石柱上睡覺的貓</div>
+<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="Cats napping on Roman ruin columns" loading="lazy"></figure>
 
 ## Getting There and When to Go
 

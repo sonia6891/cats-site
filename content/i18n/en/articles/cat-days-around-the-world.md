@@ -12,7 +12,7 @@ How many "cat holidays" are there in a year? Probably more than you'd think. Jap
 
 What's even more interesting is that almost none of these cat days were set by a government. They were started by cat lovers, magazines, museums or animal welfare groups, and then more and more people gradually joined in. In this post we've gathered some of the cat days you hear about most, and for each one we looked up **who started it, what year it began and why that date was chosen**. Where we couldn't find out, we'll say so honestly.
 
-<div class="photo wide"><b>放照片</b>貓咪戴著小帽子或在生日蛋糕旁邊（自家貓也可以）</div>
+<figure class="illust wide"><img src="/img/ill-cat-days-around-the-world-1.svg" alt="Cats in party hats beside a cake" loading="lazy"></figure>
 
 ## The Dates at a Glance
 

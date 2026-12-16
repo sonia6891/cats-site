@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的孟加拉貓篇。
 
-<div class="photo wide"><b>放照片</b>孟加拉貓身上的豹紋斑點</div>
+<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="趴在樹幹上的豹紋孟加拉貓" loading="lazy"></figure>
 
 ## 孟加拉貓是怎麼來的？
 
