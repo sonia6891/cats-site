@@ -295,16 +295,20 @@ ${feat(lang, t.featWorld, ["world-cat-destinations","istanbul-cats","japan-cat-s
     const lv = (n) => [t.low, t.mid, t.high][n - 1];
     const radios = (name, label, opts) => `<fieldset class="ff"><legend>${esc(label)}</legend><label><input type="radio" name="${name}" value="" checked><span>${esc(t.any)}</span></label>${opts.map(([v, l]) => `<label><input type="radio" name="${name}" value="${v}"><span>${esc(l)}</span></label>`).join("")}</fieldset>`;
     const cardsHtml = breeds.map((b) => {
-      const life = b.life.replace(/\s*年$/, "") + units[lang.code];
+      const plus = { "zh-hant": (n) => `${n} 年以上`, "zh-hans": (n) => `${n} 年以上`, en: (n) => `${n}+ years`, ja: (n) => `${n}年以上`, ko: (n) => `${n}년 이상` };
+      const varies = { "zh-hant": "因貓而異", "zh-hans": "因猫而异", en: "Varies", ja: "個体差あり", ko: "개체마다 달라요" }[lang.code];
+      const m1 = b.life.match(/^(\d+)\s*[–-]\s*(\d+)\s*年$/), m2 = b.life.match(/^(\d+)\s*年以上$/);
+      const life = m1 ? `${m1[1]}–${m1[2]}${units[lang.code]}` : m2 ? plus[lang.code](m2[1]) : varies;
+      const weight = /kg/.test(b.weight) ? b.weight : varies;
       const art = b.article && list.find((a) => a.slug === b.article);
       return `<li class="breed patch" data-size="${b.size}" data-coat="${b.coat}" data-energy="${b.energy}" data-grooming="${b.grooming}" data-kids="${b.kids ? 1 : 0}">
 <h3>${esc(b.name[lang.code])}</h3><p class="b-note">${esc(b.note[lang.code])}</p>
-<dl><dt>${esc(t.fSize)}</dt><dd>${esc(t[b.size])}</dd><dt>${esc(t.fCoat)}</dt><dd>${esc(t[b.coat])}</dd><dt>${esc(t.fEnergy)}</dt><dd class="dots" data-n="${b.energy}">${esc(lv(b.energy))}</dd><dt>${esc(t.fGrooming)}</dt><dd class="dots" data-n="${b.grooming}">${esc(lv(b.grooming))}</dd><dt>${esc(t.origin)}</dt><dd>${esc(b.origin[lang.code])}</dd><dt>${esc(t.weight)}</dt><dd>${esc(b.weight)}</dd><dt>${esc(t.life)}</dt><dd>${esc(life)}</dd></dl>
+<dl><dt>${esc(t.fSize)}</dt><dd>${esc(t[b.size])}</dd><dt>${esc(t.fCoat)}</dt><dd>${esc(t[b.coat])}</dd><dt>${esc(t.fEnergy)}</dt><dd class="dots" data-n="${b.energy}">${esc(lv(b.energy))}</dd><dt>${esc(t.fGrooming)}</dt><dd class="dots" data-n="${b.grooming}">${esc(lv(b.grooming))}</dd><dt>${esc(t.origin)}</dt><dd>${esc(b.origin[lang.code])}</dd><dt>${esc(t.weight)}</dt><dd>${esc(weight)}</dd><dt>${esc(t.life)}</dt><dd>${esc(life)}</dd></dl>
 ${art ? `<a class="more" href="${url(lang, `/${art.slug}/`)}">${esc(t.readMore)} →</a>` : ""}</li>`;
     }).join("");
     const body = `<section class="patch finder-head"><img class="cat-icon" src="/img/icon-breeds.svg" alt=""><h1>${esc(t.finderTitle)}</h1><p>${esc(t.finderIntro)}</p>
 <form class="finder" id="finder">${radios("size", t.fSize, [["small", t.small], ["medium", t.medium], ["large", t.large]])}${radios("coat", t.fCoat, [["short", t.short], ["long", t.long], ["hairless", t.hairless]])}${radios("energy", t.fEnergy, [["1", t.low], ["2", t.mid], ["3", t.high]])}${radios("grooming", t.fGrooming, [["1", t.low], ["2", t.mid], ["3", t.high]])}<fieldset class="ff"><legend>${esc(t.fKids)}</legend><label><input type="checkbox" name="kids" value="1"><span>${esc(t.yes)}</span></label></fieldset><button type="reset" class="reset">${esc(t.reset)}</button></form></section>
-<p class="finder-count" aria-live="polite" data-label="${esc(t.shown)}"><b>${breeds.length}</b> ${esc(t.shown)}</p><ul class="breeds">${cardsHtml}</ul>`;
+<p class="finder-count" aria-live="polite">${esc(t.shown).replace("{n}", `<b>${breeds.length}</b>`)}</p><ul class="breeds">${cardsHtml}</ul>`;
     const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.finderTitle, itemListElement: breeds.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b.name[lang.code] })) }];
     write(url(lang, "/breed-finder/"), layout(lang, { title: t.finderTitle, description: t.finderIntro, path: "/breed-finder/", body, jsonld: ld, ogImage: "/img/og-liya-sunset.jpg", active: "finder" }));
   }

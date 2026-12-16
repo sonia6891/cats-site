@@ -141,7 +141,7 @@
    "life": "壽命",
    "readMore": "看完整介紹",
    "reset": "清除條件",
-   "shown": "符合的品種",
+   "shown": "符合條件的品種：{n} 種",
    "featBreeds": "貓咪品種",
    "featStories": "故事與傳說"
   },
@@ -233,7 +233,7 @@
    "life": "寿命",
    "readMore": "看完整介绍",
    "reset": "清除条件",
-   "shown": "符合的品种",
+   "shown": "符合条件的品种：{n} 种",
    "featBreeds": "猫咪品种",
    "featStories": "故事与传说"
   },
@@ -325,7 +325,7 @@
    "life": "Lifespan",
    "readMore": "Read the full guide",
    "reset": "Clear filters",
-   "shown": "breeds match",
+   "shown": "{n} breeds match",
    "featBreeds": "Cat breeds",
    "featStories": "Stories & legends"
   },
@@ -417,7 +417,7 @@
    "life": "寿命",
    "readMore": "くわしく読む",
    "reset": "条件をクリア",
-   "shown": "件の猫種",
+   "shown": "条件に合う猫種：{n}種",
    "featBreeds": "猫の種類",
    "featStories": "物語と伝説"
   },
@@ -509,7 +509,7 @@
    "life": "수명",
    "readMore": "자세히 보기",
    "reset": "조건 지우기",
-   "shown": "개 품종",
+   "shown": "조건에 맞는 품종: {n}종",
    "featBreeds": "고양이 품종",
    "featStories": "이야기와 전설"
   }
