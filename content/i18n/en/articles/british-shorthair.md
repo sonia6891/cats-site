@@ -76,7 +76,7 @@ The British Shorthair is a popular breed, which also means quite a few of them g
 ## FAQ
 
 **Q: How do you tell a British Blue from a Russian Blue?**
-The British Shorthair is rounder and sturdier, with a big face and eyes that are usually copper or orange. The [Russian Blue](/en/cat-breeds-guide/) is long and slim, with green eyes.
+The British Shorthair is rounder and sturdier, with a big face and eyes that are usually copper or orange. The [Russian Blue](/en/russian-blue/) is long and slim, with green eyes.
 
 **Q: Are British Shorthairs clingy?**
 They're usually the "stay by your side" type, not the "hang off you" type. They'll follow you around, but won't necessarily let you hold them all the time.

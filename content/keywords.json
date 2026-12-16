@@ -844,5 +844,523 @@
    "베트남 고양이띠",
    "프레이야 고양이"
   ]
+ },
+ "abyssinian-cat": {
+  "zh-hant": [
+   "阿比西尼亞貓",
+   "阿比西尼亞貓個性",
+   "阿比貓",
+   "阿比西尼亞貓壽命",
+   "阿比西尼亞貓缺點"
+  ],
+  "zh-hans": [
+   "阿比西尼亚猫",
+   "阿比西尼亚猫性格",
+   "阿比猫",
+   "阿比西尼亚猫怎么养",
+   "阿比西尼亚猫寿命"
+  ],
+  "en": [
+   "abyssinian cat",
+   "abyssinian cat personality",
+   "abyssinian cat lifespan",
+   "abyssinian cat size",
+   "abyssinian cat colors"
+  ],
+  "ja": [
+   "アビシニアン",
+   "アビシニアン 性格",
+   "アビシニアン 寿命",
+   "アビシニアン 大きさ",
+   "アビシニアン 飼いやすい"
+  ],
+  "ko": [
+   "아비시니안",
+   "아비시니안 성격",
+   "아비시니안 고양이 특징",
+   "아비시니안 수명",
+   "아비시니안 키우기"
+  ]
+ },
+ "american-curl": {
+  "zh-hant": [
+   "美國捲耳貓",
+   "捲耳貓",
+   "美國捲耳貓個性",
+   "捲耳貓耳朵",
+   "美國捲耳貓壽命"
+  ],
+  "zh-hans": [
+   "美国卷耳猫",
+   "卷耳猫",
+   "美国卷耳猫性格",
+   "卷耳猫和折耳猫区别",
+   "美国卷耳猫寿命"
+  ],
+  "en": [
+   "american curl",
+   "american curl cat personality",
+   "american curl ears",
+   "american curl lifespan",
+   "american curl vs scottish fold"
+  ],
+  "ja": [
+   "アメリカンカール",
+   "アメリカンカール 性格",
+   "アメリカンカール 耳",
+   "アメリカンカール 寿命",
+   "アメリカンカール 大きさ"
+  ],
+  "ko": [
+   "아메리칸 컬",
+   "아메리칸 컬 성격",
+   "아메리칸 컬 귀",
+   "아메리칸 컬 수명",
+   "아메리칸 컬 털빠짐"
+  ]
+ },
+ "american-shorthair": {
+  "zh-hant": [
+   "美國短毛貓",
+   "美短",
+   "美短虎斑",
+   "美短個性",
+   "美國短毛貓壽命"
+  ],
+  "zh-hans": [
+   "美国短毛猫",
+   "美短",
+   "美短虎斑",
+   "美短性格",
+   "美短怎么养"
+  ],
+  "en": [
+   "american shorthair",
+   "american shorthair cat personality",
+   "american shorthair lifespan",
+   "american shorthair size",
+   "american shorthair vs british shorthair"
+  ],
+  "ja": [
+   "アメリカンショートヘア",
+   "アメショー",
+   "アメショー 性格",
+   "アメショー 寿命",
+   "アメショー 大きさ"
+  ],
+  "ko": [
+   "아메리칸 숏헤어",
+   "아메숏",
+   "아메리칸 숏헤어 성격",
+   "아메리칸 숏헤어 수명",
+   "아메리칸 숏헤어 털빠짐"
+  ]
+ },
+ "bengal-cat": {
+  "zh-hant": [
+   "孟加拉貓",
+   "孟加拉貓個性",
+   "孟加拉貓缺點",
+   "孟加拉貓壽命",
+   "孟加拉豹貓"
+  ],
+  "zh-hans": [
+   "孟加拉豹猫",
+   "孟加拉猫",
+   "孟加拉豹猫性格",
+   "孟加拉豹猫怎么养",
+   "孟加拉豹猫缺点"
+  ],
+  "en": [
+   "bengal cat",
+   "bengal cat personality",
+   "bengal cat size",
+   "bengal cat lifespan",
+   "are bengal cats hypoallergenic"
+  ],
+  "ja": [
+   "ベンガル猫",
+   "ベンガル 性格",
+   "ベンガル 大きさ",
+   "ベンガル 寿命",
+   "ベンガル 飼いやすい"
+  ],
+  "ko": [
+   "벵갈 고양이",
+   "벵갈 고양이 성격",
+   "벵갈 고양이 특징",
+   "벵갈 고양이 수명",
+   "벵갈 고양이 키우기"
+  ]
+ },
+ "birman-cat": {
+  "zh-hant": [
+   "伯曼貓",
+   "緬甸聖貓",
+   "伯曼貓個性",
+   "伯曼貓和布偶貓差別",
+   "伯曼貓壽命"
+  ],
+  "zh-hans": [
+   "伯曼猫",
+   "缅甸圣猫",
+   "伯曼猫性格",
+   "伯曼猫和布偶猫区别",
+   "伯曼猫寿命"
+  ],
+  "en": [
+   "birman cat",
+   "birman cat personality",
+   "birman vs ragdoll",
+   "birman cat lifespan",
+   "birman cat size"
+  ],
+  "ja": [
+   "バーマン",
+   "バーマン 猫",
+   "バーマン 性格",
+   "バーマン ラグドール 違い",
+   "バーマン 寿命"
+  ],
+  "ko": [
+   "버만 고양이",
+   "버만 고양이 성격",
+   "버만 랙돌 차이",
+   "버만 고양이 수명",
+   "버만 고양이 특징"
+  ]
+ },
+ "devon-rex": {
+  "zh-hant": [
+   "德文捲毛貓",
+   "德文貓",
+   "德文捲毛貓個性",
+   "德文捲毛貓掉毛",
+   "德文捲毛貓壽命"
+  ],
+  "zh-hans": [
+   "德文卷毛猫",
+   "德文卷毛猫性格",
+   "德文卷毛猫掉毛吗",
+   "德文卷毛猫寿命",
+   "德文卷毛猫怎么养"
+  ],
+  "en": [
+   "devon rex",
+   "devon rex cat",
+   "devon rex personality",
+   "devon rex hypoallergenic",
+   "devon rex lifespan"
+  ],
+  "ja": [
+   "デボンレックス",
+   "デボンレックス 性格",
+   "デボンレックス 抜け毛",
+   "デボンレックス 寿命",
+   "デボンレックス 飼い方"
+  ],
+  "ko": [
+   "데본렉스",
+   "데본렉스 성격",
+   "데본렉스 털빠짐",
+   "데본렉스 수명",
+   "데본렉스 특징"
+  ]
+ },
+ "exotic-shorthair": {
+  "zh-hant": [
+   "異國短毛貓",
+   "加菲貓",
+   "異短",
+   "加菲貓個性",
+   "加菲貓缺點"
+  ],
+  "zh-hans": [
+   "异国短毛猫",
+   "加菲猫",
+   "加菲猫性格",
+   "加菲猫怎么养",
+   "加菲猫缺点"
+  ],
+  "en": [
+   "exotic shorthair",
+   "exotic shorthair personality",
+   "exotic shorthair health problems",
+   "exotic shorthair vs persian",
+   "exotic shorthair lifespan"
+  ],
+  "ja": [
+   "エキゾチックショートヘア",
+   "エキゾチックショートヘア 性格",
+   "エキゾチックショートヘア 寿命",
+   "エキゾチックショートヘア 病気",
+   "エキゾ 鼻ぺちゃ"
+  ],
+  "ko": [
+   "엑조틱 숏헤어",
+   "엑조틱 숏헤어 성격",
+   "엑조틱 숏헤어 수명",
+   "엑조틱 숏헤어 털빠짐",
+   "엑조틱 숏헤어 눈물"
+  ]
+ },
+ "maine-coon": {
+  "zh-hant": [
+   "緬因貓",
+   "緬因貓個性",
+   "緬因貓體重",
+   "緬因貓壽命",
+   "緬因貓缺點"
+  ],
+  "zh-hans": [
+   "缅因猫",
+   "缅因猫性格",
+   "缅因猫体重",
+   "缅因猫寿命",
+   "缅因猫多大"
+  ],
+  "en": [
+   "maine coon",
+   "maine coon size",
+   "maine coon personality",
+   "maine coon lifespan",
+   "maine coon vs norwegian forest cat"
+  ],
+  "ja": [
+   "メインクーン",
+   "メインクーン 大きさ",
+   "メインクーン 性格",
+   "メインクーン 寿命",
+   "メインクーン 飼いやすい"
+  ],
+  "ko": [
+   "메인쿤",
+   "메인쿤 크기",
+   "메인쿤 성격",
+   "메인쿤 수명",
+   "메인쿤 털빠짐"
+  ]
+ },
+ "norwegian-forest-cat": {
+  "zh-hant": [
+   "挪威森林貓",
+   "挪威森林貓個性",
+   "挪威森林貓掉毛",
+   "挪威森林貓體型",
+   "挪威森林貓壽命"
+  ],
+  "zh-hans": [
+   "挪威森林猫",
+   "挪威森林猫性格",
+   "挪威森林猫掉毛",
+   "挪威森林猫多大",
+   "挪威森林猫怎么养"
+  ],
+  "en": [
+   "norwegian forest cat",
+   "norwegian forest cat personality",
+   "norwegian forest cat size",
+   "norwegian forest cat vs maine coon",
+   "norwegian forest cat shedding"
+  ],
+  "ja": [
+   "ノルウェージャンフォレストキャット",
+   "ノルウェージャンフォレストキャット 性格",
+   "ノルウェージャンフォレストキャット 大きさ",
+   "ノルウェージャンフォレストキャット 抜け毛",
+   "ノルウェージャンフォレストキャット 寿命"
+  ],
+  "ko": [
+   "노르웨이 숲 고양이",
+   "노르웨이숲 성격",
+   "노르웨이숲 털빠짐",
+   "노르웨이숲 크기",
+   "노르웨이숲 수명"
+  ]
+ },
+ "persian-cat": {
+  "zh-hant": [
+   "波斯貓",
+   "波斯貓個性",
+   "金吉拉",
+   "波斯貓掉毛",
+   "波斯貓壽命"
+  ],
+  "zh-hans": [
+   "波斯猫",
+   "波斯猫性格",
+   "金吉拉",
+   "波斯猫怎么养",
+   "波斯猫掉毛"
+  ],
+  "en": [
+   "persian cat",
+   "persian cat personality",
+   "persian cat grooming",
+   "persian cat health problems",
+   "persian cat lifespan"
+  ],
+  "ja": [
+   "ペルシャ猫",
+   "ペルシャ猫 性格",
+   "チンチラ 猫",
+   "ペルシャ猫 寿命",
+   "ペルシャ猫 ブラッシング"
+  ],
+  "ko": [
+   "페르시안 고양이",
+   "페르시안 성격",
+   "친칠라 고양이",
+   "페르시안 털빠짐",
+   "페르시안 수명"
+  ]
+ },
+ "russian-blue": {
+  "zh-hant": [
+   "俄羅斯藍貓",
+   "俄羅斯藍貓個性",
+   "俄藍",
+   "俄羅斯藍貓壽命",
+   "俄羅斯藍貓英短差別"
+  ],
+  "zh-hans": [
+   "俄罗斯蓝猫",
+   "俄罗斯蓝猫性格",
+   "俄罗斯蓝猫怎么养",
+   "俄罗斯蓝猫和英短蓝猫区别",
+   "俄罗斯蓝猫寿命"
+  ],
+  "en": [
+   "russian blue cat",
+   "russian blue cat personality",
+   "russian blue lifespan",
+   "russian blue vs british shorthair",
+   "russian blue hypoallergenic"
+  ],
+  "ja": [
+   "ロシアンブルー",
+   "ロシアンブルー 性格",
+   "ロシアンブルー 寿命",
+   "ロシアンブルー 大きさ",
+   "ロシアンブルー 飼いやすい"
+  ],
+  "ko": [
+   "러시안 블루",
+   "러시안 블루 성격",
+   "러시안 블루 수명",
+   "러시안 블루 특징",
+   "러시안 블루 털빠짐"
+  ]
+ },
+ "siamese-cat": {
+  "zh-hant": [
+   "暹羅貓",
+   "暹羅貓個性",
+   "暹羅貓缺點",
+   "暹羅貓壽命",
+   "暹羅貓變黑"
+  ],
+  "zh-hans": [
+   "暹罗猫",
+   "暹罗猫性格",
+   "暹罗猫变黑",
+   "暹罗猫怎么养",
+   "暹罗猫寿命"
+  ],
+  "en": [
+   "siamese cat",
+   "siamese cat personality",
+   "siamese cat lifespan",
+   "siamese cat colors",
+   "traditional siamese cat"
+  ],
+  "ja": [
+   "シャム猫",
+   "シャム猫 性格",
+   "シャム猫 寿命",
+   "シャム猫 鳴き声",
+   "シャム猫 飼いやすい"
+  ],
+  "ko": [
+   "샴고양이",
+   "샴고양이 성격",
+   "샴고양이 수명",
+   "샴고양이 특징",
+   "샴고양이 털색"
+  ]
+ },
+ "siberian-cat": {
+  "zh-hant": [
+   "西伯利亞貓",
+   "西伯利亞森林貓",
+   "西伯利亞貓個性",
+   "西伯利亞貓過敏",
+   "西伯利亞貓掉毛"
+  ],
+  "zh-hans": [
+   "西伯利亚猫",
+   "西伯利亚森林猫",
+   "西伯利亚猫性格",
+   "西伯利亚猫过敏",
+   "西伯利亚猫掉毛"
+  ],
+  "en": [
+   "siberian cat",
+   "siberian cat hypoallergenic",
+   "siberian cat personality",
+   "siberian cat size",
+   "siberian cat lifespan"
+  ],
+  "ja": [
+   "サイベリアン",
+   "サイベリアン 性格",
+   "サイベリアン アレルギー",
+   "サイベリアン 大きさ",
+   "サイベリアン 寿命"
+  ],
+  "ko": [
+   "시베리안 고양이",
+   "시베리안 고양이 성격",
+   "시베리안 고양이 알레르기",
+   "시베리안 고양이 털빠짐",
+   "시베리안 고양이 크기"
+  ]
+ },
+ "sphynx-cat": {
+  "zh-hant": [
+   "無毛貓",
+   "斯芬克斯貓",
+   "無毛貓個性",
+   "無毛貓洗澡",
+   "無毛貓過敏"
+  ],
+  "zh-hans": [
+   "无毛猫",
+   "斯芬克斯猫",
+   "无毛猫性格",
+   "无毛猫怎么洗澡",
+   "无毛猫过敏吗"
+  ],
+  "en": [
+   "sphynx cat",
+   "sphynx cat personality",
+   "sphynx cat care",
+   "sphynx cat bath",
+   "are sphynx cats hypoallergenic"
+  ],
+  "ja": [
+   "スフィンクス 猫",
+   "スフィンクス 猫 性格",
+   "スフィンクス 猫 お風呂",
+   "スフィンクス 猫 寿命",
+   "スフィンクス 猫 アレルギー"
+  ],
+  "ko": [
+   "스핑크스 고양이",
+   "스핑크스 고양이 성격",
+   "스핑크스 고양이 목욕",
+   "스핑크스 고양이 알레르기",
+   "스핑크스 고양이 수명"
+  ]
  }
 }

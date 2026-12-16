@@ -67,7 +67,7 @@
  },
  {
   "id": "american-shorthair",
-  "article": null,
+  "article": "american-shorthair",
   "size": "medium",
   "coat": "short",
   "energy": 2,
@@ -166,7 +166,7 @@
  },
  {
   "id": "persian",
-  "article": null,
+  "article": "persian-cat",
   "size": "medium",
   "coat": "long",
   "energy": 1,
@@ -195,11 +195,11 @@
    "ko": "조용하고 느긋하며 안정된 환경을 좋아함"
   },
   "weight": "3–6.5 kg",
-  "life": "15–20 年"
+  "life": "12–16 年"
  },
  {
   "id": "exotic-shorthair",
-  "article": null,
+  "article": "exotic-shorthair",
   "size": "medium",
   "coat": "short",
   "energy": 1,
@@ -228,11 +228,11 @@
    "ko": "온순하고 애교 많은 단모 페르시안 같은 고양이"
   },
   "weight": "3–6.5 kg",
-  "life": "15 年以上"
+  "life": "12–15 年"
  },
  {
   "id": "maine-coon",
-  "article": null,
+  "article": "maine-coon",
   "size": "large",
   "coat": "long",
   "energy": 2,
@@ -261,11 +261,11 @@
    "ko": "친근하고 다정한 대형묘, '온순한 거인'"
   },
   "weight": "4–10 kg",
-  "life": "10–13 年"
+  "life": "10–15 年"
  },
  {
   "id": "russian-blue",
-  "article": null,
+  "article": "russian-blue",
   "size": "medium",
   "coat": "short",
   "energy": 2,
@@ -298,7 +298,7 @@
  },
  {
   "id": "siamese",
-  "article": null,
+  "article": "siamese-cat",
   "size": "medium",
   "coat": "short",
   "energy": 3,
@@ -331,7 +331,7 @@
  },
  {
   "id": "bengal",
-  "article": null,
+  "article": "bengal-cat",
   "size": "medium",
   "coat": "short",
   "energy": 3,
@@ -364,7 +364,7 @@
  },
  {
   "id": "abyssinian",
-  "article": null,
+  "article": "abyssinian-cat",
   "size": "medium",
   "coat": "short",
   "energy": 3,
@@ -392,12 +392,12 @@
    "ja": "活発で好奇心旺盛、いつも動き回る",
    "ko": "활발하고 호기심 많아 늘 움직임"
   },
-  "weight": "2.7–4.5 kg",
+  "weight": "3–5.5 kg",
   "life": "9–15 年"
  },
  {
   "id": "norwegian-forest",
-  "article": null,
+  "article": "norwegian-forest-cat",
   "size": "large",
   "coat": "long",
   "energy": 2,
@@ -430,7 +430,7 @@
  },
  {
   "id": "sphynx",
-  "article": null,
+  "article": "sphynx-cat",
   "size": "medium",
   "coat": "hairless",
   "energy": 3,
@@ -463,8 +463,8 @@
  },
  {
   "id": "american-curl",
-  "article": null,
-  "size": "small",
+  "article": "american-curl",
+  "size": "medium",
   "coat": "short",
   "energy": 2,
   "vocal": 1,
@@ -496,7 +496,7 @@
  },
  {
   "id": "siberian",
-  "article": null,
+  "article": "siberian-cat",
   "size": "large",
   "coat": "long",
   "energy": 2,
@@ -524,12 +524,12 @@
    "ja": "人なつこく遊び好きで活発",
    "ko": "다정하고 장난기 많으며 활동적"
   },
-  "weight": "3.5–7.5 kg",
+  "weight": "4.5–9 kg",
   "life": "11–15 年"
  },
  {
   "id": "devon-rex",
-  "article": null,
+  "article": "devon-rex",
   "size": "small",
   "coat": "short",
   "energy": 3,
@@ -562,7 +562,7 @@
  },
  {
   "id": "birman",
-  "article": null,
+  "article": "birman-cat",
   "size": "medium",
   "coat": "long",
   "energy": 1,
@@ -591,7 +591,7 @@
    "ko": "온화하고 조용하며 아이와 다른 동물에게 너그러움"
   },
   "weight": "2.7–7 kg",
-  "life": "15 年以上"
+  "life": "12–16 年"
  },
  {
   "id": "mixed",

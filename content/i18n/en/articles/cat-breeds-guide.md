@@ -22,19 +22,19 @@ Size and personality here are just the general picture you'll find in typical br
 | --- | --- | --- | --- | --- |
 | [Ragdoll](/en/ragdoll-cat/) | Large | Semi-long | Gentle, likes to follow people around | People who are home a lot and don't mind brushing |
 | [British Shorthair](/en/british-shorthair/) | Medium–large | Short (very thick) | Steady, not clingy but good company | Office workers, people who like a quiet cat |
-| American Shorthair | Medium | Short | Easygoing, adapts well | First-time owners, families |
+| [American Shorthair](/en/american-shorthair/) | Medium | Short | Easygoing, adapts well | First-time owners, families |
 | [Scottish Fold](/en/scottish-fold/) | Medium | Short or long | Affectionate, quiet | Learn about the bone disease first |
 | [Munchkin](/en/munchkin-cat/) | Small | Short or long | Curious, playful | People who can adapt their home |
-| Persian | Medium | Long | Quiet, slow-paced | People with time to brush every day |
-| Exotic Shorthair | Medium | Short (very dense) | Gentle, loves a cuddle | Fans of flat faces who don't want a long coat |
-| Maine Coon | Large | Long | Friendly, a gentle giant | Homes with plenty of space |
-| Russian Blue | Medium | Short (double coat) | Close to family, shy with strangers | Quiet homes |
-| Siamese | Medium | Short | Talkative, very clingy | People who are home a lot and love interaction |
-| Bengal | Medium | Short | High-energy, curious | People with time to play |
-| Abyssinian | Small–medium | Short | Lively, never stops | People with time to play |
-| Norwegian Forest Cat | Large | Long | Independent, calm | Enough space, willing to brush |
-| Sphynx | Medium | Almost hairless | Warm, loves to snuggle | People willing to bathe regularly |
-| American Curl | Small–medium | Short or long | Friendly, playful | First-time owners, families |
+| [Persian](/en/persian-cat/) | Medium | Long | Quiet, slow-paced | People with time to brush every day |
+| [Exotic Shorthair](/en/exotic-shorthair/) | Medium | Short (very dense) | Gentle, loves a cuddle | Fans of flat faces who don't want a long coat |
+| [Maine Coon](/en/maine-coon/) | Large | Long | Friendly, a gentle giant | Homes with plenty of space |
+| [Russian Blue](/en/russian-blue/) | Medium | Short (double coat) | Close to family, shy with strangers | Quiet homes |
+| [Siamese](/en/siamese-cat/) | Medium | Short | Talkative, very clingy | People who are home a lot and love interaction |
+| [Bengal](/en/bengal-cat/) | Medium | Short | High-energy, curious | People with time to play |
+| [Abyssinian](/en/abyssinian-cat/) | Small–medium | Short | Lively, never stops | People with time to play |
+| [Norwegian Forest Cat](/en/norwegian-forest-cat/) | Large | Long | Independent, calm | Enough space, willing to brush |
+| [Sphynx](/en/sphynx-cat/) | Medium | Almost hairless | Warm, loves to snuggle | People willing to bathe regularly |
+| [American Curl](/en/american-curl/) | Small–medium | Short or long | Friendly, playful | First-time owners, families |
 
 ## 15 Breeds, One by One
 
@@ -48,7 +48,7 @@ Round face, thick coat, loves to lounge. The best-known version is the gray-blue
 
 ### 3. American Shorthair
 
-Generally thought to be descended from house cats that came to North America on ships in the early days, it was one of the first breeds recognized by the Cat Fanciers' Association (CFA) back in 1906. Easygoing and adaptable, not very clingy but happy to hang out near people, it's a breed often recommended to first-time owners. They love their food, so weight needs watching here too.
+Generally thought to be descended from house cats that came to North America on ships in the early days, it was one of the first breeds recognized by the Cat Fanciers' Association (CFA) back in 1906. Easygoing and adaptable, not very clingy but happy to hang out near people, it's a breed often recommended to first-time owners. They love their food, so weight needs watching here too. More in our [American Shorthair post](/en/american-shorthair/).
 
 ### 4. Scottish Fold
 
@@ -60,43 +60,43 @@ A short-legged cat that was developed into a breed in the US in the 1980s. The s
 
 ### 6. Persian
 
-The classic longhaired cat, with a quiet personality and a love of the slow life. They need brushing every day, and flat-faced Persians are prone to breathing problems, tear staining and eye issues. Polycystic kidney disease (PKD) is also common in this breed, and there's a genetic test for it.
+The classic longhaired cat, with a quiet personality and a love of the slow life. They need brushing every day, and flat-faced Persians are prone to breathing problems, tear staining and eye issues. Polycystic kidney disease (PKD) is also common in this breed, and there's a genetic test for it. More in our [Persian post](/en/persian-cat/).
 
 ### 7. Exotic Shorthair
 
-Bred in the US in the late 1950s from Persians and shorthaired cats. Put simply, it's a "shorthaired Persian," and in Taiwan it's often called the "Garfield cat." Brushing is much easier, but the breathing and eye problems that come with the flat face, and the PKD risk, are similar to the Persian's.
+Bred in the US in the late 1950s to 1960s from Persians and shorthaired cats. Put simply, it's a "shorthaired Persian," and in Taiwan it's often called the "Garfield cat." Brushing is much easier, but the breathing and eye problems that come with the flat face, and the PKD risk, are similar to the Persian's. More in our [Exotic Shorthair post](/en/exotic-shorthair/).
 
 ### 8. Maine Coon
 
-The state cat of Maine in the US, known as the "gentle giant." Large and longhaired, with a friendly, sociable personality. Watch out for heart disease (HCM), hip dysplasia and similar problems.
+The state cat of Maine in the US, known as the "gentle giant." Large and longhaired, with a friendly, sociable personality. Watch out for heart disease (HCM), hip dysplasia and similar problems. More in our [Maine Coon post](/en/maine-coon/).
 
 ### 9. Russian Blue
 
-A blue-gray double coat with a silvery sheen, paired with green eyes. Very affectionate with family but on the shy side with strangers, and happiest in a quiet home with a steady routine. They love to eat, so keep an eye on their weight.
+A blue-gray double coat with a silvery sheen, paired with green eyes. Very affectionate with family but on the shy side with strangers, and happiest in a quiet home with a steady routine. They love to eat, so keep an eye on their weight. More in our [Russian Blue post](/en/russian-blue/).
 
 ### 10. Siamese
 
-From Thailand (once called Siam), with a pointed coat, blue eyes and a long, slim build. Their biggest trait is how talkative and clingy they are. They need a lot of interaction and aren't a good fit for someone who's often out all day.
+From Thailand (once called Siam), with a pointed coat, blue eyes and a long, slim build. Their biggest trait is how talkative and clingy they are. They need a lot of interaction and aren't a good fit for someone who's often out all day. More in our [Siamese post](/en/siamese-cat/).
 
 ### 11. Bengal
 
-A breed created by crossing domestic cats with the wild Asian leopard cat, so they have leopard-like spots. Extremely energetic, smart and curious, they need lots of play and room to climb.
+A breed created by crossing domestic cats with the wild Asian leopard cat, so they have leopard-like spots. Extremely energetic, smart and curious, they need lots of play and room to climb. More in our [Bengal post](/en/bengal-cat/).
 
 ### 12. Abyssinian
 
-The name comes from an old name for Ethiopia, but there are different theories about where the breed really came from. Each hair has fine bands of light and dark color, and they're lively, curious and almost never stop moving.
+The name comes from an old name for Ethiopia, but there are different theories about where the breed really came from. Each hair has fine bands of light and dark color, and they're lively, curious and almost never stop moving. More in our [Abyssinian post](/en/abyssinian-cat/).
 
 ### 13. Norwegian Forest Cat
 
-A large longhaired cat from Norway in northern Europe. The water-resistant outer coat sits over a thick, woolly undercoat, made for cold weather. Independent and calm, they need frequent brushing during shedding season. Taiwan's summers are hot, so air conditioning and brushing both matter a lot there.
+A large longhaired cat from Norway in northern Europe. The water-resistant outer coat sits over a thick, woolly undercoat, made for cold weather. Independent and calm, they need frequent brushing during shedding season. Taiwan's summers are hot, so air conditioning and brushing both matter a lot there. More in our [Norwegian Forest Cat post](/en/norwegian-forest-cat/).
 
 ### 14. Sphynx
 
-A hairless mutation that appeared in Toronto, Canada in 1966. Warm and outgoing, they love being the center of attention. No fur doesn't mean easy care: their skin gets oily so they need regular baths, and they don't do well in cold or strong sun.
+A hairless mutation that appeared in Toronto, Canada in 1966. Warm and outgoing, they love being the center of attention. No fur doesn't mean easy care: their skin gets oily so they need regular baths, and they don't do well in cold or strong sun. More in our [Sphynx post](/en/sphynx-cat/).
 
 ### 15. American Curl
 
-Appeared in California in 1981, with ears that curl backward. Kittens are born with straight ears that start to curl a few days later. Friendly and playful, and their ears need regular checks and cleaning.
+Appeared in California in 1981, with ears that curl backward. Kittens are born with straight ears that start to curl a few days later. Friendly and playful, and their ears need regular checks and cleaning. More in our [American Curl post](/en/american-curl/).
 
 <span class="todo">【如果你有特別喜歡的品種，在這裡加一句為什麼。】</span>
 
