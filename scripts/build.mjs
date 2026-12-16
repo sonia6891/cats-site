@@ -18,6 +18,7 @@ const site = readJSON("site.json");
 const i18n = readJSON("i18n.json");
 const keywords = readJSON("content/keywords.json");
 const breeds = readJSON("content/breeds.json");
+const worldMap = readJSON("content/map.json");
 const hansMeta = existsSync(join(root, "content/i18n/zh-hans/meta.json")) ? readJSON("content/i18n/zh-hans/meta.json") : {};
 const outDir = process.env.OUT || "docs";
 const dist = join(root, outDir);
@@ -133,6 +134,8 @@ function layout(lang, { title, description, path, body, alt, jsonld = [], ogImag
       <a href="${url(lang, "/")}"${active === "home" ? ' aria-current="page"' : ""}><img src="/img/icon-home.svg" alt=""><span>${esc(t.home)}</span></a>
       ${site.categories.map((c) => `<a href="${url(lang, `/category/${c.slug}/`)}"${active === c.slug ? ' aria-current="page"' : ""}><img src="/img/icon-${c.slug}.svg" alt=""><span>${esc(t.cat[c.slug].name)}</span><em>${counts[c.slug]}</em></a>`).join("")}
       <a class="finder-link" href="${url(lang, "/breed-finder/")}"${active === "finder" ? ' aria-current="page"' : ""}><img src="/img/icon-breeds.svg" alt=""><span>${esc(t.finder)}</span><em>✦</em></a>
+      <a class="finder-link" href="${url(lang, "/map/")}"${active === "map" ? ' aria-current="page"' : ""}><img src="/img/icon-map.svg" alt=""><span>${esc(t.mapNav)}</span><em>✦</em></a>
+      <a class="finder-link" href="${url(lang, "/cat-age/")}"${active === "age" ? ' aria-current="page"' : ""}><img src="/img/icon-age.svg" alt=""><span>${esc(t.ageNav)}</span><em>✦</em></a>
     </nav>
     <div class="patch chips-box"><h2>${esc(t.popular)}</h2><div class="chips">${popular(lang).map((k) => chip(lang, k)).join("")}</div></div>
     <div class="patch liya"><div class="liya-img">${pic("liya-moon", "Liya")}</div><h2><span class="script">Liya ♡</span> ${esc(t.meet)}</h2><p>${esc(t.meetText)}</p><a class="more" href="${url(lang, "/about/")}">${esc(t.about)} →</a></div>
@@ -261,7 +264,7 @@ ${related.length ? `<section class="related"><h2 class="sec-title">${esc(t.relat
 </section>
 <section><h2 class="sec-title">${esc(t.browse)}</h2>
 <div class="topics">${site.categories.map((c) => `<a class="topic" href="${url(lang, `/category/${c.slug}/`)}">${pic(catImg[c.slug], "")}<span class="topic-label"><img src="/img/icon-${c.slug}.svg" alt=""><b>${esc(t.cat[c.slug].name)}</b><small>${esc(t.cat[c.slug].description)}</small></span></a>`).join("")}</div></section>
-${feat(lang, t.featWorld, ["world-cat-destinations","istanbul-cats","japan-cat-spots","houtong-cat-village"])}${feat(lang, t.featGoods, ["global-cat-goods","cat-litter-types"])}${feat(lang, t.featBreeds, ["cat-breeds-guide","ragdoll-cat","british-shorthair","mixed-breed-cats"])}<p class="finder-cta"><a class="btn" href="${url(lang, "/breed-finder/")}">${esc(t.finderTitle)} →</a></p>${feat(lang, t.featStories, ["maneki-neko-legend","ancient-egypt-cats","japanese-cat-yokai","famous-cats-in-history"])}<section><h2 class="sec-title">${esc(t.latest)}</h2><ul class="cards">${list.map((a, i) => card(lang, a, i === 0)).join("")}</ul></section>`;
+${feat(lang, t.featWorld, ["world-cat-destinations","istanbul-cats","japan-cat-spots","houtong-cat-village"])}${feat(lang, t.featGoods, ["global-cat-goods","cat-litter-types"])}${feat(lang, t.featBreeds, ["cat-breeds-guide","ragdoll-cat","british-shorthair","mixed-breed-cats"])}<p class="finder-cta"><a class="btn" href="${url(lang, "/breed-finder/")}">${esc(t.finderTitle)} →</a></p>${feat(lang, t.featStories, ["maneki-neko-legend","ancient-egypt-cats","japanese-cat-yokai","famous-cats-in-history"])}<section class="tools"><h2 class="sec-title">${esc(t.toolsTitle)}</h2><div class="tool-row">${[["/map/","icon-map",t.mapNav,t.toolMapD],["/cat-age/","icon-age",t.ageNav,t.toolAgeD],["/breed-finder/","icon-breeds",t.finder,t.toolFinderD]].map(([h,i,n,d]) => `<a class="tool patch" href="${url(lang, h)}"><img src="/img/${i}.svg" alt=""><b>${esc(n)}</b><small>${esc(d)}</small></a>`).join("")}</div></section><section><h2 class="sec-title">${esc(t.latest)}</h2><ul class="cards">${list.map((a, i) => card(lang, a, i === 0)).join("")}</ul></section>`;
   const homeLd = [{ "@context": "https://schema.org", "@type": "WebSite", name: t.name, url: abs(lang, "/"), inLanguage: lang.html, description: t.description, potentialAction: { "@type": "SearchAction", target: `${abs(lang, "/search/")}?q={search_term_string}`, "query-input": "required name=search_term_string" } }];
   write(url(lang, "/"), layout(lang, { path: "/", body: home, jsonld: homeLd, active: "home" }));
 
@@ -312,6 +315,37 @@ ${art ? `<a class="more" href="${url(lang, `/${art.slug}/`)}">${esc(t.readMore)}
     const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.finderTitle, itemListElement: breeds.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b.name[lang.code] })) }];
     write(url(lang, "/breed-finder/"), layout(lang, { title: t.finderTitle, description: t.finderIntro, path: "/breed-finder/", body, jsonld: ld, ogImage: "/img/og-liya-sunset.jpg", active: "finder" }));
   }
+  // 世界貓咪地圖
+  {
+    const pins = worldMap.pins.filter((p) => has(lang.code, p.slug));
+    const [vx, vy, vw, vh] = worldMap.viewBox.split(" ").map(Number);
+    const pad = (b) => { const w = b[2] - b[0], h = b[3] - b[1], cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2; const W = Math.max(w * 1.5, (h * 1.5) * vw / vh, 90); const H = W * vh / vw; return `${(cx - W / 2).toFixed(1)} ${(cy - H / 2).toFixed(1)} ${W.toFixed(1)} ${H.toFixed(1)}`; };
+    const regions = [["world", t.rWorld, worldMap.viewBox], ["eu", t.rEu, pad(worldMap.boxes.eu)], ["ea", t.rEa, pad(worldMap.boxes.ea)]];
+    const pinSvg = pins.map((p) => { const a = list.find((x) => x.slug === p.slug); return `<a class="pin ${p.kind}" href="${url(lang, `/${p.slug}/`)}" data-slug="${p.slug}" data-name="${esc(p.name[lang.code])}" data-title="${esc(a.title)}" data-img="${esc(a.cover || "")}" data-region="${p.region}" transform="translate(${p.x} ${p.y})"><g class="pin-s"><circle class="halo" r="9"/><path class="paw-p" d="M0 3.2c-2.6 0-4.4 1.6-4.4 3.3 0 1.5 1.4 2.1 2.6 1.8 1-.2 1.2-.6 1.8-.6s.8.4 1.8.6c1.2.3 2.6-.3 2.6-1.8 0-1.7-1.8-3.3-4.4-3.3zM-4.6 0a1.5 1.9 0 1 0 0 .1zM-1.7-2.2a1.5 1.9 0 1 0 0 .1zM1.7-2.2a1.5 1.9 0 1 0 0 .1zM4.6 0a1.5 1.9 0 1 0 0 .1z" transform="translate(0 -1.5)"/></g><title>${esc(p.name[lang.code])}</title></a>`; }).join("");
+    const listHtml = ["place", "story"].map((k) => `<div class="map-col"><h3><i class="dot ${k}"></i>${esc(k === "place" ? t.kPlace : t.kStory)}</h3><ul>${pins.filter((p) => p.kind === k).map((p) => `<li><a href="${url(lang, `/${p.slug}/`)}" data-slug="${p.slug}">${esc(p.name[lang.code])}</a></li>`).join("")}</ul></div>`).join("");
+    const body = `<section class="patch finder-head map-head"><img class="cat-icon" src="/img/icon-map.svg" alt=""><h1>${esc(t.mapTitle)}</h1><p>${esc(t.mapIntro)}</p>
+<div class="map-tabs" role="group">${regions.map(([k, n, vb], i) => `<button type="button" data-vb="${vb}"${i === 0 ? ' aria-pressed="true"' : ' aria-pressed="false"'}>${esc(n)}</button>`).join("")}</div></section>
+<div class="map-wrap patch"><svg class="world" viewBox="${worldMap.viewBox}" role="img" aria-label="${esc(t.mapNav)}"><defs><pattern id="sea" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#2a5698"/><rect width="2" height="8" fill="#305fa3"/></pattern></defs><rect x="${vx - 2000}" y="${vy - 2000}" width="${vw + 4000}" height="${vh + 4000}" fill="url(#sea)"/><image href="/img/world-land.svg" x="${vx}" y="${vy}" width="${vw}" height="${vh}"/>${pinSvg}</svg>
+<div class="map-card" hidden><img alt=""><div><b></b><small></small><a class="btn">${esc(t.go)} →</a></div><button type="button" class="x" aria-label="×">×</button></div>
+<p class="map-hint">${esc(t.mapTap)}</p>
+<p class="legend"><span><i class="dot place"></i>${esc(t.kPlace)}</span><span><i class="dot story"></i>${esc(t.kStory)}</span></p></div>
+<section class="patch map-list"><h2>${esc(t.mapList)}</h2><div class="map-cols">${listHtml}</div></section>`;
+    const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t.mapTitle, itemListElement: pins.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name[lang.code], url: abs(lang, `/${p.slug}/`) })) }];
+    write(url(lang, "/map/"), layout(lang, { title: t.mapTitle, description: t.mapIntro, path: "/map/", body, jsonld: ld, active: "map" }));
+  }
+  // 貓咪年齡換算
+  {
+    const opts = (n, unit) => Array.from({ length: n }, (_, i) => `<option value="${i}">${i} ${esc(unit)}</option>`).join("");
+    const body = `<section class="patch finder-head age-head"><img class="cat-icon" src="/img/icon-age.svg" alt=""><h1>${esc(t.ageTitle)}</h1><p>${esc(t.ageIntro)}</p>
+<form class="age-form" id="age-form" data-t='${esc(JSON.stringify({ st: [t.st1, t.st2, t.st3, t.st4], tip: [t.tip1, t.tip2, t.tip3, t.tip4] }))}'>
+<label class="age-slider"><span><b class="y-out">3</b> ${esc(t.ageYears)}</span><input type="range" name="y" min="0" max="25" value="3"></label>
+<label class="age-mo"><select name="m">${opts(12, t.ageMonths)}</select></label></form></section>
+<section class="age-result patch" aria-live="polite"><p class="age-lead">${esc(t.ageCatIs)}</p><p class="age-num"><b>28</b> <span>${esc(t.ageHuman)}</span></p>
+<div class="age-track"><span class="seg s1">${esc(t.st1)}</span><span class="seg s2">${esc(t.st2)}</span><span class="seg s3">${esc(t.st3)}</span><span class="seg s4">${esc(t.st4)}</span><img class="age-cat" src="/img/favicon.svg" alt=""></div>
+<p class="age-stage">${esc(t.ageStage)} <b></b></p><p class="age-tip"></p></section>
+<p class="age-note">${esc(t.ageNote)}</p>`;
+    write(url(lang, "/cat-age/"), layout(lang, { title: t.ageTitle, description: t.ageIntro, path: "/cat-age/", body, active: "age" }));
+  }
   write(url(lang, "/search/"), layout(lang, { title: t.searchTitle, path: "/search/", body: `<section class="patch search-page"><h1>${esc(t.searchTitle)}</h1><form class="search big" action="${url(lang, "/search/")}" role="search"><label class="sr" for="q-main">${esc(t.search)}</label><input id="q-main" name="q" type="search" placeholder="${esc(t.searchPlaceholder)}"><button>${esc(t.search)}</button></form><div class="chips">${popular(lang).map((k) => chip(lang, k)).join("")}</div></section><p class="search-count" aria-live="polite"></p><ul class="cards search-results"></ul>` }));
 }
 
@@ -336,6 +370,8 @@ for (const slug of slugs) {
 }
 for (const p of pageSlugs) add(`/${p}/`, all);
 add("/breed-finder/", all);
+add("/map/", all);
+add("/cat-age/", all);
 writeFileSync(join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`);
 writeFileSync(join(dist, "robots.txt"), site.noindex ? "User-agent: *\nDisallow: /\n" : `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 

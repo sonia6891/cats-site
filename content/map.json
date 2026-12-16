@@ -1,0 +1,339 @@
+{
+ "viewBox": "0 7 1000 436",
+ "pins": [
+  {
+   "slug": "amsterdam-cat-boat",
+   "lat": 52.377,
+   "lon": 4.893,
+   "region": "eu",
+   "kind": "place",
+   "x": 511.7,
+   "y": 92,
+   "name": {
+    "zh-hant": "阿姆斯特丹貓船",
+    "zh-hans": "阿姆斯特丹猫船",
+    "en": "Amsterdam cat boat",
+    "ja": "アムステルダムの猫ボート",
+    "ko": "암스테르담 고양이 보트"
+   }
+  },
+  {
+   "slug": "aoshima-cat-island",
+   "lat": 33.737,
+   "lon": 132.488,
+   "region": "ea",
+   "kind": "place",
+   "x": 848,
+   "y": 151.2,
+   "name": {
+    "zh-hant": "愛媛青島",
+    "zh-hans": "爱媛青岛",
+    "en": "Aoshima, Ehime",
+    "ja": "愛媛・青島",
+    "ko": "에히메 아오시마"
+   }
+  },
+  {
+   "slug": "cat-cafes-history",
+   "lat": 25.033,
+   "lon": 121.565,
+   "region": "ea",
+   "kind": "place",
+   "x": 827.7,
+   "y": 179.4,
+   "name": {
+    "zh-hant": "台北：第一間貓咖啡",
+    "zh-hans": "台北：第一间猫咖啡",
+    "en": "Taipei: the first cat café",
+    "ja": "台北：最初の猫カフェ",
+    "ko": "타이베이: 최초의 고양이 카페"
+   }
+  },
+  {
+   "slug": "cyprus-cat-monastery",
+   "lat": 34.586,
+   "lon": 32.987,
+   "region": "eu",
+   "kind": "place",
+   "x": 586.4,
+   "y": 148.4,
+   "name": {
+    "zh-hant": "賽普勒斯貓修道院",
+    "zh-hans": "赛普勒斯猫修道院",
+    "en": "Cyprus cat monastery",
+    "ja": "キプロスの猫の修道院",
+    "ko": "키프로스 고양이 수도원"
+   }
+  },
+  {
+   "slug": "greek-island-cats",
+   "lat": 37.446,
+   "lon": 25.328,
+   "region": "eu",
+   "kind": "place",
+   "x": 565.6,
+   "y": 139.2,
+   "name": {
+    "zh-hant": "希臘小島的貓",
+    "zh-hans": "希腊小岛的猫",
+    "en": "Greek island cats",
+    "ja": "ギリシャの島の猫",
+    "ko": "그리스 섬 고양이"
+   }
+  },
+  {
+   "slug": "hemingway-home-cats",
+   "lat": 24.551,
+   "lon": -81.8,
+   "region": "am",
+   "kind": "place",
+   "x": 279.2,
+   "y": 180.9,
+   "name": {
+    "zh-hant": "海明威故居六趾貓",
+    "zh-hans": "海明威故居六趾猫",
+    "en": "Hemingway Home, Key West",
+    "ja": "ヘミングウェイの家",
+    "ko": "헤밍웨이 하우스"
+   }
+  },
+  {
+   "slug": "houtong-cat-village",
+   "lat": 25.087,
+   "lon": 121.827,
+   "region": "ea",
+   "kind": "place",
+   "x": 828.4,
+   "y": 179.2,
+   "name": {
+    "zh-hant": "猴硐貓村",
+    "zh-hans": "猴硐猫村",
+    "en": "Houtong Cat Village",
+    "ja": "猴硐猫村",
+    "ko": "허우통 고양이 마을"
+   }
+  },
+  {
+   "slug": "istanbul-cats",
+   "lat": 41.008,
+   "lon": 28.978,
+   "region": "eu",
+   "kind": "place",
+   "x": 573.9,
+   "y": 127.8,
+   "name": {
+    "zh-hant": "伊斯坦堡",
+    "zh-hans": "伊斯坦堡",
+    "en": "Istanbul",
+    "ja": "イスタンブール",
+    "ko": "이스탄불"
+   }
+  },
+  {
+   "slug": "japan-cat-spots",
+   "lat": 35.649,
+   "lon": 139.647,
+   "region": "ea",
+   "kind": "place",
+   "x": 864.2,
+   "y": 145,
+   "name": {
+    "zh-hant": "東京豪德寺",
+    "zh-hans": "东京豪德寺",
+    "en": "Gotokuji, Tokyo",
+    "ja": "東京・豪徳寺",
+    "ko": "도쿄 고토쿠지"
+   }
+  },
+  {
+   "slug": "kishi-station-tama",
+   "lat": 34.215,
+   "lon": 135.287,
+   "region": "ea",
+   "kind": "place",
+   "x": 854.7,
+   "y": 149.6,
+   "name": {
+    "zh-hant": "貴志站貓站長",
+    "zh-hans": "贵志站猫站长",
+    "en": "Kishi Station cat stationmaster",
+    "ja": "貴志駅の猫駅長",
+    "ko": "기시역 고양이 역장"
+   }
+  },
+  {
+   "slug": "kotor-cats",
+   "lat": 42.424,
+   "lon": 18.771,
+   "region": "eu",
+   "kind": "place",
+   "x": 547.6,
+   "y": 123.2,
+   "name": {
+    "zh-hant": "科托爾貓城",
+    "zh-hans": "科托尔猫城",
+    "en": "Kotor, Montenegro",
+    "ja": "コトル",
+    "ko": "코토르"
+   }
+  },
+  {
+   "slug": "kuching-cat-city",
+   "lat": 1.553,
+   "lon": 110.344,
+   "region": "ea",
+   "kind": "place",
+   "x": 806.5,
+   "y": 255,
+   "name": {
+    "zh-hant": "古晉貓城",
+    "zh-hans": "古晋猫城",
+    "en": "Kuching, Malaysia",
+    "ja": "クチン",
+    "ko": "쿠칭"
+   }
+  },
+  {
+   "slug": "tashirojima-cat-island",
+   "lat": 38.295,
+   "lon": 141.425,
+   "region": "ea",
+   "kind": "place",
+   "x": 865,
+   "y": 136.5,
+   "name": {
+    "zh-hant": "宮城田代島",
+    "zh-hans": "宫城田代岛",
+    "en": "Tashirojima, Miyagi",
+    "ja": "宮城・田代島",
+    "ko": "미야기 다시로지마"
+   }
+  },
+  {
+   "slug": "torre-argentina-cat-sanctuary",
+   "lat": 41.8955,
+   "lon": 12.4768,
+   "region": "eu",
+   "kind": "place",
+   "x": 531.7,
+   "y": 124.9,
+   "name": {
+    "zh-hant": "羅馬銀塔廣場",
+    "zh-hans": "罗马银塔广场",
+    "en": "Torre Argentina, Rome",
+    "ja": "ローマ・トッレ・アルジェンティーナ",
+    "ko": "로마 토레 아르젠티나"
+   }
+  },
+  {
+   "slug": "ypres-cat-parade",
+   "lat": 50.851,
+   "lon": 2.885,
+   "region": "eu",
+   "kind": "place",
+   "x": 507,
+   "y": 96.7,
+   "name": {
+    "zh-hant": "伊珀爾貓節",
+    "zh-hans": "伊珀尔猫节",
+    "en": "Ypres cat parade",
+    "ja": "イーペルの猫祭り",
+    "ko": "이프르 고양이 축제"
+   }
+  },
+  {
+   "slug": "hermitage-museum-cats",
+   "lat": 59.94,
+   "lon": 30.314,
+   "region": "eu",
+   "kind": "story",
+   "x": 569,
+   "y": 69.2,
+   "name": {
+    "zh-hant": "冬宮博物館的貓",
+    "zh-hans": "冬宫博物馆的猫",
+    "en": "Hermitage Museum cats",
+    "ja": "エルミタージュの猫",
+    "ko": "에르미타주 박물관 고양이"
+   }
+  },
+  {
+   "slug": "ancient-egypt-cats",
+   "lat": 30.57,
+   "lon": 31.51,
+   "region": "eu",
+   "kind": "story",
+   "x": 583.6,
+   "y": 161.4,
+   "name": {
+    "zh-hant": "古埃及貓女神",
+    "zh-hans": "古埃及猫女神",
+    "en": "Cats of ancient Egypt",
+    "ja": "古代エジプトの猫",
+    "ko": "고대 이집트 고양이"
+   }
+  },
+  {
+   "slug": "dick-whittington-cat",
+   "lat": 51.566,
+   "lon": -0.14,
+   "region": "eu",
+   "kind": "story",
+   "x": 499.7,
+   "y": 94.5,
+   "name": {
+    "zh-hant": "倫敦惠廷頓的貓",
+    "zh-hans": "伦敦惠廷顿的猫",
+    "en": "Whittington’s cat, London",
+    "ja": "ロンドン・ウィッティントンの猫",
+    "ko": "런던 휘팅턴의 고양이"
+   }
+  },
+  {
+   "slug": "cat-sith-legend",
+   "lat": 57.12,
+   "lon": -4.71,
+   "region": "eu",
+   "kind": "story",
+   "x": 489.1,
+   "y": 77.6,
+   "name": {
+    "zh-hant": "蘇格蘭高地黑貓傳說",
+    "zh-hans": "苏格兰高地黑猫传说",
+    "en": "Cat Sìth, Scotland",
+    "ja": "スコットランドのキャット・シー",
+    "ko": "스코틀랜드 캣 시"
+   }
+  },
+  {
+   "slug": "king-sukjong-cat",
+   "lat": 37.579,
+   "lon": 126.977,
+   "region": "ea",
+   "kind": "story",
+   "x": 828.7,
+   "y": 138.8,
+   "name": {
+    "zh-hant": "朝鮮肅宗和金孫",
+    "zh-hans": "朝鲜肃宗和金孙",
+    "en": "King Sukjong’s cat, Seoul",
+    "ja": "粛宗と猫・ソウル",
+    "ko": "숙종의 고양이, 서울"
+   }
+  }
+ ],
+ "boxes": {
+  "eu": [
+   489.1,
+   69.2,
+   586.4,
+   161.4
+  ],
+  "ea": [
+   806.5,
+   136.5,
+   865,
+   255
+  ]
+ }
+}
