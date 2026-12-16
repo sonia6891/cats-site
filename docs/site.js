@@ -131,16 +131,27 @@
     addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
   }
   if (reduce) return;
-  // 往下滑時一個個浮出來
-  if ("IntersectionObserver" in window) {
-    const items = $$(".cards > li, .topic, .breed, .tool, .prose > figure, .prose > h2, .map-wrap, .age-result, .feat .sec-title, .post-head, .cover");
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -6% 0px", threshold: .05 });
-    items.forEach((el) => {
+  // 往下滑時一個個浮出來（不靠 IntersectionObserver，捲動時自己檢查，背景分頁也不會卡住看不到）
+  if (document.visibilityState !== "hidden") {
+    let pending = $$(".cards > li, .topic, .breed, .tool, .prose > figure, .prose > h2, .map-wrap, .age-result, .feat .sec-title");
+    pending.forEach((el) => {
       const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
       el.style.setProperty("--d", `${Math.min(sib % 6, 5) * 70}ms`);
-      if (el.getBoundingClientRect().top < innerHeight * .95) el.classList.add("in");
-      el.classList.add("rv"); io.observe(el);
     });
+    pending = pending.filter((el) => el.getBoundingClientRect().top > innerHeight * .92);
+    pending.forEach((el) => el.classList.add("rv"));
+    let queued = false;
+    const check = () => {
+      queued = false;
+      pending = pending.filter((el) => { if (el.getBoundingClientRect().top < innerHeight * .92) { el.classList.add("in"); return false; } return true; });
+      if (!pending.length) { removeEventListener("scroll", onScroll); removeEventListener("resize", onScroll); }
+    };
+    const onScroll = () => { if (!queued) { queued = true; setTimeout(check, 60); } };
+    addEventListener("scroll", onScroll, { passive: true }); addEventListener("resize", onScroll);
+    // 保險：分頁被切到背景或跳到頁中間時，全部直接顯示
+    document.addEventListener("visibilitychange", () => { pending.forEach((el) => el.classList.add("in")); pending = []; });
+    addEventListener("hashchange", () => { pending.forEach((el) => el.classList.add("in")); pending = []; });
+    if (location.hash) { pending.forEach((el) => el.classList.add("in")); pending = []; }
   }
   // 滑鼠移到卡片上微微傾斜（有滑鼠的裝置才有）
   if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
