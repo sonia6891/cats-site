@@ -1,0 +1,418 @@
+{
+ "_note": "各語言想對準的搜尋字。來源：2026-12-16 在 Google 搜尋結果裡各國大站（my-best、マイナビ、오늘의집、Chewy、PetSafe、什么值得买、B站、Lonely Planet）標題常用的說法。沒有搜尋量數字，要看量得用 Google Search Console 或關鍵字工具。",
+ "site": {
+  "zh-hant": [
+   "養貓",
+   "貓咪用品推薦",
+   "貓咪景點",
+   "新手養貓"
+  ],
+  "zh-hans": [
+   "养猫",
+   "猫咪用品推荐",
+   "猫咪景点",
+   "新手养猫"
+  ],
+  "en": [
+   "cat supplies guide",
+   "cat travel spots",
+   "first-time cat owner",
+   "cat lover"
+  ],
+  "ja": [
+   "猫 グッズ おすすめ",
+   "猫 スポット",
+   "猫 初心者",
+   "猫好き"
+  ],
+  "ko": [
+   "고양이 용품 추천",
+   "고양이 여행지",
+   "초보 집사",
+   "고양이 키우기"
+  ]
+ },
+ "new-cat-checklist": {
+  "zh-hant": [
+   "新手養貓",
+   "養貓必備",
+   "養貓清單",
+   "第一次養貓"
+  ],
+  "zh-hans": [
+   "新手养猫",
+   "养猫必备清单",
+   "第一次养猫",
+   "铲屎官"
+  ],
+  "en": [
+   "new cat checklist",
+   "first-time cat owner",
+   "kitten supplies",
+   "what to buy for a new cat"
+  ],
+  "ja": [
+   "猫 飼い始め 必要なもの",
+   "子猫 準備",
+   "猫 初心者"
+  ],
+  "ko": [
+   "고양이 입양 준비물",
+   "초보 집사",
+   "고양이 키우기 필수품"
+  ]
+ },
+ "cat-litter-types": {
+  "zh-hant": [
+   "豆腐砂推薦",
+   "豆腐砂沖馬桶",
+   "豆腐砂礦砂比較",
+   "貓砂推薦"
+  ],
+  "zh-hans": [
+   "豆腐猫砂推荐",
+   "豆腐砂冲马桶",
+   "豆腐砂和膨润土",
+   "猫砂推荐"
+  ],
+  "en": [
+   "tofu cat litter",
+   "flushable cat litter",
+   "tofu vs clay litter",
+   "best cat litter"
+  ],
+  "ja": [
+   "おから 猫砂 おすすめ",
+   "猫砂 トイレに流せる",
+   "鉱物系 比較",
+   "猫砂 おすすめ"
+  ],
+  "ko": [
+   "두부모래 추천",
+   "두부모래 변기",
+   "두부모래 벤토나이트 비교",
+   "고양이 모래 추천"
+  ]
+ },
+ "houtong-cat-village": {
+  "zh-hant": [
+   "猴硐貓村",
+   "猴硐交通",
+   "貓村一日遊",
+   "九份十分順遊"
+  ],
+  "zh-hans": [
+   "猴硐猫村",
+   "台湾猫村",
+   "猴硐怎么去",
+   "台北一日游"
+  ],
+  "en": [
+   "Houtong Cat Village",
+   "Taipei day trip",
+   "how to get to Houtong",
+   "cat village Taiwan"
+  ],
+  "ja": [
+   "猴硐 猫村",
+   "台湾 猫村",
+   "台北 日帰り",
+   "九份 十分"
+  ],
+  "ko": [
+   "허우통 고양이마을",
+   "대만 고양이마을",
+   "타이베이 근교 여행",
+   "지우펀 스펀"
+  ]
+ },
+ "night-shift-feeder": {
+  "zh-hant": [
+   "自動餵食器推薦",
+   "上班族養貓",
+   "大夜班養貓",
+   "寵物飲水機"
+  ],
+  "zh-hans": [
+   "自动喂食器推荐",
+   "上班族养猫",
+   "上夜班养猫"
+  ],
+  "en": [
+   "automatic cat feeder",
+   "night shift cat owner",
+   "working full time with a cat"
+  ],
+  "ja": [
+   "自動給餌器 猫 おすすめ",
+   "夜勤 猫",
+   "共働き 猫"
+  ],
+  "ko": [
+   "고양이 자동급식기 추천",
+   "직장인 고양이",
+   "야간근무 고양이"
+  ]
+ },
+ "auto-litter-box": {
+  "zh-hant": [
+   "自動貓砂盆推薦",
+   "自動貓砂盆值得買嗎",
+   "智慧貓砂盆"
+  ],
+  "zh-hans": [
+   "自动猫砂盆推荐",
+   "智能猫砂盆",
+   "自动猫砂盆值得买吗"
+  ],
+  "en": [
+   "self-cleaning litter box",
+   "is an automatic litter box worth it",
+   "automatic litter box"
+  ],
+  "ja": [
+   "猫 自動トイレ おすすめ",
+   "全自動猫トイレ",
+   "自動トイレ デメリット"
+  ],
+  "ko": [
+   "고양이 자동화장실 추천",
+   "자동화장실 단점",
+   "고양이 화장실 추천"
+  ]
+ },
+ "cat-water-fountain": {
+  "zh-hant": [
+   "貓咪飲水機推薦",
+   "寵物飲水機",
+   "飲水機清洗",
+   "無線飲水機"
+  ],
+  "zh-hans": [
+   "猫咪饮水机推荐",
+   "宠物饮水机",
+   "无线饮水机",
+   "饮水机清洗"
+  ],
+  "en": [
+   "cat water fountain",
+   "easy to clean cat fountain",
+   "wireless pet fountain"
+  ],
+  "ja": [
+   "猫 給水器 おすすめ",
+   "自動給水器 猫",
+   "給水器 掃除"
+  ],
+  "ko": [
+   "고양이 정수기 추천",
+   "무선 정수기",
+   "고양이 정수기 세척"
+  ]
+ },
+ "renting-with-cats": {
+  "zh-hant": [
+   "租屋養貓",
+   "貓抓沙發",
+   "貓尿味",
+   "退租押金"
+  ],
+  "zh-hans": [
+   "租房养猫",
+   "猫抓沙发",
+   "猫尿味道",
+   "退租押金"
+  ],
+  "en": [
+   "renting with cats",
+   "cat scratching furniture",
+   "cat odor apartment",
+   "security deposit"
+  ],
+  "ja": [
+   "賃貸 猫",
+   "猫 壁 傷 対策",
+   "猫 臭い 対策",
+   "敷金"
+  ],
+  "ko": [
+   "원룸 고양이 키우기",
+   "고양이 스크래치 방지",
+   "고양이 냄새 제거",
+   "보증금"
+  ]
+ },
+ "japan-cat-spots": {
+  "zh-hant": [
+   "日本貓島",
+   "田代島",
+   "青島",
+   "豪德寺",
+   "招財貓"
+  ],
+  "zh-hans": [
+   "日本猫岛",
+   "田代岛",
+   "豪德寺",
+   "招财猫"
+  ],
+  "en": [
+   "Japan cat island",
+   "Tashirojima",
+   "Aoshima cat island",
+   "Gotokuji temple",
+   "maneki-neko"
+  ],
+  "ja": [
+   "猫島",
+   "田代島",
+   "青島 猫",
+   "豪徳寺 招き猫"
+  ],
+  "ko": [
+   "일본 고양이섬",
+   "타시로지마",
+   "아오시마",
+   "고토쿠지 마네키네코"
+  ]
+ },
+ "cat-care-when-traveling": {
+  "zh-hant": [
+   "寵物保母",
+   "寵物旅館",
+   "出國貓怎麼辦",
+   "貓咪托育"
+  ],
+  "zh-hans": [
+   "上门喂猫",
+   "宠物寄养",
+   "出门旅行猫怎么办"
+  ],
+  "en": [
+   "cat sitter vs boarding",
+   "leaving a cat while traveling",
+   "how long can a cat be left alone"
+  ],
+  "ja": [
+   "猫 留守番 何日",
+   "ペットシッター 猫",
+   "ペットホテル 猫"
+  ],
+  "ko": [
+   "고양이 펫시터",
+   "고양이 호텔",
+   "여행 갈 때 고양이"
+  ]
+ },
+ "gifts-for-cat-lovers": {
+  "zh-hant": [
+   "貓奴禮物",
+   "送養貓朋友禮物",
+   "貓咪周邊"
+  ],
+  "zh-hans": [
+   "猫奴礼物",
+   "送养猫朋友礼物",
+   "猫咪周边"
+  ],
+  "en": [
+   "gifts for cat lovers",
+   "cat lover gift ideas",
+   "gifts for cat owners"
+  ],
+  "ja": [
+   "猫好き プレゼント",
+   "猫 グッズ ギフト"
+  ],
+  "ko": [
+   "고양이 집사 선물",
+   "고양이 굿즈 선물"
+  ]
+ },
+ "global-cat-goods": {
+  "zh-hant": [
+   "世界養貓好物",
+   "日本貓用品",
+   "貓咪用品推薦"
+  ],
+  "zh-hans": [
+   "进口猫咪用品",
+   "日本猫用品",
+   "猫咪好物推荐"
+  ],
+  "en": [
+   "cat products from around the world",
+   "Japanese cat products",
+   "best cat supplies"
+  ],
+  "ja": [
+   "世界の猫グッズ",
+   "海外 猫グッズ",
+   "猫用品 おすすめ"
+  ],
+  "ko": [
+   "해외 고양이 용품",
+   "일본 고양이 용품",
+   "고양이 용품 추천"
+  ]
+ },
+ "istanbul-cats": {
+  "zh-hant": [
+   "伊斯坦堡貓",
+   "土耳其貓",
+   "貓之城"
+  ],
+  "zh-hans": [
+   "伊斯坦布尔猫",
+   "土耳其猫",
+   "猫之城"
+  ],
+  "en": [
+   "Istanbul cats",
+   "cats of Istanbul",
+   "Istanbul cat city"
+  ],
+  "ja": [
+   "イスタンブール 猫",
+   "トルコ 猫",
+   "猫の街"
+  ],
+  "ko": [
+   "이스탄불 고양이",
+   "튀르키예 고양이",
+   "고양이 도시"
+  ]
+ },
+ "world-cat-destinations": {
+  "zh-hant": [
+   "全球貓咪景點",
+   "貓島",
+   "貓村",
+   "世界貓景點"
+  ],
+  "zh-hans": [
+   "全球猫咪景点",
+   "猫岛",
+   "猫村",
+   "世界撸猫圣地"
+  ],
+  "en": [
+   "cat destinations around the world",
+   "cat islands",
+   "cat villages",
+   "places to see cats"
+  ],
+  "ja": [
+   "世界 猫スポット",
+   "猫島",
+   "猫の街",
+   "猫好き 旅行"
+  ],
+  "ko": [
+   "세계 고양이 여행지",
+   "고양이섬",
+   "고양이마을",
+   "고양이 여행"
+  ]
+ }
+}

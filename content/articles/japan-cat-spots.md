@@ -4,6 +4,7 @@ description: 宮城的田代島、愛媛的青島、東京的豪德寺，三個�
 cover: /img/cover-japan-cat-spots.svg
 category: places
 date: 2026-12-16
+keywords: 日本貓島, 田代島, 青島, 豪德寺, 招財貓
 draft: true
 ---
 

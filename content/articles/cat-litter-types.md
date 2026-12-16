@@ -4,6 +4,7 @@ description: 豆腐砂原料與製程、條狀與礦型差別、優缺點、沖�
 cover: /img/cover-tofu-litter.webp
 category: supplies
 date: 2026-12-16
+keywords: 豆腐砂推薦, 豆腐砂沖馬桶, 豆腐砂礦砂比較, 貓砂推薦
 draft: true
 ---
 

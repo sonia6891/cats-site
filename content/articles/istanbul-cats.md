@@ -4,6 +4,7 @@ description: 在伊斯坦堡，貓坐在咖啡廳、書店、清真寺庭院與�
 cover: /img/cover-istanbul-cats.webp
 category: places
 date: 2026-12-16
+keywords: 伊斯坦堡貓, 土耳其貓, 貓之城
 draft: true
 ---
 

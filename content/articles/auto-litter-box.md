@@ -4,6 +4,7 @@ description: 自動貓砂盆真的省事嗎？適合誰、不適合誰、要注�
 cover: /img/cover-auto-litter-box.svg
 category: supplies
 date: 2026-12-16
+keywords: 自動貓砂盆推薦, 自動貓砂盆值得買嗎, 智慧貓砂盆
 draft: true
 ---
 

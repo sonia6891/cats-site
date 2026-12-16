@@ -4,6 +4,7 @@ description: 租房子養貓，最怕牆壁沙發被抓、房間有味道、退�
 cover: /img/cover-renting-with-cats.svg
 category: life
 date: 2026-12-16
+keywords: 租屋養貓, 貓抓沙發, 貓尿味, 退租押金
 draft: true
 ---
 

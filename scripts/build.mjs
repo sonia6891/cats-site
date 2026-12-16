@@ -1,22 +1,37 @@
-// 把 content/ 裡的 Markdown 文章做成靜態網站，輸出到 docs/（GitHub Pages 讀這個資料夾）
+// 把 content/ 裡的 Markdown 文章做成五種語言的靜態網站，輸出到 docs/（GitHub Pages 讀這個資料夾）
+// 繁中放在網站根目錄，其他語言放在 /zh-hans/、/en/、/ja/、/ko/
+// 簡中由繁中自動轉換（標題可在 content/i18n/zh-hans/meta.json 另外寫）；英日韓讀 content/i18n/<語言>/
 // 用法：npm run build
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { createRequire } from "node:module";
 import { marked } from "marked";
 
+const require = createRequire(import.meta.url);
+const OpenCC = require("opencc-js");
+const toHans = OpenCC.Converter({ from: "twp", to: "cn" });
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const site = JSON.parse(readFileSync(join(root, "site.json"), "utf8"));
+const readJSON = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
+const site = readJSON("site.json");
+const i18n = readJSON("i18n.json");
+const keywords = readJSON("content/keywords.json");
+const hansMeta = existsSync(join(root, "content/i18n/zh-hans/meta.json")) ? readJSON("content/i18n/zh-hans/meta.json") : {};
 const outDir = process.env.OUT || "docs";
 const dist = join(root, outDir);
+const LANGS = i18n.languages;
+const catSlugs = site.categories.map((c) => c.slug);
+const catImg = { supplies: "liya-music", places: "liya-street", life: "liya-sunset" };
+const year = new Date().getFullYear();
+const buildId = Date.now().toString(36);
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
-if (existsSync(join(root, "static"))) cpSync(join(root, "static"), dist, { recursive: true });
+cpSync(join(root, "static"), dist, { recursive: true });
 
-// 讀 --- 開頭的設定區（title、description、category、date、draft）
-function parse(file) {
-  const raw = readFileSync(file, "utf8");
+// ---------- 讀檔 ----------
+function parseRaw(raw, file) {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) throw new Error(`${file} 缺少開頭的 --- 設定區`);
   const meta = {};
@@ -26,43 +41,149 @@ function parse(file) {
   }
   return { meta, body: m[2] };
 }
+const parse = (file) => parseRaw(readFileSync(file, "utf8"), file);
 
-const esc = (s = "") => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+function source(lang, kind, slug) {
+  const orig = join(root, "content", kind, `${slug}.md`);
+  if (lang.code === "zh-hant") return parse(orig);
+  if (lang.code === "zh-hans") {
+    const own = join(root, "content/i18n/zh-hans", kind, `${slug}.md`);
+    if (existsSync(own)) return parse(own);
+    const p = parseRaw(toHans(readFileSync(orig, "utf8")), orig);
+    const o = parse(orig).meta;
+    for (const k of ["cover", "category", "date", "draft"]) if (o[k] !== undefined) p.meta[k] = o[k];
+    if (hansMeta[slug]) Object.assign(p.meta, hansMeta[slug]);
+    if (keywords[slug]) p.meta.keywords = keywords[slug]["zh-hans"].join(", ");
+    p.body = p.body.replace(/\]\(\/(?!img\/|zh-hans\/)/g, "](/zh-hans/").replace(/href="\/(?!img\/|zh-hans\/)/g, 'href="/zh-hans/');
+    return p;
+  }
+  const f = join(root, "content/i18n", lang.code, kind, `${slug}.md`);
+  return existsSync(f) ? parse(f) : null;
+}
 
-function layout({ title, description, path, body }) {
-  const fullTitle = title ? `${title}｜${site.name}` : site.name;
-  const nav = site.categories
-    .map((c) => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`)
-    .join("");
+// ---------- 小工具 ----------
+const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const T = (lang) => i18n.strings[lang.code];
+const url = (lang, path) => `${lang.prefix}${path}`;
+const abs = (lang, path) => `${site.url}${url(lang, path)}`;
+const strip = (html) => html.replace(/<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
+function readMinutes(lang, html) {
+  const text = strip(html);
+  const n = lang.code === "en" ? text.split(" ").length / 220 : text.replace(/\s/g, "").length / (lang.code === "ko" ? 500 : 450);
+  return Math.max(1, Math.round(n));
+}
+const fmtDate = (lang, d) => (d ? new Intl.DateTimeFormat(T(lang).dateFmt, { year: "numeric", month: "long", day: "numeric" }).format(new Date(d)) : "");
+const kwList = (s = "") => s.split(",").map((x) => x.trim()).filter(Boolean);
+const pic = (name, alt, cls = "", eager = false) =>
+  `<img class="${cls}" src="/img/${name}-960.webp" srcset="/img/${name}-560.webp 560w, /img/${name}-960.webp 960w" sizes="(max-width: 700px) 92vw, 480px" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+const PAW = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="9" r="2.3"/><circle cx="10" cy="5.5" r="2.3"/><circle cx="14" cy="5.5" r="2.3"/><circle cx="18" cy="9" r="2.3"/><path d="M12 11c-3.6 0-6.5 3.4-6.5 6.2 0 2 1.6 2.8 3.4 2.8 1.3 0 2-.6 3.1-.6s1.8.6 3.1.6c1.8 0 3.4-.8 3.4-2.8 0-2.8-2.9-6.2-6.5-6.2z"/></svg>`;
+
+function popular(lang) {
+  const list = [...keywords.site[lang.code], ...Object.entries(keywords).filter(([k]) => !["site", "_note"].includes(k)).map(([, v]) => v[lang.code][0])];
+  return [...new Set(list)].slice(0, 12);
+}
+const chip = (lang, k, cls = "", hash = "") => `<a class="chip ${cls}" href="${url(lang, "/search/")}?q=${encodeURIComponent(k)}">${hash}${esc(k)}</a>`;
+
+// ---------- 文章資料 ----------
+const slugs = readdirSync(join(root, "content/articles")).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, ""));
+const pageSlugs = readdirSync(join(root, "content/pages")).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, ""));
+const articlesBy = {};
+for (const lang of LANGS) {
+  articlesBy[lang.code] = slugs
+    .map((slug) => {
+      const s = source(lang, "articles", slug);
+      if (!s) return null;
+      let n = 0;
+      const toc = [];
+      const html = marked.parse(s.body).replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner) => {
+        const id = `s${++n}`;
+        toc.push({ id, text: strip(inner) });
+        return `<h2 id="${id}">${inner}</h2>`;
+      });
+      return { ...s.meta, slug, html, toc, minutes: readMinutes(lang, html) };
+    })
+    .filter((a) => a && (a.draft !== "true" || site.showDrafts))
+    .sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.slug.localeCompare(b.slug));
+}
+const has = (code, slug) => articlesBy[code].some((a) => a.slug === slug);
+const sameEverywhere = (path) => Object.fromEntries(LANGS.map((l) => [l.code, path]));
+
+// ---------- 版型 ----------
+function layout(lang, { title, description, path, body, alt, jsonld = [], ogImage = "/img/og-liya-sunset.jpg", type = "website", active = "", canonical = true }) {
+  const t = T(lang);
+  const altMap = alt || sameEverywhere(path);
+  const sep = ["en", "ko"].includes(lang.code) ? " | " : "｜";
+  const fullTitle = title ? `${title}${sep}${t.name}` : `${t.name}${sep}${t.tagline}`;
+  const desc = description || t.description;
+  const langLinks = LANGS.map(
+    (l) => `<a href="${url(l, altMap[l.code] ?? "/")}" hreflang="${l.hreflang}" lang="${l.html}" data-lang="${l.code}"${l.code === lang.code ? ' aria-current="true"' : ""}>${esc(l.short)}</a>`
+  ).join("");
+  const alternates = canonical
+    ? [
+        ...LANGS.filter((l) => altMap[l.code]).map((l) => `<link rel="alternate" hreflang="${l.hreflang}" href="${abs(l, altMap[l.code])}">`),
+        ...(altMap[i18n.xDefault] ? [`<link rel="alternate" hreflang="x-default" href="${abs(LANGS.find((l) => l.code === i18n.xDefault), altMap[i18n.xDefault])}">`] : []),
+      ].join("\n")
+    : "";
+  const counts = Object.fromEntries(catSlugs.map((c) => [c, articlesBy[lang.code].filter((a) => a.category === c).length]));
+  const side = `<aside class="side" id="side" aria-label="${esc(t.categories)}">
+  <div class="side-in">
+    <form class="search patch" action="${url(lang, "/search/")}" role="search"><label class="sr" for="q-side">${esc(t.search)}</label><input id="q-side" name="q" type="search" placeholder="${esc(t.searchPlaceholder)}"><button aria-label="${esc(t.search)}"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></form>
+    <nav class="cats patch"><h2>${esc(t.categories)}</h2>
+      <a href="${url(lang, "/")}"${active === "home" ? ' aria-current="page"' : ""}><img src="/img/icon-home.svg" alt=""><span>${esc(t.home)}</span></a>
+      ${site.categories.map((c) => `<a href="${url(lang, `/category/${c.slug}/`)}"${active === c.slug ? ' aria-current="page"' : ""}><img src="/img/icon-${c.slug}.svg" alt=""><span>${esc(t.cat[c.slug].name)}</span><em>${counts[c.slug]}</em></a>`).join("")}
+    </nav>
+    <div class="patch chips-box"><h2>${esc(t.popular)}</h2><div class="chips">${popular(lang).map((k) => chip(lang, k)).join("")}</div></div>
+    <div class="patch liya"><div class="liya-img">${pic("liya-moon", "Liya")}</div><h2><span class="script">Liya ♡</span> ${esc(t.meet)}</h2><p>${esc(t.meetText)}</p><a class="more" href="${url(lang, "/about/")}">${esc(t.about)} →</a></div>
+  </div>
+</aside>`;
   return `<!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="${lang.html}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(fullTitle)}</title>
-<meta name="description" content="${esc(description || site.description)}">
-<link rel="canonical" href="${site.url}${path}">
+<meta name="description" content="${esc(desc)}">
+${canonical ? `<link rel="canonical" href="${abs(lang, path)}">` : ""}
+${alternates}
+<meta property="og:site_name" content="${esc(t.name)}">
 <meta property="og:title" content="${esc(fullTitle)}">
-<meta property="og:description" content="${esc(description || site.description)}">
-<meta property="og:type" content="website">
-<meta property="og:url" content="${site.url}${path}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:type" content="${type}">
+<meta property="og:url" content="${abs(lang, path)}">
+<meta property="og:image" content="${site.url}${ogImage}">
+<meta property="og:locale" content="${lang.og}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#234b8a">
 ${site.noindex ? '<meta name="robots" content="noindex">' : ""}
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${lang.font}:wght@400;500;700;900&family=Dancing+Script:wght@600;700&display=swap">
+<link rel="stylesheet" href="/style.css?v=${buildId}">
+${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head>
-<body>
+<body data-lang="${lang.code}">
+<a class="skip" href="#main">↓</a>
 <header class="top">
-  <a class="logo" href="/">${esc(site.name)}</a>
-  <nav>${nav}<a href="/about/">關於我們</a></nav>
+  <button class="menu-btn" aria-controls="side" aria-expanded="false" aria-label="${esc(t.menu)}"><span></span><span></span><span></span></button>
+  <a class="brand" href="${url(lang, "/")}"><span class="paw">${PAW}</span><span class="glow">${esc(t.name)}</span></a>
+  <nav class="langs" aria-label="${esc(t.language)}"><svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>${langLinks}</nav>
 </header>
-<main>
+<div class="lang-tip" hidden><span class="msg"></span><a class="go"></a><button class="no" type="button">${esc(t.dismiss)}</button></div>
+<div class="shell">
+${side}
+<div class="scrim" hidden></div>
+<main id="main">
 ${body}
 </main>
-<footer>
-  <p>${esc(site.disclosureShort)} <a href="/disclosure/">了解更多</a></p>
-  <p><a href="/privacy/">隱私權政策</a> · <a href="/disclosure/">合作揭露</a> · <a href="/about/">關於我們</a></p>
-  <p>© ${new Date().getFullYear()} ${esc(site.name)}</p>
+</div>
+<footer class="foot">
+  <p class="disc">${esc(t.disclosureShort)} <a href="${url(lang, "/disclosure/")}">${esc(t.learnMore)}</a></p>
+  <p><a href="${url(lang, "/about/")}">${esc(t.about)}</a> · <a href="${url(lang, "/privacy/")}">${esc(t.privacy)}</a> · <a href="${url(lang, "/disclosure/")}">${esc(t.disclosure)}</a></p>
+  <p class="copy">© ${year} ${esc(t.name)}</p>
 </footer>
+<button class="to-top" type="button" aria-label="${esc(t.backToTop)}" hidden>↑</button>
+<script>window.SITE=${JSON.stringify({ langs: LANGS.map((l) => ({ code: l.code, label: l.label })), t: { alsoIn: t.alsoIn, switch: t.switch, copied: t.copied, noResults: t.noResults, results: t.results, minRead: t.minRead } }).replace(/</g, "\\u003c")};</script>
+<script src="/site.js?v=${buildId}" defer></script>
 </body>
 </html>`;
 }
@@ -73,65 +194,123 @@ function write(path, html) {
   writeFileSync(join(dir, "index.html"), html);
 }
 
-// 文章
-const artDir = join(root, "content", "articles");
-const articles = readdirSync(artDir)
-  .filter((f) => f.endsWith(".md"))
-  .map((f) => {
-    const { meta, body } = parse(join(artDir, f));
-    return { ...meta, slug: f.replace(/\.md$/, ""), html: marked.parse(body) };
-  })
-  .filter((a) => a.draft !== "true" || site.showDrafts)
-  .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+const card = (lang, a, big = false) => `<li class="card${big ? " big" : ""}"><a href="${url(lang, `/${a.slug}/`)}">
+<div class="card-img">${a.cover ? `<img src="${a.cover}" alt="" loading="lazy" decoding="async">` : ""}</div>
+<div class="card-body"><small class="tag-cat">${esc(T(lang).cat[a.category]?.name || "")}</small><strong>${esc(a.title)}</strong>${big ? `<p>${esc(a.description || "")}</p>` : ""}<span class="meta">${a.minutes} ${esc(T(lang).minRead)}${a.draft === "true" ? ` · <b class="draft">${esc(T(lang).draft)}</b>` : ""}</span></div></a></li>`;
 
-const catName = (slug) => (site.categories.find((c) => c.slug === slug) || {}).name || "";
+const orgLd = (lang) => ({ "@type": "Organization", name: T(lang).name, url: abs(lang, "/"), logo: `${site.url}/img/favicon.svg` });
 
-for (const a of articles) {
-  const path = `/${a.slug}/`;
-  const cover = a.cover ? `<img class="cover" src="${a.cover}" alt="${esc(a.title)}">` : "";
-  const body = `${cover}<article>
-<p class="crumb"><a href="/category/${a.category}/">${esc(catName(a.category))}</a></p>
-<h1>${esc(a.title)}</h1>
-<p class="date">${esc(a.date || "")}${a.draft === "true" ? ' <span class="draft">草稿</span>' : ""}</p>
-<p class="notice">${esc(site.disclosureShort)}</p>
+// ---------- 產生每個語言的頁面 ----------
+for (const lang of LANGS) {
+  const t = T(lang);
+  const list = articlesBy[lang.code];
+  const feat = (lg, title, slugs) => { const items = slugs.map((s) => list.find((a) => a.slug === s)).filter(Boolean); return items.length ? `<section class="feat"><h2 class="sec-title">${esc(title)}</h2><ul class="cards">${items.map((a) => card(lg, a)).join("")}</ul></section>` : ""; };
+
+  // 文章
+  for (const a of list) {
+    const path = `/${a.slug}/`;
+    const alt = Object.fromEntries(LANGS.filter((l) => has(l.code, a.slug)).map((l) => [l.code, path]));
+    const related = [...list.filter((x) => x.slug !== a.slug && x.category === a.category), ...list.filter((x) => x.slug !== a.slug && x.category !== a.category)].slice(0, 3);
+    const kws = kwList(a.keywords);
+    const shareUrl = encodeURIComponent(abs(lang, path));
+    const body = `<nav class="crumb" aria-label="breadcrumb"><a href="${url(lang, "/")}">${esc(t.home)}</a><span>›</span><a href="${url(lang, `/category/${a.category}/`)}">${esc(t.cat[a.category].name)}</a></nav>
+<article class="post">
+<header class="post-head patch">
+  <h1>${esc(a.title)}</h1>
+  <p class="lede">${esc(a.description || "")}</p>
+  <p class="meta"><time datetime="${esc(a.date || "")}">${esc(fmtDate(lang, a.date))}</time> · ${a.minutes} ${esc(t.minRead)}${a.draft === "true" ? ` · <b class="draft">${esc(t.draft)}</b>` : ""}</p>
+</header>
+${a.cover ? `<figure class="cover"><img src="${a.cover}" alt="${esc(a.title)}" fetchpriority="high"></figure>` : ""}
+<p class="notice">${esc(t.disclosureShort)}</p>
+${a.toc.length > 1 ? `<details class="toc patch" open><summary>${esc(t.toc)}</summary><ol>${a.toc.map((x) => `<li><a href="#${x.id}">${esc(x.text)}</a></li>`).join("")}</ol></details>` : ""}
+<div class="prose">
 ${a.html}
-</article>`;
-  write(path, layout({ title: a.title, description: a.description, path, body }));
+</div>
+${kws.length ? `<div class="chips post-tags">${kws.map((k) => chip(lang, k, "", "#")).join("")}</div>` : ""}
+<div class="share patch"><b>${esc(t.share)}</b>
+  <a class="sh line" href="https://social-plugins.line.me/lineit/share?url=${shareUrl}" target="_blank" rel="noopener">LINE</a>
+  <a class="sh fb" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">Facebook</a>
+  <a class="sh x" href="https://twitter.com/intent/tweet?url=${shareUrl}&amp;text=${encodeURIComponent(a.title)}" target="_blank" rel="noopener">X</a>
+  <button class="sh copy" type="button" data-url="${abs(lang, path)}">${esc(t.copyLink)}</button>
+</div>
+</article>
+${related.length ? `<section class="related"><h2 class="sec-title">${esc(t.related)}</h2><ul class="cards">${related.map((r) => card(lang, r)).join("")}</ul></section>` : ""}`;
+    const og = `/img/og-${catImg[a.category]}.jpg`;
+    const jsonld = [
+      { "@context": "https://schema.org", "@type": "BlogPosting", headline: a.title, description: a.description, inLanguage: lang.html, datePublished: a.date, dateModified: a.date, image: `${site.url}${og}`, keywords: kws.join(", "), mainEntityOfPage: abs(lang, path), author: orgLd(lang), publisher: orgLd(lang) },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.home, item: abs(lang, "/") },
+        { "@type": "ListItem", position: 2, name: t.cat[a.category].name, item: abs(lang, `/category/${a.category}/`) },
+        { "@type": "ListItem", position: 3, name: a.title, item: abs(lang, path) } ] },
+    ];
+    write(url(lang, path), layout(lang, { title: a.title, description: a.description, path, body, alt, jsonld, type: "article", ogImage: og, active: a.category }));
+  }
+
+  // 首頁
+  const home = `<section class="hero">
+  <div class="hero-text">
+    <p class="script">meow ♡</p>
+    <h1 class="glow">${esc(t.name)}</h1>
+    <p class="tag">${esc(t.tagline)}</p>
+    <form class="search big" action="${url(lang, "/search/")}" role="search"><label class="sr" for="q-hero">${esc(t.search)}</label><input id="q-hero" name="q" type="search" placeholder="${esc(t.searchPlaceholder)}"><button>${esc(t.search)}</button></form>
+    <div class="chips">${popular(lang).slice(0, 5).map((k) => chip(lang, k, "light")).join("")}</div>
+  </div>
+  <div class="hero-art"><div class="fade">${["liya-sunset", "liya-street", "liya-music", "liya-moon"].map((n, i) => pic(n, i ? "" : "Liya", `f${i}`, i === 0)).join("")}</div><span class="sig">Liya ♡</span></div>
+</section>
+<section><h2 class="sec-title">${esc(t.browse)}</h2>
+<div class="topics">${site.categories.map((c) => `<a class="topic" href="${url(lang, `/category/${c.slug}/`)}">${pic(catImg[c.slug], "")}<span class="topic-label"><img src="/img/icon-${c.slug}.svg" alt=""><b>${esc(t.cat[c.slug].name)}</b><small>${esc(t.cat[c.slug].description)}</small></span></a>`).join("")}</div></section>
+${feat(lang, t.featWorld, ["world-cat-destinations","istanbul-cats","japan-cat-spots","houtong-cat-village"])}${feat(lang, t.featGoods, ["global-cat-goods","cat-litter-types"])}<section><h2 class="sec-title">${esc(t.latest)}</h2><ul class="cards">${list.map((a, i) => card(lang, a, i === 0)).join("")}</ul></section>`;
+  const homeLd = [{ "@context": "https://schema.org", "@type": "WebSite", name: t.name, url: abs(lang, "/"), inLanguage: lang.html, description: t.description, potentialAction: { "@type": "SearchAction", target: `${abs(lang, "/search/")}?q={search_term_string}`, "query-input": "required name=search_term_string" } }];
+  write(url(lang, "/"), layout(lang, { path: "/", body: home, jsonld: homeLd, active: "home" }));
+
+  // 分類頁
+  for (const c of site.categories) {
+    const path = `/category/${c.slug}/`;
+    const cl = list.filter((a) => a.category === c.slug);
+    const body = `<nav class="crumb"><a href="${url(lang, "/")}">${esc(t.home)}</a><span>›</span><span>${esc(t.cat[c.slug].name)}</span></nav>
+<section class="cat-head patch">${pic(catImg[c.slug], "", "", true)}<div><img class="cat-icon" src="/img/icon-${c.slug}.svg" alt=""><h1>${esc(t.cat[c.slug].name)}</h1><p>${esc(t.cat[c.slug].description)}</p><p class="meta">${cl.length} ${esc(t.articles)}</p></div></section>
+<section>${cl.length ? `<ul class="cards">${cl.map((a) => card(lang, a)).join("")}</ul>` : `<p class="empty">${esc(t.empty)}</p>`}</section>`;
+    const ld = [{ "@context": "https://schema.org", "@type": "CollectionPage", name: t.cat[c.slug].name, description: t.cat[c.slug].description, inLanguage: lang.html, url: abs(lang, path) }];
+    write(url(lang, path), layout(lang, { title: t.cat[c.slug].name, description: t.cat[c.slug].description, path, body, jsonld: ld, ogImage: `/img/og-${catImg[c.slug]}.jpg`, active: c.slug }));
+  }
+
+  // 固定頁面
+  for (const slug of pageSlugs) {
+    const s = source(lang, "pages", slug);
+    if (!s) continue;
+    const path = `/${slug}/`;
+    const alt = Object.fromEntries(LANGS.filter((l) => source(l, "pages", slug)).map((l) => [l.code, path]));
+    const extra = slug === "about" ? `<figure class="about-art">${pic("liya-music", "Liya", "", true)}${pic("liya-moon", "Liya")}</figure>` : "";
+    write(url(lang, path), layout(lang, { title: s.meta.title, description: s.meta.description, path, alt, body: `<article class="post"><header class="post-head patch"><h1>${esc(s.meta.title)}</h1></header>${extra}<div class="prose">${marked.parse(s.body)}</div></article>` }));
+  }
+
+  // 搜尋頁與索引
+  const idx = list.map((a) => ({ u: url(lang, `/${a.slug}/`), t: a.title, d: a.description || "", c: t.cat[a.category]?.name || "", k: a.keywords || "", x: strip(a.html).slice(0, 3000), i: a.cover || "", m: a.minutes }));
+  writeFileSync(join(dist, url(lang, "/search-index.json")), JSON.stringify(idx));
+  write(url(lang, "/search/"), layout(lang, { title: t.searchTitle, path: "/search/", body: `<section class="patch search-page"><h1>${esc(t.searchTitle)}</h1><form class="search big" action="${url(lang, "/search/")}" role="search"><label class="sr" for="q-main">${esc(t.search)}</label><input id="q-main" name="q" type="search" placeholder="${esc(t.searchPlaceholder)}"><button>${esc(t.search)}</button></form><div class="chips">${popular(lang).map((k) => chip(lang, k)).join("")}</div></section><p class="search-count" aria-live="polite"></p><ul class="cards search-results"></ul>` }));
 }
 
-const card = (a) => `<li><a href="/${a.slug}/">${a.cover ? `<img src="${a.cover}" alt="" loading="lazy">` : ""}<div><small>${esc(catName(a.category))}</small><strong>${esc(a.title)}</strong></div></a></li>`;
-
-// 首頁
-const home = `<section class="hero"><img src="/img/hero-world.webp" alt="三隻戴絲巾的貓坐在行李箱上，背景是霧藍與鼠尾草綠的世界地圖"><div><h1>${esc(site.name)}</h1><p>${esc(site.tagline)}</p></div></section>
-<nav class="tiles">${site.categories.map((c) => `<a href="/category/${c.slug}/"><img src="/img/icon-${c.slug}.svg" alt=""><span>${esc(c.name)}</span></a>`).join("")}</nav>
-<section class="wide feature-pick"><h2>🌍 全球貓景點精選</h2><ul class="cards">${articles.filter((a)=>["world-cat-destinations","istanbul-cats","japan-cat-spots","houtong-cat-village"].includes(a.slug)).map(card).join("")}</ul></section>
-<section class="wide feature-pick"><h2>🧺 世界好物精選</h2><ul class="cards">${articles.filter((a)=>["global-cat-goods","cat-litter-types"].includes(a.slug)).map(card).join("")}</ul></section>
-<section class="wide"><h2>最新文章</h2><ul class="cards">${articles.map(card).join("")}</ul></section>`;
-write("/", layout({ path: "/", body: home }));
-
-// 分類頁
-for (const c of site.categories) {
-  const list = articles.filter((a) => a.category === c.slug);
-  const body = `<section class="cat-head"><img src="/img/icon-${c.slug}.svg" alt=""><div><h1>${esc(c.name)}</h1><p>${esc(c.description)}</p></div></section><section class="wide">${
-    list.length ? `<ul class="cards">${list.map(card).join("")}</ul>` : '<p class="empty">文章準備中</p>'
-  }</section>`;
-  write(`/category/${c.slug}/`, layout({ title: c.name, description: c.description, path: `/category/${c.slug}/`, body }));
+// 404（GitHub Pages 只讀根目錄的 404.html，所以五種語言寫在一起）
+{
+  const msgs = LANGS.map((l) => `<p lang="${l.html}"><b>${esc(T(l).notFound)}</b> · <a href="${url(l, "/")}">${esc(T(l).goHome)}</a></p>`).join("");
+  writeFileSync(join(dist, "404.html"), layout(LANGS[0], { title: "404", path: "/", canonical: false, body: `<section class="patch nf">${pic("liya-moon", "Liya", "", true)}<div><h1 class="glow-dark">404</h1>${msgs}</div></section>` }));
 }
 
-// 固定頁面（關於、隱私、揭露）
-const pageDir = join(root, "content", "pages");
-for (const f of readdirSync(pageDir).filter((f) => f.endsWith(".md"))) {
-  const { meta, body } = parse(join(pageDir, f));
-  const path = `/${f.replace(/\.md$/, "")}/`;
-  write(path, layout({ title: meta.title, description: meta.description, path, body: `<article><h1>${esc(meta.title)}</h1>${marked.parse(body)}</article>` }));
+// sitemap（每頁附上各語言版本）與 robots
+const entries = [];
+const add = (path, codes) => {
+  const ls = LANGS.filter((x) => codes.includes(x.code));
+  for (const l of ls) entries.push(`  <url><loc>${abs(l, path)}</loc>${ls.map((x) => `<xhtml:link rel="alternate" hreflang="${x.hreflang}" href="${abs(x, path)}"/>`).join("")}</url>`);
+};
+const all = LANGS.map((l) => l.code);
+add("/", all);
+for (const c of catSlugs) add(`/category/${c}/`, all);
+for (const slug of slugs) {
+  const codes = all.filter((c) => articlesBy[c].some((a) => a.slug === slug && a.draft !== "true"));
+  if (codes.length) add(`/${slug}/`, codes);
 }
-
-// sitemap 與 robots
-const urls = ["/", ...site.categories.map((c) => `/category/${c.slug}/`), ...articles.filter((a) => a.draft !== "true").map((a) => `/${a.slug}/`)];
-writeFileSync(
-  join(dist, "sitemap.xml"),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u}</loc></url>`).join("\n")}\n</urlset>\n`
-);
+for (const p of pageSlugs) add(`/${p}/`, all);
+writeFileSync(join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join("\n")}\n</urlset>\n`);
 writeFileSync(join(dist, "robots.txt"), site.noindex ? "User-agent: *\nDisallow: /\n" : `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 
-console.log(`完成：${articles.length} 篇文章 → ${outDir}/`);
+console.log(`完成：${LANGS.map((l) => `${l.code} ${articlesBy[l.code].length} 篇`).join("、")} → ${outDir}/`);

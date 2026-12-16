@@ -1,0 +1,342 @@
+{
+ "languages": [
+  {
+   "code": "zh-hant",
+   "prefix": "",
+   "html": "zh-Hant-TW",
+   "hreflang": "zh-Hant",
+   "label": "繁體中文",
+   "short": "繁中",
+   "font": "Noto+Sans+TC",
+   "og": "zh_TW"
+  },
+  {
+   "code": "zh-hans",
+   "prefix": "/zh-hans",
+   "html": "zh-Hans",
+   "hreflang": "zh-Hans",
+   "label": "简体中文",
+   "short": "简中",
+   "font": "Noto+Sans+SC",
+   "og": "zh_CN"
+  },
+  {
+   "code": "en",
+   "prefix": "/en",
+   "html": "en",
+   "hreflang": "en",
+   "label": "English",
+   "short": "EN",
+   "font": "Noto+Sans",
+   "og": "en_US"
+  },
+  {
+   "code": "ja",
+   "prefix": "/ja",
+   "html": "ja",
+   "hreflang": "ja",
+   "label": "日本語",
+   "short": "日本語",
+   "font": "Noto+Sans+JP",
+   "og": "ja_JP"
+  },
+  {
+   "code": "ko",
+   "prefix": "/ko",
+   "html": "ko",
+   "hreflang": "ko",
+   "label": "한국어",
+   "short": "한국어",
+   "font": "Noto+Sans+KR",
+   "og": "ko_KR"
+  }
+ ],
+ "xDefault": "en",
+ "strings": {
+  "zh-hant": {
+   "name": "這群喵在幹嘛?",
+   "tagline": "從猴硐到伊斯坦堡——全球貓景點、世界養貓好物與我們的養貓日常",
+   "description": "全球貓咪景點巡禮、世界各國養貓好物與豆腐砂等實用指南，還有我們的養貓日常。",
+   "disclosureShort": "部分連結是合作連結，你透過連結購買，我們可能會拿到一點分潤，價格不會因此變貴。",
+   "home": "首頁",
+   "about": "關於我們",
+   "privacy": "隱私權政策",
+   "disclosure": "合作揭露",
+   "learnMore": "了解更多",
+   "latest": "最新文章",
+   "browse": "逛逛分類",
+   "categories": "分類",
+   "popular": "大家常搜",
+   "search": "搜尋",
+   "searchPlaceholder": "找文章，例如：貓砂、猴硐",
+   "searchTitle": "搜尋文章",
+   "noResults": "找不到相關文章，換個字試試看。",
+   "results": "篇文章",
+   "minRead": "分鐘讀完",
+   "toc": "這篇在講",
+   "related": "你可能也想看",
+   "share": "分享",
+   "copyLink": "複製連結",
+   "copied": "已複製",
+   "draft": "草稿",
+   "empty": "文章準備中",
+   "backToTop": "回到上面",
+   "menu": "選單",
+   "language": "語言",
+   "articles": "篇",
+   "alsoIn": "這頁也有{lang}版",
+   "switch": "切換",
+   "dismiss": "不用了",
+   "notFound": "這頁找不到了",
+   "goHome": "回首頁",
+   "heroCta": "看最新文章",
+   "dateFmt": "zh-TW",
+   "meet": "認識 Liya",
+   "meetText": "這個網站的看板貓，很多頁面都看得到牠。",
+   "cat": {
+    "supplies": {
+     "name": "養貓好物",
+     "description": "從日本豆腐砂到世界各國養貓好物，貓砂、飼料、飲水機這些每天都會用到的東西，買之前可以先看看。"
+    },
+    "places": {
+     "name": "貓咪景點",
+     "description": "從猴硐到伊斯坦堡，全球貓村、貓島、貓庇護所與有貓的地方，怎麼去、怎麼玩、要注意什麼禮儀。"
+    },
+    "life": {
+     "name": "養貓日常",
+     "description": "新手養貓、租屋養貓、上班族養貓會遇到的事。"
+    }
+   },
+   "featWorld": "全球貓景點精選",
+   "featGoods": "世界好物精選"
+  },
+  "zh-hans": {
+   "name": "这群喵在干嘛?",
+   "tagline": "从猴硐到伊斯坦布尔——全球猫景点、世界养猫好物与我们的养猫日常",
+   "description": "全球猫咪景点巡礼、世界各国养猫好物与豆腐砂等实用指南，还有我们的养猫日常。",
+   "disclosureShort": "部分链接是合作链接，你通过链接购买，我们可能会拿到一点分成，价格不会因此变贵。",
+   "home": "首页",
+   "about": "关于我们",
+   "privacy": "隐私政策",
+   "disclosure": "合作说明",
+   "learnMore": "了解更多",
+   "latest": "最新文章",
+   "browse": "逛逛分类",
+   "categories": "分类",
+   "popular": "大家常搜",
+   "search": "搜索",
+   "searchPlaceholder": "找文章，例如：猫砂、猴硐",
+   "searchTitle": "搜索文章",
+   "noResults": "没找到相关文章，换个词试试。",
+   "results": "篇文章",
+   "minRead": "分钟读完",
+   "toc": "这篇在讲",
+   "related": "你可能也想看",
+   "share": "分享",
+   "copyLink": "复制链接",
+   "copied": "已复制",
+   "draft": "草稿",
+   "empty": "文章准备中",
+   "backToTop": "回到顶部",
+   "menu": "菜单",
+   "language": "语言",
+   "articles": "篇",
+   "alsoIn": "这页也有{lang}版",
+   "switch": "切换",
+   "dismiss": "不用了",
+   "notFound": "这页找不到了",
+   "goHome": "回首页",
+   "heroCta": "看最新文章",
+   "dateFmt": "zh-CN",
+   "meet": "认识 Liya",
+   "meetText": "这个网站的看板猫，很多页面都看得到它。",
+   "cat": {
+    "supplies": {
+     "name": "猫咪好物",
+     "description": "从日本豆腐砂到世界各国养猫好物，猫砂、猫粮、饮水机这些每天都会用到的东西，买之前可以先看看。"
+    },
+    "places": {
+     "name": "猫咪景点",
+     "description": "从猴硐到伊斯坦布尔，全球猫村、猫岛、猫咪庇护所与有猫的地方，怎么去、怎么玩、要注意什么礼仪。"
+    },
+    "life": {
+     "name": "养猫日常",
+     "description": "新手养猫、租房养猫、上班族养猫会遇到的事。"
+    }
+   },
+   "featWorld": "全球猫景点精选",
+   "featGoods": "世界好物精选"
+  },
+  "en": {
+   "name": "What Are These Cats Up To?",
+   "tagline": "From Houtong to Istanbul — cat destinations, cat products from around the world, and our everyday life with cats",
+   "description": "Cat travel destinations around the world, cat products from different countries, practical guides like tofu cat litter, and our everyday life with cats.",
+   "disclosureShort": "Some links are affiliate links. If you buy through them we may earn a small commission, at no extra cost to you.",
+   "home": "Home",
+   "about": "About",
+   "privacy": "Privacy",
+   "disclosure": "Affiliate disclosure",
+   "learnMore": "Learn more",
+   "latest": "Latest posts",
+   "browse": "Browse by topic",
+   "categories": "Topics",
+   "popular": "Popular searches",
+   "search": "Search",
+   "searchPlaceholder": "Search, e.g. litter, Houtong",
+   "searchTitle": "Search posts",
+   "noResults": "Nothing found. Try another word.",
+   "results": "posts",
+   "minRead": "min read",
+   "toc": "In this post",
+   "related": "You might also like",
+   "share": "Share",
+   "copyLink": "Copy link",
+   "copied": "Copied",
+   "draft": "Draft",
+   "empty": "Posts coming soon",
+   "backToTop": "Back to top",
+   "menu": "Menu",
+   "language": "Language",
+   "articles": "posts",
+   "alsoIn": "This page is also available in {lang}",
+   "switch": "Switch",
+   "dismiss": "No thanks",
+   "notFound": "Page not found",
+   "goHome": "Go home",
+   "heroCta": "Read the latest",
+   "dateFmt": "en-US",
+   "meet": "Meet Liya",
+   "meetText": "Liya is the mascot cat of this site. You'll spot Liya on lots of pages.",
+   "cat": {
+    "supplies": {
+     "name": "Cat Supplies",
+     "description": "From Japanese tofu litter to cat products from around the world: litter, food, water fountains and the everyday stuff. Worth a look before you buy."
+    },
+    "places": {
+     "name": "Cat Travel Spots",
+     "description": "From Houtong to Istanbul: cat villages, cat islands, cat sanctuaries and places full of cats, how to get there and the etiquette to know."
+    },
+    "life": {
+     "name": "Life with Cats",
+     "description": "First cats, renting with cats, working long hours with cats."
+    }
+   },
+   "featWorld": "Cat destinations around the world",
+   "featGoods": "Cat products from around the world"
+  },
+  "ja": {
+   "name": "この猫たち、なにしてる？",
+   "tagline": "猴硐からイスタンブールまで――世界の猫スポット、世界の猫グッズ、そしてわたしたちの猫との毎日",
+   "description": "世界の猫スポットめぐり、各国の猫用品やおから猫砂などの実用ガイド、そしてわたしたちの猫との毎日。",
+   "disclosureShort": "一部のリンクはアフィリエイトリンクです。リンクから購入されると、価格は変わらずに私たちに少し紹介料が入ることがあります。",
+   "home": "ホーム",
+   "about": "わたしたちについて",
+   "privacy": "プライバシーポリシー",
+   "disclosure": "アフィリエイトについて",
+   "learnMore": "詳しく",
+   "latest": "新着記事",
+   "browse": "カテゴリから探す",
+   "categories": "カテゴリ",
+   "popular": "よく検索されること",
+   "search": "検索",
+   "searchPlaceholder": "記事を検索（例：猫砂、猫島）",
+   "searchTitle": "記事を検索",
+   "noResults": "見つかりませんでした。別の言葉で試してみてください。",
+   "results": "件",
+   "minRead": "分で読めます",
+   "toc": "この記事の内容",
+   "related": "こちらもおすすめ",
+   "share": "シェア",
+   "copyLink": "リンクをコピー",
+   "copied": "コピーしました",
+   "draft": "下書き",
+   "empty": "記事を準備中です",
+   "backToTop": "上に戻る",
+   "menu": "メニュー",
+   "language": "言語",
+   "articles": "件",
+   "alsoIn": "このページは{lang}でも読めます",
+   "switch": "切り替える",
+   "dismiss": "閉じる",
+   "notFound": "ページが見つかりません",
+   "goHome": "ホームへ",
+   "heroCta": "新着記事を見る",
+   "dateFmt": "ja-JP",
+   "meet": "Liya のこと",
+   "meetText": "このサイトの看板猫。いろいろなページに登場します。",
+   "cat": {
+    "supplies": {
+     "name": "猫グッズ",
+     "description": "日本のおから猫砂から世界の猫グッズまで。猫砂、フード、給水器など毎日使うもの、買う前にのぞいてみてください。"
+    },
+    "places": {
+     "name": "猫スポット",
+     "description": "台湾の猴硐からイスタンブールまで。世界の猫村、猫島、保護施設、猫に会える場所の行き方と楽しみ方、守りたいマナー。"
+    },
+    "life": {
+     "name": "猫との暮らし",
+     "description": "初めての猫、賃貸で猫、仕事しながら猫と暮らすこと。"
+    }
+   },
+   "featWorld": "世界の猫スポット",
+   "featGoods": "世界の猫グッズ"
+  },
+  "ko": {
+   "name": "이 냥이들 뭐 하니?",
+   "tagline": "허우통에서 이스탄불까지, 세계 고양이 여행지와 세계의 고양이 용품, 그리고 우리의 집사 일상",
+   "description": "세계 고양이 여행지, 나라별 고양이 용품과 두부모래 같은 실용 가이드, 그리고 우리의 고양이 일상을 정리해요.",
+   "disclosureShort": "일부 링크는 제휴 링크예요. 링크로 구매하시면 가격은 그대로이고 저희가 소정의 수수료를 받을 수 있어요.",
+   "home": "홈",
+   "about": "소개",
+   "privacy": "개인정보처리방침",
+   "disclosure": "제휴 링크 안내",
+   "learnMore": "자세히",
+   "latest": "최신 글",
+   "browse": "카테고리 둘러보기",
+   "categories": "카테고리",
+   "popular": "많이 찾는 검색어",
+   "search": "검색",
+   "searchPlaceholder": "글 검색 (예: 모래, 고양이섬)",
+   "searchTitle": "글 검색",
+   "noResults": "찾는 글이 없어요. 다른 단어로 검색해 보세요.",
+   "results": "개의 글",
+   "minRead": "분 읽기",
+   "toc": "이 글의 내용",
+   "related": "이런 글도 있어요",
+   "share": "공유",
+   "copyLink": "링크 복사",
+   "copied": "복사했어요",
+   "draft": "초안",
+   "empty": "글을 준비하고 있어요",
+   "backToTop": "맨 위로",
+   "menu": "메뉴",
+   "language": "언어",
+   "articles": "개",
+   "alsoIn": "이 페이지는 {lang}로도 볼 수 있어요",
+   "switch": "바꾸기",
+   "dismiss": "괜찮아요",
+   "notFound": "페이지를 찾을 수 없어요",
+   "goHome": "홈으로",
+   "heroCta": "최신 글 보기",
+   "dateFmt": "ko-KR",
+   "meet": "Liya 소개",
+   "meetText": "이 사이트의 마스코트 고양이예요. 여러 페이지에서 만날 수 있어요.",
+   "cat": {
+    "supplies": {
+     "name": "고양이 용품",
+     "description": "일본 두부모래부터 세계 각국의 고양이 용품까지. 모래, 사료, 정수기처럼 매일 쓰는 것들, 사기 전에 한번 보고 가세요."
+    },
+    "places": {
+     "name": "고양이 여행지",
+     "description": "대만 허우통부터 이스탄불까지. 세계의 고양이마을, 고양이섬, 보호소와 고양이를 만날 수 있는 곳, 가는 법과 지켜야 할 매너."
+    },
+    "life": {
+     "name": "집사 일상",
+     "description": "첫 고양이, 셋집에서 고양이, 일하면서 고양이 키우기."
+    }
+   },
+   "featWorld": "세계 고양이 여행지",
+   "featGoods": "세계의 고양이 용품"
+  }
+ }
+}

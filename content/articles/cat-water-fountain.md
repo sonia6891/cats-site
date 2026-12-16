@@ -1,9 +1,10 @@
 ---
-title: 貓咪飲水機怎麼選才好清洗
+title: 貓咪飲水機推薦：怎麼選才好清洗
 description: 飲水機買回家最麻煩的是清洗。材質、濾心、馬達、要不要無線，挑之前看這篇。
 cover: /img/cover-cat-water-fountain.svg
 category: supplies
 date: 2026-12-16
+keywords: 貓咪飲水機推薦, 寵物飲水機, 飲水機清洗, 無線飲水機
 draft: true
 ---
 

@@ -4,6 +4,7 @@ description: 白天睡覺、晚上上班，貓的吃飯喝水怎麼顧？自動�
 cover: /img/cover-night-shift-feeder.svg
 category: life
 date: 2026-12-16
+keywords: 自動餵食器推薦, 上班族養貓, 大夜班養貓, 寵物飲水機
 draft: true
 ---
 

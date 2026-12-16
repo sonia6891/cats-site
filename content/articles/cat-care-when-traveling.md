@@ -4,6 +4,7 @@ description: 要出門幾天，家裡的貓交給誰？三種常見的安排各�
 cover: /img/cover-cat-care-when-traveling.svg
 category: life
 date: 2026-12-16
+keywords: 寵物保母, 寵物旅館, 出國貓怎麼辦, 貓咪托育
 draft: true
 ---
 

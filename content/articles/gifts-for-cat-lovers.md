@@ -1,9 +1,10 @@
 ---
 title: 送給養貓朋友的禮物清單
-description: 朋友家有貓，送什麼才不會踩雷？給貓用的、給人用的、預算不同的選法，一次整理。
+description: 朋友家有貓，送什麼才不會踩雷？給貓用的、給人用的，一次整理。
 cover: /img/cover-gifts-for-cat-lovers.svg
 category: supplies
 date: 2026-12-16
+keywords: 貓奴禮物, 送養貓朋友禮物, 貓咪周邊
 draft: true
 ---
 

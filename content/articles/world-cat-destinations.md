@@ -4,6 +4,7 @@ description: 台灣猴硐、日本貓島、土耳其伊斯坦堡、希臘小島�
 cover: /img/cover-world-cat-destinations.webp
 category: places
 date: 2026-12-16
+keywords: 全球貓咪景點, 貓島, 貓村, 世界貓景點
 draft: true
 ---
 

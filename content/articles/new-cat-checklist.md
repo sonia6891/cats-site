@@ -4,6 +4,7 @@ description: 貓砂盆、飼料、外出籠先買齊，其他慢慢來。第一�
 cover: /img/cover-new-cat-checklist.svg
 category: life
 date: 2026-12-16
+keywords: 新手養貓, 養貓必備, 養貓清單, 第一次養貓
 draft: true
 ---
 
