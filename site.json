@@ -1,26 +1,26 @@
 {
-  "name": "這群喵在幹嘛?",
-  "tagline": "養貓的日常、真的用過的東西，還有跟貓有關的地方",
-  "description": "養貓新手需要的東西、用品心得和貓咪景點整理。",
-  "url": "https://cats.pocketjoystudio.com",
-  "noindex": true,
-  "showDrafts": true,
-  "disclosureShort": "部分連結是合作連結，你透過連結購買，我們可能會拿到一點分潤，價格不會因此變貴。",
-  "categories": [
-    {
-      "slug": "supplies",
-      "name": "養貓好物",
-      "description": "貓砂、飼料、飲水機這些每天都會用到的東西，買之前可以先看看。"
-    },
-    {
-      "slug": "places",
-      "name": "貓咪景點",
-      "description": "貓村、貓咖啡廳、有貓的地方，怎麼去、怎麼玩。"
-    },
-    {
-      "slug": "life",
-      "name": "養貓日常",
-      "description": "新手養貓、租屋養貓、上班族養貓會遇到的事。"
-    }
-  ]
+    "categories": [
+        {
+            "description": "\u5f9e\u65e5\u672c\u8c46\u8150\u7802\u5230\u4e16\u754c\u5404\u570b\u990a\u8c93\u597d\u7269\uff0c\u8c93\u7802\u3001\u98fc\u6599\u3001\u98f2\u6c34\u6a5f\u9019\u4e9b\u6bcf\u5929\u90fd\u6703\u7528\u5230\u7684\u6771\u897f\uff0c\u8cb7\u4e4b\u524d\u53ef\u4ee5\u5148\u770b\u770b\u3002",
+            "name": "\u990a\u8c93\u597d\u7269",
+            "slug": "supplies"
+        },
+        {
+            "description": "\u5f9e\u7334\u7850\u5230\u4f0a\u65af\u5766\u5821\uff0c\u5168\u7403\u8c93\u6751\u3001\u8c93\u5cf6\u3001\u8c93\u5e87\u8b77\u6240\u8207\u6709\u8c93\u7684\u5730\u65b9\uff0c\u600e\u9ebc\u53bb\u3001\u600e\u9ebc\u73a9\u3001\u8981\u6ce8\u610f\u4ec0\u9ebc\u79ae\u5100\u3002",
+            "name": "\u8c93\u54aa\u666f\u9ede",
+            "slug": "places"
+        },
+        {
+            "description": "\u65b0\u624b\u990a\u8c93\u3001\u79df\u5c4b\u990a\u8c93\u3001\u4e0a\u73ed\u65cf\u990a\u8c93\u6703\u9047\u5230\u7684\u4e8b\u3002",
+            "name": "\u990a\u8c93\u65e5\u5e38",
+            "slug": "life"
+        }
+    ],
+    "description": "\u5168\u7403\u8c93\u54aa\u666f\u9ede\u5de1\u79ae\u3001\u4e16\u754c\u5404\u570b\u990a\u8c93\u597d\u7269\u8207\u8c46\u8150\u7802\u7b49\u5be6\u7528\u6307\u5357\uff0c\u9084\u6709\u6211\u5011\u7684\u990a\u8c93\u65e5\u5e38\u3002",
+    "disclosureShort": "\u90e8\u5206\u9023\u7d50\u662f\u5408\u4f5c\u9023\u7d50\uff0c\u4f60\u900f\u904e\u9023\u7d50\u8cfc\u8cb7\uff0c\u6211\u5011\u53ef\u80fd\u6703\u62ff\u5230\u4e00\u9ede\u5206\u6f64\uff0c\u50f9\u683c\u4e0d\u6703\u56e0\u6b64\u8b8a\u8cb4\u3002",
+    "name": "\u9019\u7fa4\u55b5\u5728\u5e79\u561b?",
+    "noindex": true,
+    "showDrafts": true,
+    "tagline": "\u5f9e\u7334\u7850\u5230\u4f0a\u65af\u5766\u5821\u2014\u2014\u5168\u7403\u8c93\u666f\u9ede\u3001\u4e16\u754c\u990a\u8c93\u597d\u7269\u8207\u6211\u5011\u7684\u990a\u8c93\u65e5\u5e38",
+    "url": "https://cats.pocketjoystudio.com"
 }
