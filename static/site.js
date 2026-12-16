@@ -148,6 +148,7 @@
     };
     const onScroll = () => { if (!queued) { queued = true; setTimeout(check, 60); } };
     addEventListener("scroll", onScroll, { passive: true }); addEventListener("resize", onScroll);
+    const tick = setInterval(() => (pending.length ? check() : clearInterval(tick)), 500);
     // 保險：分頁被切到背景或跳到頁中間時，全部直接顯示
     document.addEventListener("visibilitychange", () => { pending.forEach((el) => el.classList.add("in")); pending = []; });
     addEventListener("hashchange", () => { pending.forEach((el) => el.classList.add("in")); pending = []; });
