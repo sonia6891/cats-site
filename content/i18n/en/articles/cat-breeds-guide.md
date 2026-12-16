@@ -98,6 +98,17 @@ A hairless mutation that appeared in Toronto, Canada in 1966. Warm and outgoing,
 
 Appeared in California in 1981, with ears that curl backward. Kittens are born with straight ears that start to curl a few days later. Friendly and playful, and their ears need regular checks and cleaning. More in our [American Curl post](/en/american-curl/).
 
+## More Cat Breeds From Around the World
+
+Beyond the 15 above, we've also written detailed guides to other breeds from around the world, sorted here by where they come from:
+
+- **Asia**: [Burmese](/en/burmese-cat/), [Korat](/en/korat-cat/), [Singapura](/en/singapura-cat/), [Japanese Bobtail](/en/japanese-bobtail/), [Birman](/en/birman-cat/)
+- **Middle East and Africa**: [Turkish Angora](/en/turkish-angora/), [Turkish Van](/en/turkish-van/), [Egyptian Mau](/en/egyptian-mau/)
+- **Europe**: [Chartreux](/en/chartreux-cat/), [Manx](/en/manx-cat/), [Cornish Rex](/en/cornish-rex/), [Devon Rex](/en/devon-rex/), [Siberian](/en/siberian-cat/)
+- **North America**: [Tonkinese](/en/tonkinese-cat/), [Oriental Shorthair](/en/oriental-shorthair/), [Himalayan](/en/himalayan-cat/), [RagaMuffin](/en/ragamuffin-cat/), [Selkirk Rex](/en/selkirk-rex/), [Savannah](/en/savannah-cat/)
+
+If you'd like to filter by size, coat length and personality all at once, try our [Breed Finder](/en/breed-finder/).
+
 <span class="todo">【如果你有特別喜歡的品種，在這裡加一句為什麼。】</span>
 
 ## How to Choose the Right Cat for You

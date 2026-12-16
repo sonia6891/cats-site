@@ -10,7 +10,7 @@ draft: true
 
 有些地方，貓不是配角，而是整座城、整座島的主角。
 
-你可能先認識的是離我們最近的猴硐：下火車就是貓村，巷子裡、階梯上、橋邊都有貓。再往外走一點，日本有整座島都是貓的田代島與青島，東京市區有滿滿招財貓的豪德寺；飛到歐洲，伊斯坦堡的貓坐在咖啡廳椅子上看海，希臘小島的貓在藍白屋子之間睡午覺，羅馬古蹟旁有照顧街貓上百年的庇護所，阿姆斯特丹運河上還漂著一艘貓船。
+你可能先認識的是離我們最近的猴硐：下火車就是貓村，巷子裡、階梯上、橋邊都有貓。再往外走一點，日本有整座島都是貓的田代島與青島，東京市區有滿滿招財貓的豪德寺；飛到歐洲，伊斯坦堡的貓坐在咖啡廳椅子上看海，希臘小島的貓在藍白屋子之間睡午覺，羅馬的古蹟遺址裡住著街貓，旁邊還有志工照顧牠們的庇護所，阿姆斯特丹運河上還漂著一艘貓船。
 
 這篇不是「打卡清單」而已。我們想把它整理成一份真的能用的世界巡禮：每個地方寫清楚**看點是什麼、怎麼去（原則）、造訪禮儀、適合什麼季節去**。交通班次、票價、開放時間會變動，出發前請再查官方或當地最新資訊；本文不寫死班次，就是怕你照著舊資訊白跑一趟。
 
@@ -44,9 +44,9 @@ draft: true
 
 ### 3. 日本・青島（愛媛縣大洲市）
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島餵食時間，幾十隻貓聚集在巷子裡" loading="lazy"><figcaption>青島的餵食時間，島上的貓幾乎全員到齊。照片：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島餵食時間，幾十隻貓聚集在巷子裡" loading="lazy"><figcaption>青島的貓聚在港邊（這是幾年前的照片，現在島上的貓比較少了）。照片：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
-**看點**：瀨戶內海上的小島，以「貓比人多」聞名。沒有熱鬧商店街，魅力就在安靜：港口、坡道、老房子之間，貓群自在地曬太陽。
+**看點**：瀨戶內海上的小島，曾經以「貓比人多」聞名。2018 年島上的貓全部做了絕育，現在只剩幾位居民和一群老貓，近年能走的地方也變少了。想去的話，請把它當成拜訪別人的家，安靜地看看就好。現在的情況整理在 [青島專文](/aoshima-cat-island/)。
 
 **怎麼去（原則）**：從伊予長濱一帶的港口搭船（一般約三十多分鐘量級），一天班次很少，旺季可能客滿，建議早到排隊並預留回程彈性。
 
@@ -70,7 +70,7 @@ draft: true
 
 ### 5. 馬來西亞・古晉「貓城」（砂拉越）
 
-<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="古晉市區的貓家族雕像" loading="lazy"><figcaption>古晉的貓家族雕像——「貓城」最有名的地標。照片：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="古晉市區的貓家族雕像" loading="lazy"><figcaption>古晉市區的貓家族雕像，「貓城」裡到處都看得到這樣的貓雕像。照片：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 **看點**：古晉在馬來語裡與「貓」有關，整座城市以貓為吉祥物：河濱有貓雕像、市區有貓博物館，收集世界各地的貓文物、藝術與故事。是少數把「貓」做成城市品牌的地方，適合親子與貓迷慢慢逛。
 
@@ -166,9 +166,9 @@ draft: true
 
 ### 13. 美國・Key West 海明威故居（佛羅里達州）
 
-<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="Key West 海明威故居的白色洋房與庭院" loading="lazy"><figcaption>海明威故居——幾十隻六趾貓住的白色洋房。照片：Acroterion／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="Key West 海明威故居的白色洋房與庭院" loading="lazy"><figcaption>海明威故居，一群多趾貓住的白色洋房。照片：Acroterion／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
 
-**看點**：作家海明威的故居與花園裡，住著數十隻多趾（六趾）貓，許多是海明威當年養的貓的後代。導覽會介紹故居歷史與貓群，花園綠意與白屋非常好拍，貓迷與文學迷都會喜歡。
+**看點**：作家海明威的故居與花園裡，住著將近 60 隻貓，大約一半是多趾（六趾）貓。故居說牠們是海明威當年那隻六趾貓的後代，不過這個說法也有人存疑。導覽會介紹故居歷史與貓群，花園綠意與白屋非常好拍，貓迷與文學迷都會喜歡。
 
 **怎麼去（原則）**：飛抵 Key West 或從佛州自駕經跨海公路前往；故居位在老城步行範圍，門票與導覽以官網公告為準，本文不寫死價格。
 

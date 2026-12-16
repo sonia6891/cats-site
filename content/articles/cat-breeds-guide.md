@@ -98,6 +98,17 @@ draft: true
 
 1981 年在美國加州出現，耳朵往後捲。小貓出生時耳朵是直的，幾天後開始捲。個性友善愛玩，耳朵要定期檢查清潔。詳細看 [美國捲耳貓篇](/american-curl/)。
 
+## 更多來自世界各地的品種
+
+除了上面 15 種，我們也幫世界各地其他的品種寫了詳細介紹，依照起源地分一下：
+
+- **亞洲**：[緬甸貓](/burmese-cat/)、[呵叻貓](/korat-cat/)、[新加坡貓](/singapura-cat/)、[日本短尾貓](/japanese-bobtail/)、[伯曼貓](/birman-cat/)
+- **中東與非洲**：[土耳其安哥拉貓](/turkish-angora/)、[土耳其梵貓](/turkish-van/)、[埃及貓](/egyptian-mau/)
+- **歐洲**：[夏特爾貓](/chartreux-cat/)、[曼島貓](/manx-cat/)、[柯尼斯捲毛貓](/cornish-rex/)、[德文捲毛貓](/devon-rex/)、[西伯利亞貓](/siberian-cat/)
+- **北美**：[東奇尼貓](/tonkinese-cat/)、[東方短毛貓](/oriental-shorthair/)、[喜馬拉雅貓](/himalayan-cat/)、[襤褸貓](/ragamuffin-cat/)、[塞爾凱克捲毛貓](/selkirk-rex/)、[薩凡納貓](/savannah-cat/)
+
+想用體型、毛長和個性一次篩選，可以用 [品種速查](/breed-finder/)。
+
 <span class="todo">【如果你有特別喜歡的品種，在這裡加一句為什麼。】</span>
 
 ## 怎麼挑適合自己的貓？

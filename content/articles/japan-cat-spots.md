@@ -18,7 +18,7 @@ draft: true
 
 <div class="compare">
 <div><div class="swatch" style="background:#bfe3dc"></div><h4>田代島</h4><p>宮城縣石卷市</p><p>從石卷搭船約 50 分鐘</p><p>島上有貓神社</p></div>
-<div><div class="swatch" style="background:#9fd3e6"></div><h4>青島</h4><p>愛媛縣大洲市</p><p>從長濱港搭船約 35 分鐘</p><p>船班很少，島上沒商店</p></div>
+<div><div class="swatch" style="background:#9fd3e6"></div><h4>青島</h4><p>愛媛縣大洲市</p><p>從長濱港搭船約 35 分鐘</p><p>船班很少，島上沒商店，貓多是老貓</p></div>
 <div><div class="swatch" style="background:#f7c873"></div><h4>豪德寺</h4><p>東京都世田谷區</p><p>宮の坂站走路約 5 分鐘</p><p>滿滿的招財貓</p></div>
 </div>
 
@@ -34,7 +34,7 @@ draft: true
 
 ## 青島（愛媛）
 
-在愛媛縣大洲市外海，瀨戶內海上的小島，貓比人多。
+在愛媛縣大洲市外海，瀨戶內海上的小島，曾經貓比人多好幾倍。2018 年島上的貓全部做了絕育，現在只剩幾位居民和大約五、六十隻老貓，2024 年起不能進去的地方也變多了。來歷和現況整理在 [青島：貓島的現在](/aoshima-cat-island/)。
 
 從 JR 伊予長濱站附近的長濱港搭船，大約 35 分鐘。船班一天很少，旺季可能坐不上，天氣不好也會停駛，要排早一點。
 
@@ -42,7 +42,7 @@ draft: true
 
 <span class="todo">【船班時間和票價出發前再確認一次，補在這裡。】</span>
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島餵食時間，幾十隻貓聚集在巷子裡" loading="lazy"><figcaption>青島的餵食時間，島上的貓幾乎全員到齊。照片：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島餵食時間，幾十隻貓聚集在巷子裡" loading="lazy"><figcaption>青島的貓聚在港邊（這是幾年前的照片，現在島上的貓比較少了）。照片：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 豪德寺（東京）
 

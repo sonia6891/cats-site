@@ -594,6 +594,534 @@
   "life": "12–16 年"
  },
  {
+  "id": "burmese",
+  "article": "burmese-cat",
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "緬甸（在美國、英國培育）",
+   "zh-hans": "缅甸（在美国、英国培育）",
+   "en": "Myanmar (Burma); developed in the US and UK",
+   "ja": "ミャンマー（アメリカ・イギリスで改良）",
+   "ko": "미얀마(미국·영국에서 개량)"
+  },
+  "name": {
+   "zh-hant": "緬甸貓",
+   "zh-hans": "缅甸猫",
+   "en": "Burmese",
+   "ja": "バーミーズ",
+   "ko": "버미즈"
+  },
+  "note": {
+   "zh-hant": "非常黏人愛玩，抱起來比看起來重",
+   "zh-hans": "非常粘人爱玩，抱起来比看起来重",
+   "en": "Very people-oriented and playful; heavier than it looks",
+   "ja": "とても人懐っこく遊び好き、見た目より重い",
+   "ko": "사람을 매우 좋아하고 장난기 많으며 보기보다 묵직함"
+  },
+  "weight": "3.5–6 kg",
+  "life": "10–16 年"
+ },
+ {
+  "id": "chartreux",
+  "article": "chartreux-cat",
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "法國",
+   "zh-hans": "法国",
+   "en": "France",
+   "ja": "フランス",
+   "ko": "프랑스"
+  },
+  "name": {
+   "zh-hant": "夏特爾貓",
+   "zh-hans": "沙特尔猫",
+   "en": "Chartreux",
+   "ja": "シャルトリュー",
+   "ko": "샤르트뢰"
+  },
+  "note": {
+   "zh-hant": "安靜少叫，喜歡默默跟在主人身邊",
+   "zh-hans": "安静少叫，喜欢默默跟在主人身边",
+   "en": "Quiet and rarely meows; likes to stay close to its person",
+   "ja": "静かであまり鳴かず、飼い主のそばにそっといる",
+   "ko": "조용하고 잘 울지 않으며 주인 곁에 조용히 머묾"
+  },
+  "weight": "2.7–6.4 kg",
+  "life": "12–15 年"
+ },
+ {
+  "id": "cornish-rex",
+  "article": "cornish-rex",
+  "size": "small",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "英國",
+   "zh-hans": "英国",
+   "en": "United Kingdom",
+   "ja": "イギリス",
+   "ko": "영국"
+  },
+  "name": {
+   "zh-hant": "柯尼斯捲毛貓",
+   "zh-hans": "柯尼斯卷毛猫",
+   "en": "Cornish Rex",
+   "ja": "コーニッシュレックス",
+   "ko": "코니시 렉스"
+  },
+  "note": {
+   "zh-hant": "精力旺盛又黏人，只有細軟的捲捲底毛、怕冷",
+   "zh-hans": "精力旺盛又黏人，只有细软的卷卷底毛、怕冷",
+   "en": "Energetic and clingy; a fine, wavy undercoat only, so it feels the cold",
+   "ja": "活発で甘えん坊。細いウェーブの下毛だけで寒がり",
+   "ko": "활발하고 사람을 잘 따름. 가는 곱슬 속털뿐이라 추위를 탐"
+  },
+  "weight": "2.3–4.5 kg",
+  "life": "11–15 年"
+ },
+ {
+  "id": "egyptian-mau",
+  "article": "egyptian-mau",
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "埃及",
+   "zh-hans": "埃及",
+   "en": "Egypt",
+   "ja": "エジプト",
+   "ko": "이집트"
+  },
+  "name": {
+   "zh-hant": "埃及貓",
+   "zh-hans": "埃及猫",
+   "en": "Egyptian Mau",
+   "ja": "エジプシャンマウ",
+   "ko": "이집션 마우"
+  },
+  "note": {
+   "zh-hant": "天生斑點、跑跳很快，對家人忠心但慢熟",
+   "zh-hans": "天生斑点、跑跳很快，对家人忠心但慢热",
+   "en": "Naturally spotted and fast; loyal to family but slow to warm up",
+   "ja": "生まれつきの斑点で俊敏。家族には忠実だが人見知り",
+   "ko": "타고난 점박이 무늬에 날렵함, 가족에게 충성스럽지만 낯을 가림"
+  },
+  "weight": "2.7–6.4 kg",
+  "life": "12–15 年"
+ },
+ {
+  "id": "himalayan",
+  "article": "himalayan-cat",
+  "size": "medium",
+  "coat": "long",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 3,
+  "kids": false,
+  "origin": {
+   "zh-hant": "英國、美國",
+   "zh-hans": "英国、美国",
+   "en": "United Kingdom / United States",
+   "ja": "イギリス・アメリカ",
+   "ko": "영국·미국"
+  },
+  "name": {
+   "zh-hant": "喜馬拉雅貓",
+   "zh-hans": "喜马拉雅猫",
+   "en": "Himalayan",
+   "ja": "ヒマラヤン",
+   "ko": "히말라얀"
+  },
+  "note": {
+   "zh-hant": "安靜溫和的重點色長毛貓，扁臉要多照顧",
+   "zh-hans": "安静温和的重点色长毛猫，扁脸要多照顾",
+   "en": "Quiet, gentle colourpoint longhair; the flat face needs extra care",
+   "ja": "静かで穏やかなポイントカラーの長毛種。鼻ぺちゃなのでケアが必要",
+   "ko": "조용하고 온순한 포인트 컬러 장모종. 납작한 얼굴이라 관리가 필요함"
+  },
+  "weight": "3–5.5 kg",
+  "life": "9–15 年"
+ },
+ {
+  "id": "japanese-bobtail",
+  "article": "japanese-bobtail",
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "日本",
+   "zh-hans": "日本",
+   "en": "Japan",
+   "ja": "日本",
+   "ko": "일본"
+  },
+  "name": {
+   "zh-hant": "日本短尾貓",
+   "zh-hans": "日本短尾猫",
+   "en": "Japanese Bobtail",
+   "ja": "ジャパニーズボブテイル",
+   "ko": "재패니즈 밥테일"
+  },
+  "note": {
+   "zh-hant": "活潑聰明，愛用輕柔的聲音跟人聊天",
+   "zh-hans": "活泼聪明，爱用轻柔的声音跟人聊天",
+   "en": "Lively and clever; chats with a soft, sing-song voice",
+   "ja": "活発で賢く、やわらかな声でよくおしゃべりする",
+   "ko": "활발하고 영리하며 부드러운 목소리로 잘 수다를 떪"
+  },
+  "weight": "2.3–4.5 kg",
+  "life": "9–15 年"
+ },
+ {
+  "id": "korat",
+  "article": "korat-cat",
+  "size": "small",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": false,
+  "origin": {
+   "zh-hant": "泰國",
+   "zh-hans": "泰国",
+   "en": "Thailand",
+   "ja": "タイ",
+   "ko": "태국"
+  },
+  "name": {
+   "zh-hant": "呵叻貓",
+   "zh-hans": "呵叻猫",
+   "en": "Korat",
+   "ja": "コラット",
+   "ko": "코랏"
+  },
+  "note": {
+   "zh-hant": "泰國幸運貓，聰明黏家人，喜歡安靜的家",
+   "zh-hans": "泰国幸运猫，聪明黏家人，喜欢安静的家",
+   "en": "Thailand's good-luck cat; clever, devoted, prefers a quiet home",
+   "ja": "タイの幸運の猫。賢く家族思いで、静かな家を好む",
+   "ko": "태국의 행운의 고양이, 영리하고 가족을 잘 따르며 조용한 집을 좋아함"
+  },
+  "weight": "2.7–4.5 kg",
+  "life": "10–15 年"
+ },
+ {
+  "id": "manx",
+  "article": "manx-cat",
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "曼島（英國皇家屬地）",
+   "zh-hans": "马恩岛（英国王室属地）",
+   "en": "Isle of Man",
+   "ja": "マン島（イギリス王室属領）",
+   "ko": "맨섬(영국 왕실 속령)"
+  },
+  "name": {
+   "zh-hant": "曼島貓",
+   "zh-hans": "马恩岛猫",
+   "en": "Manx",
+   "ja": "マンクス",
+   "ko": "맹크스"
+  },
+  "note": {
+   "zh-hant": "溫和親人，像狗一樣跟著人；無尾基因可能影響脊椎",
+   "zh-hans": "温和亲人，像狗一样跟着人；无尾基因可能影响脊椎",
+   "en": "Gentle and dog-like; the tailless gene can affect the spine",
+   "ja": "穏やかで犬のように人についてくる。無尾の遺伝子は背骨に影響することも",
+   "ko": "온순하고 개처럼 사람을 따름. 꼬리 없는 유전자가 척추에 영향을 줄 수 있음"
+  },
+  "weight": "3.5–5.5 kg",
+  "life": "9–13 年"
+ },
+ {
+  "id": "oriental-shorthair",
+  "article": "oriental-shorthair",
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 3,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "泰國（在英國、美國培育）",
+   "zh-hans": "泰国（在英国、美国培育）",
+   "en": "Thailand (developed in the UK and US)",
+   "ja": "タイ（イギリス・アメリカで改良）",
+   "ko": "태국(영국·미국에서 개량)"
+  },
+  "name": {
+   "zh-hant": "東方短毛貓",
+   "zh-hans": "东方短毛猫",
+   "en": "Oriental Shorthair",
+   "ja": "オリエンタルショートヘア",
+   "ko": "오리엔탈 숏헤어"
+  },
+  "note": {
+   "zh-hant": "像彩色版暹羅，黏人又愛講話",
+   "zh-hans": "像彩色版暹罗，粘人又爱说话",
+   "en": "Like a Siamese in many colours; clingy and talkative",
+   "ja": "カラフルなシャムのよう、甘えん坊でおしゃべり",
+   "ko": "다양한 색의 샴 같은 고양이, 애교 많고 수다스러움"
+  },
+  "weight": "2.3–5.5 kg",
+  "life": "10–15 年"
+ },
+ {
+  "id": "ragamuffin",
+  "article": "ragamuffin-cat",
+  "size": "large",
+  "coat": "long",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "襤褸貓",
+   "zh-hans": "褴褛猫",
+   "en": "RagaMuffin",
+   "ja": "ラガマフィン",
+   "ko": "라가머핀"
+  },
+  "note": {
+   "zh-hant": "溫和黏人的大貓，像布偶貓但毛色更多樣",
+   "zh-hans": "温和黏人的大猫，像布偶猫但毛色更多样",
+   "en": "Gentle, cuddly big cat; like a Ragdoll but in many more colours",
+   "ja": "穏やかで甘えん坊の大型猫。ラグドールに似て毛色が豊富",
+   "ko": "온순하고 애교 많은 대형묘. 랙돌과 닮았지만 털색이 다양함"
+  },
+  "weight": "3.6–9 kg",
+  "life": "15–18 年"
+ },
+ {
+  "id": "savannah",
+  "article": "savannah-cat",
+  "size": "large",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": false,
+  "origin": {
+   "zh-hant": "美國（藪貓混血）",
+   "zh-hans": "美国（薮猫混血）",
+   "en": "United States (serval hybrid)",
+   "ja": "アメリカ（サーバルとの交雑）",
+   "ko": "미국(서벌 교잡종)"
+  },
+  "name": {
+   "zh-hant": "薩凡納貓",
+   "zh-hans": "萨凡纳猫",
+   "en": "Savannah",
+   "ja": "サバンナキャット",
+   "ko": "사바나캣"
+  },
+  "note": {
+   "zh-hant": "精力旺盛很會跳；野貓混血，各地法規不同",
+   "zh-hans": "精力旺盛很会跳；野猫混血，各地法规不同",
+   "en": "Very energetic jumper; a wild-cat hybrid, so local laws vary",
+   "ja": "とても活発でジャンプが得意。野生ネコとの交雑種で、規制は地域により異なる",
+   "ko": "에너지가 넘치고 점프를 잘함. 야생 고양이 교잡종이라 지역마다 규제가 다름"
+  },
+  "weight": "3.5–11 kg",
+  "life": "12–20 年"
+ },
+ {
+  "id": "selkirk-rex",
+  "article": "selkirk-rex",
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "塞爾凱克捲毛貓",
+   "zh-hans": "塞尔凯克卷毛猫",
+   "en": "Selkirk Rex",
+   "ja": "セルカークレックス",
+   "ko": "셀커크 렉스"
+  },
+  "note": {
+   "zh-hant": "隨和有耐心，一身蓬鬆亂捲毛像小綿羊",
+   "zh-hans": "随和有耐心，一身蓬松乱卷毛像小绵羊",
+   "en": "Easygoing and patient, with a loose, tousled curly coat like a lamb",
+   "ja": "おおらかで辛抱強く、ふわふわの巻き毛は子羊のよう",
+   "ko": "느긋하고 참을성이 많으며 복슬복슬한 곱슬털이 어린 양 같음"
+  },
+  "weight": "4–7 kg",
+  "life": "10–15 年"
+ },
+ {
+  "id": "singapura",
+  "article": "singapura-cat",
+  "size": "small",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "新加坡（身世有爭議）",
+   "zh-hans": "新加坡（身世有争议）",
+   "en": "Singapore (origin disputed)",
+   "ja": "シンガポール（起源には異説あり）",
+   "ko": "싱가포르(기원에 논란 있음)"
+  },
+  "name": {
+   "zh-hant": "新加坡貓",
+   "zh-hans": "新加坡猫",
+   "en": "Singapura",
+   "ja": "シンガプーラ",
+   "ko": "싱가푸라"
+  },
+  "note": {
+   "zh-hant": "體型最小的品種之一，好奇愛玩又黏人",
+   "zh-hans": "体型最小的品种之一，好奇爱玩又粘人",
+   "en": "One of the smallest breeds; curious, playful and affectionate",
+   "ja": "最も小さな品種のひとつ、好奇心旺盛で甘えん坊",
+   "ko": "가장 작은 품종 중 하나, 호기심 많고 애교 많음"
+  },
+  "weight": "1.8–3.6 kg",
+  "life": "9–15 年"
+ },
+ {
+  "id": "tonkinese",
+  "article": "tonkinese-cat",
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "加拿大、美國",
+   "zh-hans": "加拿大、美国",
+   "en": "Canada and United States",
+   "ja": "カナダ・アメリカ",
+   "ko": "캐나다·미국"
+  },
+  "name": {
+   "zh-hant": "東奇尼貓",
+   "zh-hans": "东奇尼猫",
+   "en": "Tonkinese",
+   "ja": "トンキニーズ",
+   "ko": "통키니즈"
+  },
+  "note": {
+   "zh-hant": "活潑聰明愛熱鬧，不喜歡長時間獨處",
+   "zh-hans": "活泼聪明爱热闹，不喜欢长时间独处",
+   "en": "Lively, clever and social; dislikes long hours alone",
+   "ja": "活発で賢く社交的、長い留守番は苦手",
+   "ko": "활발하고 영리하며 사교적, 오래 혼자 있는 건 싫어함"
+  },
+  "weight": "2.5–5.5 kg",
+  "life": "10–16 年"
+ },
+ {
+  "id": "turkish-angora",
+  "article": "turkish-angora",
+  "size": "medium",
+  "coat": "long",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "土耳其",
+   "zh-hans": "土耳其",
+   "en": "Turkey",
+   "ja": "トルコ",
+   "ko": "튀르키예"
+  },
+  "name": {
+   "zh-hant": "土耳其安哥拉貓",
+   "zh-hans": "土耳其安哥拉猫",
+   "en": "Turkish Angora",
+   "ja": "ターキッシュアンゴラ",
+   "ko": "터키시 앙고라"
+  },
+  "note": {
+   "zh-hant": "優雅好動、聰明有主見，愛待在高處",
+   "zh-hans": "优雅好动、聪明有主见，爱待在高处",
+   "en": "Graceful, active and clever, with a mind of its own; loves high perches",
+   "ja": "優雅で活発、賢くて自分の意思がはっきりしている。高い所が好き",
+   "ko": "우아하고 활발하며 영리하고 고집이 있음, 높은 곳을 좋아함"
+  },
+  "weight": "2.3–4.5 kg",
+  "life": "12–18 年"
+ },
+ {
+  "id": "turkish-van",
+  "article": "turkish-van",
+  "size": "large",
+  "coat": "long",
+  "energy": 3,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": false,
+  "origin": {
+   "zh-hant": "土耳其",
+   "zh-hans": "土耳其",
+   "en": "Turkey",
+   "ja": "トルコ",
+   "ko": "튀르키예"
+  },
+  "name": {
+   "zh-hant": "土耳其梵貓",
+   "zh-hans": "土耳其梵猫",
+   "en": "Turkish Van",
+   "ja": "ターキッシュバン",
+   "ko": "터키시 반"
+  },
+  "note": {
+   "zh-hant": "精力旺盛愛爬高，很多喜歡玩水但不愛被抱",
+   "zh-hans": "精力旺盛爱爬高，很多喜欢玩水但不爱被抱",
+   "en": "Energetic climber; many like water but few like being held",
+   "ja": "エネルギッシュで高い所が好き。水好きが多いが抱っこは苦手",
+   "ko": "에너지가 넘치고 높은 곳을 좋아함, 물을 좋아하는 편이지만 안기는 건 싫어함"
+  },
+  "weight": "3–9 kg",
+  "life": "12–14 年"
+ },
+ {
   "id": "mixed",
   "article": "mixed-breed-cats",
   "size": "medium",

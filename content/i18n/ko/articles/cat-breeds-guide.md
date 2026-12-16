@@ -98,6 +98,17 @@ draft: true
 
 1981년 미국 캘리포니아에서 나타났고, 귀가 뒤로 말려 있어요. 아기 고양이는 태어날 때 귀가 곧게 서 있다가 며칠 지나면 말리기 시작해요. 다정하고 놀기를 좋아하며, 귀는 정기적으로 확인하고 닦아 줘야 해요. 자세한 건 [아메리칸 컬 편](/ko/american-curl/)을 보세요.
 
+## 세계 각지에서 온 더 많은 고양이 품종
+
+위의 15가지 말고도, 세계 곳곳의 다른 품종들도 자세히 소개해 뒀어요. 원산지별로 나눠 보면 이래요.
+
+- **아시아**: [버미즈](/ko/burmese-cat/), [코랏](/ko/korat-cat/), [싱가퓨라](/ko/singapura-cat/), [재패니즈 밥테일](/ko/japanese-bobtail/), [버만](/ko/birman-cat/)
+- **중동과 아프리카**: [터키시 앙고라](/ko/turkish-angora/), [터키시 반](/ko/turkish-van/), [이집션 마우](/ko/egyptian-mau/)
+- **유럽**: [샤르트뢰](/ko/chartreux-cat/), [맹크스](/ko/manx-cat/), [코니시 렉스](/ko/cornish-rex/), [데본렉스](/ko/devon-rex/), [시베리안](/ko/siberian-cat/)
+- **북아메리카**: [통키니즈](/ko/tonkinese-cat/), [오리엔탈 숏헤어](/ko/oriental-shorthair/), [히말라얀](/ko/himalayan-cat/), [라가머핀](/ko/ragamuffin-cat/), [셀커크 렉스](/ko/selkirk-rex/), [사바나](/ko/savannah-cat/)
+
+체격, 털 길이, 성격으로 한 번에 골라 보고 싶다면 [품종 찾기](/ko/breed-finder/)를 이용해 보세요.
+
 <span class="todo">【如果你有特別喜歡的品種，在這裡加一句為什麼。】</span>
 
 ## 나에게 맞는 고양이, 어떻게 고를까?

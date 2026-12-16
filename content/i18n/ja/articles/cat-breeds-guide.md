@@ -98,6 +98,17 @@ draft: true
 
 1981年にアメリカのカリフォルニア州で生まれた、耳が後ろにカールした猫です。子猫は生まれたときは耳がまっすぐで、数日たつとカールしはじめます。フレンドリーで遊び好き。耳は定期的にチェックしてきれいにしてあげましょう。くわしくは [アメリカンカールの記事](/ja/american-curl/) をどうぞ。
 
+## 世界各地のそのほかの猫の種類
+
+ここで紹介した15品種のほかにも、世界各地のいろいろな品種についてくわしい記事を書いています。生まれた地域ごとに分けてみました。
+
+- **アジア**：[バーミーズ](/ja/burmese-cat/)、[コラット](/ja/korat-cat/)、[シンガプーラ](/ja/singapura-cat/)、[ジャパニーズボブテイル](/ja/japanese-bobtail/)、[バーマン](/ja/birman-cat/)
+- **中東・アフリカ**：[ターキッシュアンゴラ](/ja/turkish-angora/)、[ターキッシュバン](/ja/turkish-van/)、[エジプシャンマウ](/ja/egyptian-mau/)
+- **ヨーロッパ**：[シャルトリュー](/ja/chartreux-cat/)、[マンクス](/ja/manx-cat/)、[コーニッシュレックス](/ja/cornish-rex/)、[デボンレックス](/ja/devon-rex/)、[サイベリアン](/ja/siberian-cat/)
+- **北アメリカ**：[トンキニーズ](/ja/tonkinese-cat/)、[オリエンタルショートヘア](/ja/oriental-shorthair/)、[ヒマラヤン](/ja/himalayan-cat/)、[ラガマフィン](/ja/ragamuffin-cat/)、[セルカークレックス](/ja/selkirk-rex/)、[サバンナ](/ja/savannah-cat/)
+
+体の大きさや毛の長さ、性格でまとめて絞りこみたいときは、[猫種かんたん検索](/ja/breed-finder/) を使ってみてください。
+
 <span class="todo">【如果你有特別喜歡的品種，在這裡加一句為什麼。】</span>
 
 ## 飼いやすい猫の選び方：自分に合う猫は？

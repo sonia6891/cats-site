@@ -1,1366 +1,2846 @@
 {
- "_note": "各語言想對準的搜尋字。來源：2026-12-16 在 Google 搜尋結果裡各國大站（my-best、マイナビ、오늘의집、Chewy、PetSafe、什么值得买、B站、Lonely Planet）標題常用的說法。沒有搜尋量數字，要看量得用 Google Search Console 或關鍵字工具。",
- "site": {
-  "zh-hant": [
-   "養貓",
-   "貓咪用品推薦",
-   "貓咪景點",
-   "新手養貓"
-  ],
-  "zh-hans": [
-   "养猫",
-   "猫咪用品推荐",
-   "猫咪景点",
-   "新手养猫"
-  ],
-  "en": [
-   "cat supplies guide",
-   "cat travel spots",
-   "first-time cat owner",
-   "cat lover"
-  ],
-  "ja": [
-   "猫 グッズ おすすめ",
-   "猫 スポット",
-   "猫 初心者",
-   "猫好き"
-  ],
-  "ko": [
-   "고양이 용품 추천",
-   "고양이 여행지",
-   "초보 집사",
-   "고양이 키우기"
-  ]
- },
- "new-cat-checklist": {
-  "zh-hant": [
-   "新手養貓",
-   "養貓必備",
-   "養貓清單",
-   "第一次養貓"
-  ],
-  "zh-hans": [
-   "新手养猫",
-   "养猫必备清单",
-   "第一次养猫",
-   "铲屎官"
-  ],
-  "en": [
-   "new cat checklist",
-   "first-time cat owner",
-   "kitten supplies",
-   "what to buy for a new cat"
-  ],
-  "ja": [
-   "猫 飼い始め 必要なもの",
-   "子猫 準備",
-   "猫 初心者"
-  ],
-  "ko": [
-   "고양이 입양 준비물",
-   "초보 집사",
-   "고양이 키우기 필수품"
-  ]
- },
- "cat-litter-types": {
-  "zh-hant": [
-   "豆腐砂推薦",
-   "豆腐砂沖馬桶",
-   "豆腐砂礦砂比較",
-   "貓砂推薦"
-  ],
-  "zh-hans": [
-   "豆腐猫砂推荐",
-   "豆腐砂冲马桶",
-   "豆腐砂和膨润土",
-   "猫砂推荐"
-  ],
-  "en": [
-   "tofu cat litter",
-   "flushable cat litter",
-   "tofu vs clay litter",
-   "best cat litter"
-  ],
-  "ja": [
-   "おから 猫砂 おすすめ",
-   "猫砂 トイレに流せる",
-   "鉱物系 比較",
-   "猫砂 おすすめ"
-  ],
-  "ko": [
-   "두부모래 추천",
-   "두부모래 변기",
-   "두부모래 벤토나이트 비교",
-   "고양이 모래 추천"
-  ]
- },
- "houtong-cat-village": {
-  "zh-hant": [
-   "猴硐貓村",
-   "猴硐交通",
-   "貓村一日遊",
-   "九份十分順遊"
-  ],
-  "zh-hans": [
-   "猴硐猫村",
-   "台湾猫村",
-   "猴硐怎么去",
-   "台北一日游"
-  ],
-  "en": [
-   "Houtong Cat Village",
-   "Taipei day trip",
-   "how to get to Houtong",
-   "cat village Taiwan"
-  ],
-  "ja": [
-   "猴硐 猫村",
-   "台湾 猫村",
-   "台北 日帰り",
-   "九份 十分"
-  ],
-  "ko": [
-   "허우통 고양이마을",
-   "대만 고양이마을",
-   "타이베이 근교 여행",
-   "지우펀 스펀"
-  ]
- },
- "night-shift-feeder": {
-  "zh-hant": [
-   "自動餵食器推薦",
-   "上班族養貓",
-   "大夜班養貓",
-   "寵物飲水機"
-  ],
-  "zh-hans": [
-   "自动喂食器推荐",
-   "上班族养猫",
-   "上夜班养猫"
-  ],
-  "en": [
-   "automatic cat feeder",
-   "night shift cat owner",
-   "working full time with a cat"
-  ],
-  "ja": [
-   "自動給餌器 猫 おすすめ",
-   "夜勤 猫",
-   "共働き 猫"
-  ],
-  "ko": [
-   "고양이 자동급식기 추천",
-   "직장인 고양이",
-   "야간근무 고양이"
-  ]
- },
- "auto-litter-box": {
-  "zh-hant": [
-   "自動貓砂盆推薦",
-   "自動貓砂盆值得買嗎",
-   "智慧貓砂盆"
-  ],
-  "zh-hans": [
-   "自动猫砂盆推荐",
-   "智能猫砂盆",
-   "自动猫砂盆值得买吗"
-  ],
-  "en": [
-   "self-cleaning litter box",
-   "is an automatic litter box worth it",
-   "automatic litter box"
-  ],
-  "ja": [
-   "猫 自動トイレ おすすめ",
-   "全自動猫トイレ",
-   "自動トイレ デメリット"
-  ],
-  "ko": [
-   "고양이 자동화장실 추천",
-   "자동화장실 단점",
-   "고양이 화장실 추천"
-  ]
- },
- "cat-water-fountain": {
-  "zh-hant": [
-   "貓咪飲水機推薦",
-   "寵物飲水機",
-   "飲水機清洗",
-   "無線飲水機"
-  ],
-  "zh-hans": [
-   "猫咪饮水机推荐",
-   "宠物饮水机",
-   "无线饮水机",
-   "饮水机清洗"
-  ],
-  "en": [
-   "cat water fountain",
-   "easy to clean cat fountain",
-   "wireless pet fountain"
-  ],
-  "ja": [
-   "猫 給水器 おすすめ",
-   "自動給水器 猫",
-   "給水器 掃除"
-  ],
-  "ko": [
-   "고양이 정수기 추천",
-   "무선 정수기",
-   "고양이 정수기 세척"
-  ]
- },
- "renting-with-cats": {
-  "zh-hant": [
-   "租屋養貓",
-   "貓抓沙發",
-   "貓尿味",
-   "退租押金"
-  ],
-  "zh-hans": [
-   "租房养猫",
-   "猫抓沙发",
-   "猫尿味道",
-   "退租押金"
-  ],
-  "en": [
-   "renting with cats",
-   "cat scratching furniture",
-   "cat odor apartment",
-   "security deposit"
-  ],
-  "ja": [
-   "賃貸 猫",
-   "猫 壁 傷 対策",
-   "猫 臭い 対策",
-   "敷金"
-  ],
-  "ko": [
-   "원룸 고양이 키우기",
-   "고양이 스크래치 방지",
-   "고양이 냄새 제거",
-   "보증금"
-  ]
- },
- "japan-cat-spots": {
-  "zh-hant": [
-   "日本貓島",
-   "田代島",
-   "青島",
-   "豪德寺",
-   "招財貓"
-  ],
-  "zh-hans": [
-   "日本猫岛",
-   "田代岛",
-   "豪德寺",
-   "招财猫"
-  ],
-  "en": [
-   "Japan cat island",
-   "Tashirojima",
-   "Aoshima cat island",
-   "Gotokuji temple",
-   "maneki-neko"
-  ],
-  "ja": [
-   "猫島",
-   "田代島",
-   "青島 猫",
-   "豪徳寺 招き猫"
-  ],
-  "ko": [
-   "일본 고양이섬",
-   "타시로지마",
-   "아오시마",
-   "고토쿠지 마네키네코"
-  ]
- },
- "cat-care-when-traveling": {
-  "zh-hant": [
-   "寵物保母",
-   "寵物旅館",
-   "出國貓怎麼辦",
-   "貓咪托育"
-  ],
-  "zh-hans": [
-   "上门喂猫",
-   "宠物寄养",
-   "出门旅行猫怎么办"
-  ],
-  "en": [
-   "cat sitter vs boarding",
-   "leaving a cat while traveling",
-   "how long can a cat be left alone"
-  ],
-  "ja": [
-   "猫 留守番 何日",
-   "ペットシッター 猫",
-   "ペットホテル 猫"
-  ],
-  "ko": [
-   "고양이 펫시터",
-   "고양이 호텔",
-   "여행 갈 때 고양이"
-  ]
- },
- "gifts-for-cat-lovers": {
-  "zh-hant": [
-   "貓奴禮物",
-   "送養貓朋友禮物",
-   "貓咪周邊"
-  ],
-  "zh-hans": [
-   "猫奴礼物",
-   "送养猫朋友礼物",
-   "猫咪周边"
-  ],
-  "en": [
-   "gifts for cat lovers",
-   "cat lover gift ideas",
-   "gifts for cat owners"
-  ],
-  "ja": [
-   "猫好き プレゼント",
-   "猫 グッズ ギフト"
-  ],
-  "ko": [
-   "고양이 집사 선물",
-   "고양이 굿즈 선물"
-  ]
- },
- "global-cat-goods": {
-  "zh-hant": [
-   "世界養貓好物",
-   "日本貓用品",
-   "貓咪用品推薦"
-  ],
-  "zh-hans": [
-   "进口猫咪用品",
-   "日本猫用品",
-   "猫咪好物推荐"
-  ],
-  "en": [
-   "cat products from around the world",
-   "Japanese cat products",
-   "best cat supplies"
-  ],
-  "ja": [
-   "世界の猫グッズ",
-   "海外 猫グッズ",
-   "猫用品 おすすめ"
-  ],
-  "ko": [
-   "해외 고양이 용품",
-   "일본 고양이 용품",
-   "고양이 용품 추천"
-  ]
- },
- "istanbul-cats": {
-  "zh-hant": [
-   "伊斯坦堡貓",
-   "土耳其貓",
-   "貓之城"
-  ],
-  "zh-hans": [
-   "伊斯坦布尔猫",
-   "土耳其猫",
-   "猫之城"
-  ],
-  "en": [
-   "Istanbul cats",
-   "cats of Istanbul",
-   "Istanbul cat city"
-  ],
-  "ja": [
-   "イスタンブール 猫",
-   "トルコ 猫",
-   "猫の街"
-  ],
-  "ko": [
-   "이스탄불 고양이",
-   "튀르키예 고양이",
-   "고양이 도시"
-  ]
- },
- "world-cat-destinations": {
-  "zh-hant": [
-   "全球貓咪景點",
-   "貓島",
-   "貓村",
-   "世界貓景點"
-  ],
-  "zh-hans": [
-   "全球猫咪景点",
-   "猫岛",
-   "猫村",
-   "世界撸猫圣地"
-  ],
-  "en": [
-   "cat destinations around the world",
-   "cat islands",
-   "cat villages",
-   "places to see cats"
-  ],
-  "ja": [
-   "世界 猫スポット",
-   "猫島",
-   "猫の街",
-   "猫好き 旅行"
-  ],
-  "ko": [
-   "세계 고양이 여행지",
-   "고양이섬",
-   "고양이마을",
-   "고양이 여행"
-  ]
- },
- "cat-breeds-guide": {
-  "zh-hant": [
-   "貓咪品種",
-   "貓品種推薦",
-   "熱門貓咪品種",
-   "新手適合養什麼貓",
-   "貓咪品種個性"
-  ],
-  "zh-hans": [
-   "猫咪品种大全",
-   "猫的品种",
-   "新手适合养什么猫",
-   "猫咪品种性格",
-   "猫品种排名"
-  ],
-  "en": [
-   "cat breeds",
-   "popular cat breeds",
-   "best cat breeds for first-time owners",
-   "cat breed personality",
-   "cat breed comparison"
-  ],
-  "ja": [
-   "猫 種類",
-   "猫 種類 一覧",
-   "猫 人気 ランキング",
-   "猫 種類 性格",
-   "飼いやすい猫"
-  ],
-  "ko": [
-   "고양이 품종",
-   "고양이 종류",
-   "고양이 품종 성격",
-   "초보 집사 고양이 추천",
-   "인기 고양이 품종"
-  ]
- },
- "ragdoll-cat": {
-  "zh-hant": [
-   "布偶貓",
-   "布偶貓個性",
-   "布偶貓缺點",
-   "布偶貓掉毛",
-   "布偶貓壽命"
-  ],
-  "zh-hans": [
-   "布偶猫",
-   "布偶猫性格",
-   "布偶猫优缺点",
-   "布偶猫怎么养",
-   "布偶猫掉毛"
-  ],
-  "en": [
-   "ragdoll cat",
-   "ragdoll cat personality",
-   "ragdoll cat size",
-   "ragdoll cat lifespan",
-   "ragdoll cat care"
-  ],
-  "ja": [
-   "ラグドール",
-   "ラグドール 性格",
-   "ラグドール 大きさ",
-   "ラグドール 寿命",
-   "ラグドール 飼いやすい"
-  ],
-  "ko": [
-   "랙돌",
-   "랙돌 성격",
-   "랙돌 특징",
-   "랙돌 털빠짐",
-   "랙돌 수명"
-  ]
- },
- "british-shorthair": {
-  "zh-hant": [
-   "英國短毛貓",
-   "英短",
-   "英短藍貓",
-   "英短個性",
-   "英國短毛貓壽命"
-  ],
-  "zh-hans": [
-   "英国短毛猫",
-   "英短",
-   "英短蓝猫",
-   "英短性格",
-   "英短怎么养"
-  ],
-  "en": [
-   "british shorthair",
-   "british shorthair personality",
-   "british blue cat",
-   "british shorthair care",
-   "british shorthair lifespan"
-  ],
-  "ja": [
-   "ブリティッシュショートヘア",
-   "ブリティッシュショートヘア 性格",
-   "ブリティッシュショートヘア ブルー",
-   "ブリティッシュショートヘア 寿命"
-  ],
-  "ko": [
-   "브리티시 숏헤어",
-   "브숏",
-   "브리티시 숏헤어 성격",
-   "브리티시 숏헤어 특징",
-   "브리티시 숏헤어 수명"
-  ]
- },
- "scottish-fold": {
-  "zh-hant": [
-   "蘇格蘭摺耳貓",
-   "摺耳貓",
-   "摺耳貓遺傳疾病",
-   "摺耳貓骨軟骨發育不良",
-   "摺耳貓能養嗎"
-  ],
-  "zh-hans": [
-   "苏格兰折耳猫",
-   "折耳猫",
-   "折耳猫遗传病",
-   "折耳猫骨软骨发育不良",
-   "折耳猫能养吗"
-  ],
-  "en": [
-   "scottish fold",
-   "scottish fold health problems",
-   "scottish fold osteochondrodysplasia",
-   "scottish fold ban",
-   "scottish fold arthritis"
-  ],
-  "ja": [
-   "スコティッシュフォールド",
-   "スコティッシュフォールド 骨軟骨異形成症",
-   "スコティッシュフォールド 遺伝病",
-   "スコティッシュフォールド 性格"
-  ],
-  "ko": [
-   "스코티시 폴드",
-   "스코티시 폴드 유전병",
-   "골연골이형성증",
-   "스코티시 폴드 성격",
-   "스코티시 폴드 관절"
-  ]
- },
- "munchkin-cat": {
-  "zh-hant": [
-   "曼赤肯",
-   "短腿貓",
-   "曼赤肯健康問題",
-   "曼赤肯個性",
-   "曼赤肯好養嗎"
-  ],
-  "zh-hans": [
-   "曼基康猫",
-   "矮脚猫",
-   "曼基康猫健康问题",
-   "曼基康性格",
-   "矮脚猫能养吗"
-  ],
-  "en": [
-   "munchkin cat",
-   "munchkin cat health problems",
-   "short legged cat",
-   "munchkin cat personality",
-   "munchkin cat lifespan"
-  ],
-  "ja": [
-   "マンチカン",
-   "マンチカン 短足",
-   "マンチカン 性格",
-   "マンチカン 病気",
-   "マンチカン 健康"
-  ],
-  "ko": [
-   "먼치킨",
-   "먼치킨 고양이",
-   "숏다리 고양이",
-   "먼치킨 성격",
-   "먼치킨 건강"
-  ]
- },
- "mixed-breed-cats": {
-  "zh-hant": [
-   "米克斯",
-   "米克斯貓",
-   "三花貓",
-   "橘貓",
-   "領養貓"
-  ],
-  "zh-hans": [
-   "田园猫",
-   "中华田园猫",
-   "三花猫",
-   "橘猫",
-   "领养猫"
-  ],
-  "en": [
-   "mixed breed cat",
-   "calico cat male",
-   "orange cat male",
-   "tabby cat patterns",
-   "adopt a cat"
-  ],
-  "ja": [
-   "雑種猫",
-   "ミックス猫",
-   "三毛猫 オス",
-   "茶トラ オス",
-   "保護猫 譲渡"
-  ],
-  "ko": [
-   "코리안 숏헤어",
-   "코숏",
-   "삼색이 수컷",
-   "치즈냥이",
-   "고양이 입양"
-  ]
- },
- "maneki-neko-legend": {
-  "zh-hant": [
-   "招財貓由來",
-   "招財貓左手右手",
-   "招財貓顏色意思",
-   "豪德寺招財貓",
-   "今戶神社"
-  ],
-  "zh-hans": [
-   "招财猫的由来",
-   "招财猫左手右手",
-   "招财猫颜色寓意",
-   "豪德寺招财猫"
-  ],
-  "en": [
-   "maneki neko meaning",
-   "lucky cat origin",
-   "maneki neko left paw right paw",
-   "Gotokuji temple lucky cat"
-  ],
-  "ja": [
-   "招き猫 由来",
-   "招き猫 右手 左手 意味",
-   "招き猫 色 意味",
-   "豪徳寺 招き猫",
-   "招き猫 発祥"
-  ],
-  "ko": [
-   "마네키네코 유래",
-   "마네키네코 왼손 오른손 의미",
-   "마네키네코 색깔 의미",
-   "고토쿠지 마네키네코"
-  ]
- },
- "ancient-egypt-cats": {
-  "zh-hant": [
-   "古埃及貓",
-   "貓神芭絲特",
-   "貓木乃伊",
-   "貓的馴化",
-   "古埃及人崇拜貓"
-  ],
-  "zh-hans": [
-   "古埃及猫",
-   "猫神贝斯特",
-   "猫木乃伊",
-   "古埃及人为什么崇拜猫"
-  ],
-  "en": [
-   "cats in ancient Egypt",
-   "Bastet cat goddess",
-   "Egyptian cat mummies",
-   "when were cats domesticated"
-  ],
-  "ja": [
-   "古代エジプト 猫",
-   "バステト 猫",
-   "猫のミイラ",
-   "猫 家畜化 起源"
-  ],
-  "ko": [
-   "고대 이집트 고양이",
-   "바스테트 고양이 여신",
-   "고양이 미라",
-   "고양이 가축화 기원"
-  ]
- },
- "japanese-cat-yokai": {
-  "zh-hant": [
-   "貓又",
-   "化貓",
-   "日本貓妖怪",
-   "鍋島化貓騷動",
-   "雙尾貓"
-  ],
-  "zh-hans": [
-   "猫又",
-   "化猫",
-   "日本猫妖怪",
-   "锅岛猫骚动",
-   "双尾猫"
-  ],
-  "en": [
-   "nekomata",
-   "bakeneko",
-   "Japanese cat yokai",
-   "Nabeshima cat legend",
-   "two-tailed cat Japan"
-  ],
-  "ja": [
-   "猫又",
-   "化け猫",
-   "猫又 化け猫 違い",
-   "鍋島の化け猫騒動",
-   "猫 妖怪"
-  ],
-  "ko": [
-   "네코마타",
-   "바케네코",
-   "일본 고양이 요괴",
-   "꼬리 두 개 고양이"
-  ]
- },
- "famous-cats-in-history": {
-  "zh-hant": [
-   "歷史名貓",
-   "小玉站長",
-   "海明威六趾貓",
-   "首席捕鼠官賴瑞",
-   "史上最長壽的貓"
-  ],
-  "zh-hans": [
-   "历史上的名猫",
-   "小玉站长",
-   "海明威六趾猫",
-   "首席捕鼠官拉里",
-   "史上最长寿的猫"
-  ],
-  "en": [
-   "famous cats in history",
-   "Tama station master cat",
-   "Hemingway six-toed cats",
-   "Larry the cat Downing Street",
-   "oldest cat ever Creme Puff"
-  ],
-  "ja": [
-   "たま駅長",
-   "ヘミングウェイ 猫 6本指",
-   "ラリー 首相官邸 ネズミ捕獲長",
-   "世界一長生きの猫",
-   "歴史 有名な猫"
-  ],
-  "ko": [
-   "역사 속 유명한 고양이",
-   "타마 역장 고양이",
-   "헤밍웨이 육손이 고양이",
-   "래리 수석 쥐잡이",
-   "세계에서 가장 오래 산 고양이"
-  ]
- },
- "black-cat-beliefs": {
-  "zh-hant": [
-   "黑貓迷信",
-   "黑貓好運",
-   "黑貓象徵",
-   "黑貓日",
-   "黑貓領養"
-  ],
-  "zh-hans": [
-   "黑猫迷信",
-   "黑猫好运还是厄运",
-   "黑猫象征",
-   "黑猫日",
-   "黑猫领养"
-  ],
-  "en": [
-   "black cat superstition",
-   "are black cats good luck",
-   "black cat meaning",
-   "National Black Cat Day",
-   "black cat adoption"
-  ],
-  "ja": [
-   "黒猫 縁起",
-   "黒猫 迷信",
-   "黒猫 意味",
-   "黒猫の日",
-   "黒猫 幸運"
-  ],
-  "ko": [
-   "검은 고양이 미신",
-   "검은 고양이 행운",
-   "검은 고양이 의미",
-   "검은 고양이의 날"
-  ]
- },
- "cats-in-world-myths": {
-  "zh-hant": [
-   "貓的神話",
-   "貓的傳說",
-   "十二生肖為什麼沒有貓",
-   "越南貓年",
-   "北歐神話芙蕾雅的貓"
-  ],
-  "zh-hans": [
-   "猫的神话传说",
-   "十二生肖为什么没有猫",
-   "越南猫年",
-   "北欧神话芙蕾雅的猫"
-  ],
-  "en": [
-   "cats in mythology",
-   "why is there no cat in the Chinese zodiac",
-   "Vietnamese zodiac cat",
-   "Freyja cats chariot",
-   "cat sith"
-  ],
-  "ja": [
-   "猫 神話",
-   "十二支 猫 いない 理由",
-   "ベトナム 干支 猫",
-   "フレイヤ 猫"
-  ],
-  "ko": [
-   "고양이 신화",
-   "십이지 고양이 없는 이유",
-   "베트남 고양이띠",
-   "프레이야 고양이"
-  ]
- },
- "abyssinian-cat": {
-  "zh-hant": [
-   "阿比西尼亞貓",
-   "阿比西尼亞貓個性",
-   "阿比貓",
-   "阿比西尼亞貓壽命",
-   "阿比西尼亞貓缺點"
-  ],
-  "zh-hans": [
-   "阿比西尼亚猫",
-   "阿比西尼亚猫性格",
-   "阿比猫",
-   "阿比西尼亚猫怎么养",
-   "阿比西尼亚猫寿命"
-  ],
-  "en": [
-   "abyssinian cat",
-   "abyssinian cat personality",
-   "abyssinian cat lifespan",
-   "abyssinian cat size",
-   "abyssinian cat colors"
-  ],
-  "ja": [
-   "アビシニアン",
-   "アビシニアン 性格",
-   "アビシニアン 寿命",
-   "アビシニアン 大きさ",
-   "アビシニアン 飼いやすい"
-  ],
-  "ko": [
-   "아비시니안",
-   "아비시니안 성격",
-   "아비시니안 고양이 특징",
-   "아비시니안 수명",
-   "아비시니안 키우기"
-  ]
- },
- "american-curl": {
-  "zh-hant": [
-   "美國捲耳貓",
-   "捲耳貓",
-   "美國捲耳貓個性",
-   "捲耳貓耳朵",
-   "美國捲耳貓壽命"
-  ],
-  "zh-hans": [
-   "美国卷耳猫",
-   "卷耳猫",
-   "美国卷耳猫性格",
-   "卷耳猫和折耳猫区别",
-   "美国卷耳猫寿命"
-  ],
-  "en": [
-   "american curl",
-   "american curl cat personality",
-   "american curl ears",
-   "american curl lifespan",
-   "american curl vs scottish fold"
-  ],
-  "ja": [
-   "アメリカンカール",
-   "アメリカンカール 性格",
-   "アメリカンカール 耳",
-   "アメリカンカール 寿命",
-   "アメリカンカール 大きさ"
-  ],
-  "ko": [
-   "아메리칸 컬",
-   "아메리칸 컬 성격",
-   "아메리칸 컬 귀",
-   "아메리칸 컬 수명",
-   "아메리칸 컬 털빠짐"
-  ]
- },
- "american-shorthair": {
-  "zh-hant": [
-   "美國短毛貓",
-   "美短",
-   "美短虎斑",
-   "美短個性",
-   "美國短毛貓壽命"
-  ],
-  "zh-hans": [
-   "美国短毛猫",
-   "美短",
-   "美短虎斑",
-   "美短性格",
-   "美短怎么养"
-  ],
-  "en": [
-   "american shorthair",
-   "american shorthair cat personality",
-   "american shorthair lifespan",
-   "american shorthair size",
-   "american shorthair vs british shorthair"
-  ],
-  "ja": [
-   "アメリカンショートヘア",
-   "アメショー",
-   "アメショー 性格",
-   "アメショー 寿命",
-   "アメショー 大きさ"
-  ],
-  "ko": [
-   "아메리칸 숏헤어",
-   "아메숏",
-   "아메리칸 숏헤어 성격",
-   "아메리칸 숏헤어 수명",
-   "아메리칸 숏헤어 털빠짐"
-  ]
- },
- "bengal-cat": {
-  "zh-hant": [
-   "孟加拉貓",
-   "孟加拉貓個性",
-   "孟加拉貓缺點",
-   "孟加拉貓壽命",
-   "孟加拉豹貓"
-  ],
-  "zh-hans": [
-   "孟加拉豹猫",
-   "孟加拉猫",
-   "孟加拉豹猫性格",
-   "孟加拉豹猫怎么养",
-   "孟加拉豹猫缺点"
-  ],
-  "en": [
-   "bengal cat",
-   "bengal cat personality",
-   "bengal cat size",
-   "bengal cat lifespan",
-   "are bengal cats hypoallergenic"
-  ],
-  "ja": [
-   "ベンガル猫",
-   "ベンガル 性格",
-   "ベンガル 大きさ",
-   "ベンガル 寿命",
-   "ベンガル 飼いやすい"
-  ],
-  "ko": [
-   "벵갈 고양이",
-   "벵갈 고양이 성격",
-   "벵갈 고양이 특징",
-   "벵갈 고양이 수명",
-   "벵갈 고양이 키우기"
-  ]
- },
- "birman-cat": {
-  "zh-hant": [
-   "伯曼貓",
-   "緬甸聖貓",
-   "伯曼貓個性",
-   "伯曼貓和布偶貓差別",
-   "伯曼貓壽命"
-  ],
-  "zh-hans": [
-   "伯曼猫",
-   "缅甸圣猫",
-   "伯曼猫性格",
-   "伯曼猫和布偶猫区别",
-   "伯曼猫寿命"
-  ],
-  "en": [
-   "birman cat",
-   "birman cat personality",
-   "birman vs ragdoll",
-   "birman cat lifespan",
-   "birman cat size"
-  ],
-  "ja": [
-   "バーマン",
-   "バーマン 猫",
-   "バーマン 性格",
-   "バーマン ラグドール 違い",
-   "バーマン 寿命"
-  ],
-  "ko": [
-   "버만 고양이",
-   "버만 고양이 성격",
-   "버만 랙돌 차이",
-   "버만 고양이 수명",
-   "버만 고양이 특징"
-  ]
- },
- "devon-rex": {
-  "zh-hant": [
-   "德文捲毛貓",
-   "德文貓",
-   "德文捲毛貓個性",
-   "德文捲毛貓掉毛",
-   "德文捲毛貓壽命"
-  ],
-  "zh-hans": [
-   "德文卷毛猫",
-   "德文卷毛猫性格",
-   "德文卷毛猫掉毛吗",
-   "德文卷毛猫寿命",
-   "德文卷毛猫怎么养"
-  ],
-  "en": [
-   "devon rex",
-   "devon rex cat",
-   "devon rex personality",
-   "devon rex hypoallergenic",
-   "devon rex lifespan"
-  ],
-  "ja": [
-   "デボンレックス",
-   "デボンレックス 性格",
-   "デボンレックス 抜け毛",
-   "デボンレックス 寿命",
-   "デボンレックス 飼い方"
-  ],
-  "ko": [
-   "데본렉스",
-   "데본렉스 성격",
-   "데본렉스 털빠짐",
-   "데본렉스 수명",
-   "데본렉스 특징"
-  ]
- },
- "exotic-shorthair": {
-  "zh-hant": [
-   "異國短毛貓",
-   "加菲貓",
-   "異短",
-   "加菲貓個性",
-   "加菲貓缺點"
-  ],
-  "zh-hans": [
-   "异国短毛猫",
-   "加菲猫",
-   "加菲猫性格",
-   "加菲猫怎么养",
-   "加菲猫缺点"
-  ],
-  "en": [
-   "exotic shorthair",
-   "exotic shorthair personality",
-   "exotic shorthair health problems",
-   "exotic shorthair vs persian",
-   "exotic shorthair lifespan"
-  ],
-  "ja": [
-   "エキゾチックショートヘア",
-   "エキゾチックショートヘア 性格",
-   "エキゾチックショートヘア 寿命",
-   "エキゾチックショートヘア 病気",
-   "エキゾ 鼻ぺちゃ"
-  ],
-  "ko": [
-   "엑조틱 숏헤어",
-   "엑조틱 숏헤어 성격",
-   "엑조틱 숏헤어 수명",
-   "엑조틱 숏헤어 털빠짐",
-   "엑조틱 숏헤어 눈물"
-  ]
- },
- "maine-coon": {
-  "zh-hant": [
-   "緬因貓",
-   "緬因貓個性",
-   "緬因貓體重",
-   "緬因貓壽命",
-   "緬因貓缺點"
-  ],
-  "zh-hans": [
-   "缅因猫",
-   "缅因猫性格",
-   "缅因猫体重",
-   "缅因猫寿命",
-   "缅因猫多大"
-  ],
-  "en": [
-   "maine coon",
-   "maine coon size",
-   "maine coon personality",
-   "maine coon lifespan",
-   "maine coon vs norwegian forest cat"
-  ],
-  "ja": [
-   "メインクーン",
-   "メインクーン 大きさ",
-   "メインクーン 性格",
-   "メインクーン 寿命",
-   "メインクーン 飼いやすい"
-  ],
-  "ko": [
-   "메인쿤",
-   "메인쿤 크기",
-   "메인쿤 성격",
-   "메인쿤 수명",
-   "메인쿤 털빠짐"
-  ]
- },
- "norwegian-forest-cat": {
-  "zh-hant": [
-   "挪威森林貓",
-   "挪威森林貓個性",
-   "挪威森林貓掉毛",
-   "挪威森林貓體型",
-   "挪威森林貓壽命"
-  ],
-  "zh-hans": [
-   "挪威森林猫",
-   "挪威森林猫性格",
-   "挪威森林猫掉毛",
-   "挪威森林猫多大",
-   "挪威森林猫怎么养"
-  ],
-  "en": [
-   "norwegian forest cat",
-   "norwegian forest cat personality",
-   "norwegian forest cat size",
-   "norwegian forest cat vs maine coon",
-   "norwegian forest cat shedding"
-  ],
-  "ja": [
-   "ノルウェージャンフォレストキャット",
-   "ノルウェージャンフォレストキャット 性格",
-   "ノルウェージャンフォレストキャット 大きさ",
-   "ノルウェージャンフォレストキャット 抜け毛",
-   "ノルウェージャンフォレストキャット 寿命"
-  ],
-  "ko": [
-   "노르웨이 숲 고양이",
-   "노르웨이숲 성격",
-   "노르웨이숲 털빠짐",
-   "노르웨이숲 크기",
-   "노르웨이숲 수명"
-  ]
- },
- "persian-cat": {
-  "zh-hant": [
-   "波斯貓",
-   "波斯貓個性",
-   "金吉拉",
-   "波斯貓掉毛",
-   "波斯貓壽命"
-  ],
-  "zh-hans": [
-   "波斯猫",
-   "波斯猫性格",
-   "金吉拉",
-   "波斯猫怎么养",
-   "波斯猫掉毛"
-  ],
-  "en": [
-   "persian cat",
-   "persian cat personality",
-   "persian cat grooming",
-   "persian cat health problems",
-   "persian cat lifespan"
-  ],
-  "ja": [
-   "ペルシャ猫",
-   "ペルシャ猫 性格",
-   "チンチラ 猫",
-   "ペルシャ猫 寿命",
-   "ペルシャ猫 ブラッシング"
-  ],
-  "ko": [
-   "페르시안 고양이",
-   "페르시안 성격",
-   "친칠라 고양이",
-   "페르시안 털빠짐",
-   "페르시안 수명"
-  ]
- },
- "russian-blue": {
-  "zh-hant": [
-   "俄羅斯藍貓",
-   "俄羅斯藍貓個性",
-   "俄藍",
-   "俄羅斯藍貓壽命",
-   "俄羅斯藍貓英短差別"
-  ],
-  "zh-hans": [
-   "俄罗斯蓝猫",
-   "俄罗斯蓝猫性格",
-   "俄罗斯蓝猫怎么养",
-   "俄罗斯蓝猫和英短蓝猫区别",
-   "俄罗斯蓝猫寿命"
-  ],
-  "en": [
-   "russian blue cat",
-   "russian blue cat personality",
-   "russian blue lifespan",
-   "russian blue vs british shorthair",
-   "russian blue hypoallergenic"
-  ],
-  "ja": [
-   "ロシアンブルー",
-   "ロシアンブルー 性格",
-   "ロシアンブルー 寿命",
-   "ロシアンブルー 大きさ",
-   "ロシアンブルー 飼いやすい"
-  ],
-  "ko": [
-   "러시안 블루",
-   "러시안 블루 성격",
-   "러시안 블루 수명",
-   "러시안 블루 특징",
-   "러시안 블루 털빠짐"
-  ]
- },
- "siamese-cat": {
-  "zh-hant": [
-   "暹羅貓",
-   "暹羅貓個性",
-   "暹羅貓缺點",
-   "暹羅貓壽命",
-   "暹羅貓變黑"
-  ],
-  "zh-hans": [
-   "暹罗猫",
-   "暹罗猫性格",
-   "暹罗猫变黑",
-   "暹罗猫怎么养",
-   "暹罗猫寿命"
-  ],
-  "en": [
-   "siamese cat",
-   "siamese cat personality",
-   "siamese cat lifespan",
-   "siamese cat colors",
-   "traditional siamese cat"
-  ],
-  "ja": [
-   "シャム猫",
-   "シャム猫 性格",
-   "シャム猫 寿命",
-   "シャム猫 鳴き声",
-   "シャム猫 飼いやすい"
-  ],
-  "ko": [
-   "샴고양이",
-   "샴고양이 성격",
-   "샴고양이 수명",
-   "샴고양이 특징",
-   "샴고양이 털색"
-  ]
- },
- "siberian-cat": {
-  "zh-hant": [
-   "西伯利亞貓",
-   "西伯利亞森林貓",
-   "西伯利亞貓個性",
-   "西伯利亞貓過敏",
-   "西伯利亞貓掉毛"
-  ],
-  "zh-hans": [
-   "西伯利亚猫",
-   "西伯利亚森林猫",
-   "西伯利亚猫性格",
-   "西伯利亚猫过敏",
-   "西伯利亚猫掉毛"
-  ],
-  "en": [
-   "siberian cat",
-   "siberian cat hypoallergenic",
-   "siberian cat personality",
-   "siberian cat size",
-   "siberian cat lifespan"
-  ],
-  "ja": [
-   "サイベリアン",
-   "サイベリアン 性格",
-   "サイベリアン アレルギー",
-   "サイベリアン 大きさ",
-   "サイベリアン 寿命"
-  ],
-  "ko": [
-   "시베리안 고양이",
-   "시베리안 고양이 성격",
-   "시베리안 고양이 알레르기",
-   "시베리안 고양이 털빠짐",
-   "시베리안 고양이 크기"
-  ]
- },
- "sphynx-cat": {
-  "zh-hant": [
-   "無毛貓",
-   "斯芬克斯貓",
-   "無毛貓個性",
-   "無毛貓洗澡",
-   "無毛貓過敏"
-  ],
-  "zh-hans": [
-   "无毛猫",
-   "斯芬克斯猫",
-   "无毛猫性格",
-   "无毛猫怎么洗澡",
-   "无毛猫过敏吗"
-  ],
-  "en": [
-   "sphynx cat",
-   "sphynx cat personality",
-   "sphynx cat care",
-   "sphynx cat bath",
-   "are sphynx cats hypoallergenic"
-  ],
-  "ja": [
-   "スフィンクス 猫",
-   "スフィンクス 猫 性格",
-   "スフィンクス 猫 お風呂",
-   "スフィンクス 猫 寿命",
-   "スフィンクス 猫 アレルギー"
-  ],
-  "ko": [
-   "스핑크스 고양이",
-   "스핑크스 고양이 성격",
-   "스핑크스 고양이 목욕",
-   "스핑크스 고양이 알레르기",
-   "스핑크스 고양이 수명"
-  ]
- }
+  "_note": "各語言想對準的搜尋字。來源：2026-12-16 在 Google 搜尋結果裡各國大站（my-best、マイナビ、오늘의집、Chewy、PetSafe、什么值得买、B站、Lonely Planet）標題常用的說法。沒有搜尋量數字，要看量得用 Google Search Console 或關鍵字工具。",
+  "site": {
+    "zh-hant": [
+      "養貓",
+      "貓咪用品推薦",
+      "貓咪景點",
+      "新手養貓"
+    ],
+    "zh-hans": [
+      "养猫",
+      "猫咪用品推荐",
+      "猫咪景点",
+      "新手养猫"
+    ],
+    "en": [
+      "cat supplies guide",
+      "cat travel spots",
+      "first-time cat owner",
+      "cat lover"
+    ],
+    "ja": [
+      "猫 グッズ おすすめ",
+      "猫 スポット",
+      "猫 初心者",
+      "猫好き"
+    ],
+    "ko": [
+      "고양이 용품 추천",
+      "고양이 여행지",
+      "초보 집사",
+      "고양이 키우기"
+    ]
+  },
+  "new-cat-checklist": {
+    "zh-hant": [
+      "新手養貓",
+      "養貓必備",
+      "養貓清單",
+      "第一次養貓"
+    ],
+    "zh-hans": [
+      "新手养猫",
+      "养猫必备清单",
+      "第一次养猫",
+      "铲屎官"
+    ],
+    "en": [
+      "new cat checklist",
+      "first-time cat owner",
+      "kitten supplies",
+      "what to buy for a new cat"
+    ],
+    "ja": [
+      "猫 飼い始め 必要なもの",
+      "子猫 準備",
+      "猫 初心者"
+    ],
+    "ko": [
+      "고양이 입양 준비물",
+      "초보 집사",
+      "고양이 키우기 필수품"
+    ]
+  },
+  "cat-litter-types": {
+    "zh-hant": [
+      "豆腐砂推薦",
+      "豆腐砂沖馬桶",
+      "豆腐砂礦砂比較",
+      "貓砂推薦"
+    ],
+    "zh-hans": [
+      "豆腐猫砂推荐",
+      "豆腐砂冲马桶",
+      "豆腐砂和膨润土",
+      "猫砂推荐"
+    ],
+    "en": [
+      "tofu cat litter",
+      "flushable cat litter",
+      "tofu vs clay litter",
+      "best cat litter"
+    ],
+    "ja": [
+      "おから 猫砂 おすすめ",
+      "猫砂 トイレに流せる",
+      "鉱物系 比較",
+      "猫砂 おすすめ"
+    ],
+    "ko": [
+      "두부모래 추천",
+      "두부모래 변기",
+      "두부모래 벤토나이트 비교",
+      "고양이 모래 추천"
+    ]
+  },
+  "houtong-cat-village": {
+    "zh-hant": [
+      "猴硐貓村",
+      "猴硐交通",
+      "貓村一日遊",
+      "九份十分順遊"
+    ],
+    "zh-hans": [
+      "猴硐猫村",
+      "台湾猫村",
+      "猴硐怎么去",
+      "台北一日游"
+    ],
+    "en": [
+      "Houtong Cat Village",
+      "Taipei day trip",
+      "how to get to Houtong",
+      "cat village Taiwan"
+    ],
+    "ja": [
+      "猴硐 猫村",
+      "台湾 猫村",
+      "台北 日帰り",
+      "九份 十分"
+    ],
+    "ko": [
+      "허우통 고양이마을",
+      "대만 고양이마을",
+      "타이베이 근교 여행",
+      "지우펀 스펀"
+    ]
+  },
+  "night-shift-feeder": {
+    "zh-hant": [
+      "自動餵食器推薦",
+      "上班族養貓",
+      "大夜班養貓",
+      "寵物飲水機"
+    ],
+    "zh-hans": [
+      "自动喂食器推荐",
+      "上班族养猫",
+      "上夜班养猫"
+    ],
+    "en": [
+      "automatic cat feeder",
+      "night shift cat owner",
+      "working full time with a cat"
+    ],
+    "ja": [
+      "自動給餌器 猫 おすすめ",
+      "夜勤 猫",
+      "共働き 猫"
+    ],
+    "ko": [
+      "고양이 자동급식기 추천",
+      "직장인 고양이",
+      "야간근무 고양이"
+    ]
+  },
+  "auto-litter-box": {
+    "zh-hant": [
+      "自動貓砂盆推薦",
+      "自動貓砂盆值得買嗎",
+      "智慧貓砂盆"
+    ],
+    "zh-hans": [
+      "自动猫砂盆推荐",
+      "智能猫砂盆",
+      "自动猫砂盆值得买吗"
+    ],
+    "en": [
+      "self-cleaning litter box",
+      "is an automatic litter box worth it",
+      "automatic litter box"
+    ],
+    "ja": [
+      "猫 自動トイレ おすすめ",
+      "全自動猫トイレ",
+      "自動トイレ デメリット"
+    ],
+    "ko": [
+      "고양이 자동화장실 추천",
+      "자동화장실 단점",
+      "고양이 화장실 추천"
+    ]
+  },
+  "cat-water-fountain": {
+    "zh-hant": [
+      "貓咪飲水機推薦",
+      "寵物飲水機",
+      "飲水機清洗",
+      "無線飲水機"
+    ],
+    "zh-hans": [
+      "猫咪饮水机推荐",
+      "宠物饮水机",
+      "无线饮水机",
+      "饮水机清洗"
+    ],
+    "en": [
+      "cat water fountain",
+      "easy to clean cat fountain",
+      "wireless pet fountain"
+    ],
+    "ja": [
+      "猫 給水器 おすすめ",
+      "自動給水器 猫",
+      "給水器 掃除"
+    ],
+    "ko": [
+      "고양이 정수기 추천",
+      "무선 정수기",
+      "고양이 정수기 세척"
+    ]
+  },
+  "renting-with-cats": {
+    "zh-hant": [
+      "租屋養貓",
+      "貓抓沙發",
+      "貓尿味",
+      "退租押金"
+    ],
+    "zh-hans": [
+      "租房养猫",
+      "猫抓沙发",
+      "猫尿味道",
+      "退租押金"
+    ],
+    "en": [
+      "renting with cats",
+      "cat scratching furniture",
+      "cat odor apartment",
+      "security deposit"
+    ],
+    "ja": [
+      "賃貸 猫",
+      "猫 壁 傷 対策",
+      "猫 臭い 対策",
+      "敷金"
+    ],
+    "ko": [
+      "원룸 고양이 키우기",
+      "고양이 스크래치 방지",
+      "고양이 냄새 제거",
+      "보증금"
+    ]
+  },
+  "japan-cat-spots": {
+    "zh-hant": [
+      "日本貓島",
+      "田代島",
+      "青島",
+      "豪德寺",
+      "招財貓"
+    ],
+    "zh-hans": [
+      "日本猫岛",
+      "田代岛",
+      "豪德寺",
+      "招财猫"
+    ],
+    "en": [
+      "Japan cat island",
+      "Tashirojima",
+      "Aoshima cat island",
+      "Gotokuji temple",
+      "maneki-neko"
+    ],
+    "ja": [
+      "猫島",
+      "田代島",
+      "青島 猫",
+      "豪徳寺 招き猫"
+    ],
+    "ko": [
+      "일본 고양이섬",
+      "타시로지마",
+      "아오시마",
+      "고토쿠지 마네키네코"
+    ]
+  },
+  "cat-care-when-traveling": {
+    "zh-hant": [
+      "寵物保母",
+      "寵物旅館",
+      "出國貓怎麼辦",
+      "貓咪托育"
+    ],
+    "zh-hans": [
+      "上门喂猫",
+      "宠物寄养",
+      "出门旅行猫怎么办"
+    ],
+    "en": [
+      "cat sitter vs boarding",
+      "leaving a cat while traveling",
+      "how long can a cat be left alone"
+    ],
+    "ja": [
+      "猫 留守番 何日",
+      "ペットシッター 猫",
+      "ペットホテル 猫"
+    ],
+    "ko": [
+      "고양이 펫시터",
+      "고양이 호텔",
+      "여행 갈 때 고양이"
+    ]
+  },
+  "gifts-for-cat-lovers": {
+    "zh-hant": [
+      "貓奴禮物",
+      "送養貓朋友禮物",
+      "貓咪周邊"
+    ],
+    "zh-hans": [
+      "猫奴礼物",
+      "送养猫朋友礼物",
+      "猫咪周边"
+    ],
+    "en": [
+      "gifts for cat lovers",
+      "cat lover gift ideas",
+      "gifts for cat owners"
+    ],
+    "ja": [
+      "猫好き プレゼント",
+      "猫 グッズ ギフト"
+    ],
+    "ko": [
+      "고양이 집사 선물",
+      "고양이 굿즈 선물"
+    ]
+  },
+  "global-cat-goods": {
+    "zh-hant": [
+      "世界養貓好物",
+      "日本貓用品",
+      "貓咪用品推薦"
+    ],
+    "zh-hans": [
+      "进口猫咪用品",
+      "日本猫用品",
+      "猫咪好物推荐"
+    ],
+    "en": [
+      "cat products from around the world",
+      "Japanese cat products",
+      "best cat supplies"
+    ],
+    "ja": [
+      "世界の猫グッズ",
+      "海外 猫グッズ",
+      "猫用品 おすすめ"
+    ],
+    "ko": [
+      "해외 고양이 용품",
+      "일본 고양이 용품",
+      "고양이 용품 추천"
+    ]
+  },
+  "istanbul-cats": {
+    "zh-hant": [
+      "伊斯坦堡貓",
+      "土耳其貓",
+      "貓之城"
+    ],
+    "zh-hans": [
+      "伊斯坦布尔猫",
+      "土耳其猫",
+      "猫之城"
+    ],
+    "en": [
+      "Istanbul cats",
+      "cats of Istanbul",
+      "Istanbul cat city"
+    ],
+    "ja": [
+      "イスタンブール 猫",
+      "トルコ 猫",
+      "猫の街"
+    ],
+    "ko": [
+      "이스탄불 고양이",
+      "튀르키예 고양이",
+      "고양이 도시"
+    ]
+  },
+  "world-cat-destinations": {
+    "zh-hant": [
+      "全球貓咪景點",
+      "貓島",
+      "貓村",
+      "世界貓景點"
+    ],
+    "zh-hans": [
+      "全球猫咪景点",
+      "猫岛",
+      "猫村",
+      "世界撸猫圣地"
+    ],
+    "en": [
+      "cat destinations around the world",
+      "cat islands",
+      "cat villages",
+      "places to see cats"
+    ],
+    "ja": [
+      "世界 猫スポット",
+      "猫島",
+      "猫の街",
+      "猫好き 旅行"
+    ],
+    "ko": [
+      "세계 고양이 여행지",
+      "고양이섬",
+      "고양이마을",
+      "고양이 여행"
+    ]
+  },
+  "cat-breeds-guide": {
+    "zh-hant": [
+      "貓咪品種",
+      "貓品種推薦",
+      "熱門貓咪品種",
+      "新手適合養什麼貓",
+      "貓咪品種個性"
+    ],
+    "zh-hans": [
+      "猫咪品种大全",
+      "猫的品种",
+      "新手适合养什么猫",
+      "猫咪品种性格",
+      "猫品种排名"
+    ],
+    "en": [
+      "cat breeds",
+      "popular cat breeds",
+      "best cat breeds for first-time owners",
+      "cat breed personality",
+      "cat breed comparison"
+    ],
+    "ja": [
+      "猫 種類",
+      "猫 種類 一覧",
+      "猫 人気 ランキング",
+      "猫 種類 性格",
+      "飼いやすい猫"
+    ],
+    "ko": [
+      "고양이 품종",
+      "고양이 종류",
+      "고양이 품종 성격",
+      "초보 집사 고양이 추천",
+      "인기 고양이 품종"
+    ]
+  },
+  "ragdoll-cat": {
+    "zh-hant": [
+      "布偶貓",
+      "布偶貓個性",
+      "布偶貓缺點",
+      "布偶貓掉毛",
+      "布偶貓壽命"
+    ],
+    "zh-hans": [
+      "布偶猫",
+      "布偶猫性格",
+      "布偶猫优缺点",
+      "布偶猫怎么养",
+      "布偶猫掉毛"
+    ],
+    "en": [
+      "ragdoll cat",
+      "ragdoll cat personality",
+      "ragdoll cat size",
+      "ragdoll cat lifespan",
+      "ragdoll cat care"
+    ],
+    "ja": [
+      "ラグドール",
+      "ラグドール 性格",
+      "ラグドール 大きさ",
+      "ラグドール 寿命",
+      "ラグドール 飼いやすい"
+    ],
+    "ko": [
+      "랙돌",
+      "랙돌 성격",
+      "랙돌 특징",
+      "랙돌 털빠짐",
+      "랙돌 수명"
+    ]
+  },
+  "british-shorthair": {
+    "zh-hant": [
+      "英國短毛貓",
+      "英短",
+      "英短藍貓",
+      "英短個性",
+      "英國短毛貓壽命"
+    ],
+    "zh-hans": [
+      "英国短毛猫",
+      "英短",
+      "英短蓝猫",
+      "英短性格",
+      "英短怎么养"
+    ],
+    "en": [
+      "british shorthair",
+      "british shorthair personality",
+      "british blue cat",
+      "british shorthair care",
+      "british shorthair lifespan"
+    ],
+    "ja": [
+      "ブリティッシュショートヘア",
+      "ブリティッシュショートヘア 性格",
+      "ブリティッシュショートヘア ブルー",
+      "ブリティッシュショートヘア 寿命"
+    ],
+    "ko": [
+      "브리티시 숏헤어",
+      "브숏",
+      "브리티시 숏헤어 성격",
+      "브리티시 숏헤어 특징",
+      "브리티시 숏헤어 수명"
+    ]
+  },
+  "scottish-fold": {
+    "zh-hant": [
+      "蘇格蘭摺耳貓",
+      "摺耳貓",
+      "摺耳貓遺傳疾病",
+      "摺耳貓骨軟骨發育不良",
+      "摺耳貓能養嗎"
+    ],
+    "zh-hans": [
+      "苏格兰折耳猫",
+      "折耳猫",
+      "折耳猫遗传病",
+      "折耳猫骨软骨发育不良",
+      "折耳猫能养吗"
+    ],
+    "en": [
+      "scottish fold",
+      "scottish fold health problems",
+      "scottish fold osteochondrodysplasia",
+      "scottish fold ban",
+      "scottish fold arthritis"
+    ],
+    "ja": [
+      "スコティッシュフォールド",
+      "スコティッシュフォールド 骨軟骨異形成症",
+      "スコティッシュフォールド 遺伝病",
+      "スコティッシュフォールド 性格"
+    ],
+    "ko": [
+      "스코티시 폴드",
+      "스코티시 폴드 유전병",
+      "골연골이형성증",
+      "스코티시 폴드 성격",
+      "스코티시 폴드 관절"
+    ]
+  },
+  "munchkin-cat": {
+    "zh-hant": [
+      "曼赤肯",
+      "短腿貓",
+      "曼赤肯健康問題",
+      "曼赤肯個性",
+      "曼赤肯好養嗎"
+    ],
+    "zh-hans": [
+      "曼基康猫",
+      "矮脚猫",
+      "曼基康猫健康问题",
+      "曼基康性格",
+      "矮脚猫能养吗"
+    ],
+    "en": [
+      "munchkin cat",
+      "munchkin cat health problems",
+      "short legged cat",
+      "munchkin cat personality",
+      "munchkin cat lifespan"
+    ],
+    "ja": [
+      "マンチカン",
+      "マンチカン 短足",
+      "マンチカン 性格",
+      "マンチカン 病気",
+      "マンチカン 健康"
+    ],
+    "ko": [
+      "먼치킨",
+      "먼치킨 고양이",
+      "숏다리 고양이",
+      "먼치킨 성격",
+      "먼치킨 건강"
+    ]
+  },
+  "mixed-breed-cats": {
+    "zh-hant": [
+      "米克斯",
+      "米克斯貓",
+      "三花貓",
+      "橘貓",
+      "領養貓"
+    ],
+    "zh-hans": [
+      "田园猫",
+      "中华田园猫",
+      "三花猫",
+      "橘猫",
+      "领养猫"
+    ],
+    "en": [
+      "mixed breed cat",
+      "calico cat male",
+      "orange cat male",
+      "tabby cat patterns",
+      "adopt a cat"
+    ],
+    "ja": [
+      "雑種猫",
+      "ミックス猫",
+      "三毛猫 オス",
+      "茶トラ オス",
+      "保護猫 譲渡"
+    ],
+    "ko": [
+      "코리안 숏헤어",
+      "코숏",
+      "삼색이 수컷",
+      "치즈냥이",
+      "고양이 입양"
+    ]
+  },
+  "maneki-neko-legend": {
+    "zh-hant": [
+      "招財貓由來",
+      "招財貓左手右手",
+      "招財貓顏色意思",
+      "豪德寺招財貓",
+      "今戶神社"
+    ],
+    "zh-hans": [
+      "招财猫的由来",
+      "招财猫左手右手",
+      "招财猫颜色寓意",
+      "豪德寺招财猫"
+    ],
+    "en": [
+      "maneki neko meaning",
+      "lucky cat origin",
+      "maneki neko left paw right paw",
+      "Gotokuji temple lucky cat"
+    ],
+    "ja": [
+      "招き猫 由来",
+      "招き猫 右手 左手 意味",
+      "招き猫 色 意味",
+      "豪徳寺 招き猫",
+      "招き猫 発祥"
+    ],
+    "ko": [
+      "마네키네코 유래",
+      "마네키네코 왼손 오른손 의미",
+      "마네키네코 색깔 의미",
+      "고토쿠지 마네키네코"
+    ]
+  },
+  "ancient-egypt-cats": {
+    "zh-hant": [
+      "古埃及貓",
+      "貓神芭絲特",
+      "貓木乃伊",
+      "貓的馴化",
+      "古埃及人崇拜貓"
+    ],
+    "zh-hans": [
+      "古埃及猫",
+      "猫神贝斯特",
+      "猫木乃伊",
+      "古埃及人为什么崇拜猫"
+    ],
+    "en": [
+      "cats in ancient Egypt",
+      "Bastet cat goddess",
+      "Egyptian cat mummies",
+      "when were cats domesticated"
+    ],
+    "ja": [
+      "古代エジプト 猫",
+      "バステト 猫",
+      "猫のミイラ",
+      "猫 家畜化 起源"
+    ],
+    "ko": [
+      "고대 이집트 고양이",
+      "바스테트 고양이 여신",
+      "고양이 미라",
+      "고양이 가축화 기원"
+    ]
+  },
+  "japanese-cat-yokai": {
+    "zh-hant": [
+      "貓又",
+      "化貓",
+      "日本貓妖怪",
+      "鍋島化貓騷動",
+      "雙尾貓"
+    ],
+    "zh-hans": [
+      "猫又",
+      "化猫",
+      "日本猫妖怪",
+      "锅岛猫骚动",
+      "双尾猫"
+    ],
+    "en": [
+      "nekomata",
+      "bakeneko",
+      "Japanese cat yokai",
+      "Nabeshima cat legend",
+      "two-tailed cat Japan"
+    ],
+    "ja": [
+      "猫又",
+      "化け猫",
+      "猫又 化け猫 違い",
+      "鍋島の化け猫騒動",
+      "猫 妖怪"
+    ],
+    "ko": [
+      "네코마타",
+      "바케네코",
+      "일본 고양이 요괴",
+      "꼬리 두 개 고양이"
+    ]
+  },
+  "famous-cats-in-history": {
+    "zh-hant": [
+      "歷史名貓",
+      "小玉站長",
+      "海明威六趾貓",
+      "首席捕鼠官賴瑞",
+      "史上最長壽的貓"
+    ],
+    "zh-hans": [
+      "历史上的名猫",
+      "小玉站长",
+      "海明威六趾猫",
+      "首席捕鼠官拉里",
+      "史上最长寿的猫"
+    ],
+    "en": [
+      "famous cats in history",
+      "Tama station master cat",
+      "Hemingway six-toed cats",
+      "Larry the cat Downing Street",
+      "oldest cat ever Creme Puff"
+    ],
+    "ja": [
+      "たま駅長",
+      "ヘミングウェイ 猫 6本指",
+      "ラリー 首相官邸 ネズミ捕獲長",
+      "世界一長生きの猫",
+      "歴史 有名な猫"
+    ],
+    "ko": [
+      "역사 속 유명한 고양이",
+      "타마 역장 고양이",
+      "헤밍웨이 육손이 고양이",
+      "래리 수석 쥐잡이",
+      "세계에서 가장 오래 산 고양이"
+    ]
+  },
+  "black-cat-beliefs": {
+    "zh-hant": [
+      "黑貓迷信",
+      "黑貓好運",
+      "黑貓象徵",
+      "黑貓日",
+      "黑貓領養"
+    ],
+    "zh-hans": [
+      "黑猫迷信",
+      "黑猫好运还是厄运",
+      "黑猫象征",
+      "黑猫日",
+      "黑猫领养"
+    ],
+    "en": [
+      "black cat superstition",
+      "are black cats good luck",
+      "black cat meaning",
+      "National Black Cat Day",
+      "black cat adoption"
+    ],
+    "ja": [
+      "黒猫 縁起",
+      "黒猫 迷信",
+      "黒猫 意味",
+      "黒猫の日",
+      "黒猫 幸運"
+    ],
+    "ko": [
+      "검은 고양이 미신",
+      "검은 고양이 행운",
+      "검은 고양이 의미",
+      "검은 고양이의 날"
+    ]
+  },
+  "cats-in-world-myths": {
+    "zh-hant": [
+      "貓的神話",
+      "貓的傳說",
+      "十二生肖為什麼沒有貓",
+      "越南貓年",
+      "北歐神話芙蕾雅的貓"
+    ],
+    "zh-hans": [
+      "猫的神话传说",
+      "十二生肖为什么没有猫",
+      "越南猫年",
+      "北欧神话芙蕾雅的猫"
+    ],
+    "en": [
+      "cats in mythology",
+      "why is there no cat in the Chinese zodiac",
+      "Vietnamese zodiac cat",
+      "Freyja cats chariot",
+      "cat sith"
+    ],
+    "ja": [
+      "猫 神話",
+      "十二支 猫 いない 理由",
+      "ベトナム 干支 猫",
+      "フレイヤ 猫"
+    ],
+    "ko": [
+      "고양이 신화",
+      "십이지 고양이 없는 이유",
+      "베트남 고양이띠",
+      "프레이야 고양이"
+    ]
+  },
+  "abyssinian-cat": {
+    "zh-hant": [
+      "阿比西尼亞貓",
+      "阿比西尼亞貓個性",
+      "阿比貓",
+      "阿比西尼亞貓壽命",
+      "阿比西尼亞貓缺點"
+    ],
+    "zh-hans": [
+      "阿比西尼亚猫",
+      "阿比西尼亚猫性格",
+      "阿比猫",
+      "阿比西尼亚猫怎么养",
+      "阿比西尼亚猫寿命"
+    ],
+    "en": [
+      "abyssinian cat",
+      "abyssinian cat personality",
+      "abyssinian cat lifespan",
+      "abyssinian cat size",
+      "abyssinian cat colors"
+    ],
+    "ja": [
+      "アビシニアン",
+      "アビシニアン 性格",
+      "アビシニアン 寿命",
+      "アビシニアン 大きさ",
+      "アビシニアン 飼いやすい"
+    ],
+    "ko": [
+      "아비시니안",
+      "아비시니안 성격",
+      "아비시니안 고양이 특징",
+      "아비시니안 수명",
+      "아비시니안 키우기"
+    ]
+  },
+  "american-curl": {
+    "zh-hant": [
+      "美國捲耳貓",
+      "捲耳貓",
+      "美國捲耳貓個性",
+      "捲耳貓耳朵",
+      "美國捲耳貓壽命"
+    ],
+    "zh-hans": [
+      "美国卷耳猫",
+      "卷耳猫",
+      "美国卷耳猫性格",
+      "卷耳猫和折耳猫区别",
+      "美国卷耳猫寿命"
+    ],
+    "en": [
+      "american curl",
+      "american curl cat personality",
+      "american curl ears",
+      "american curl lifespan",
+      "american curl vs scottish fold"
+    ],
+    "ja": [
+      "アメリカンカール",
+      "アメリカンカール 性格",
+      "アメリカンカール 耳",
+      "アメリカンカール 寿命",
+      "アメリカンカール 大きさ"
+    ],
+    "ko": [
+      "아메리칸 컬",
+      "아메리칸 컬 성격",
+      "아메리칸 컬 귀",
+      "아메리칸 컬 수명",
+      "아메리칸 컬 털빠짐"
+    ]
+  },
+  "american-shorthair": {
+    "zh-hant": [
+      "美國短毛貓",
+      "美短",
+      "美短虎斑",
+      "美短個性",
+      "美國短毛貓壽命"
+    ],
+    "zh-hans": [
+      "美国短毛猫",
+      "美短",
+      "美短虎斑",
+      "美短性格",
+      "美短怎么养"
+    ],
+    "en": [
+      "american shorthair",
+      "american shorthair cat personality",
+      "american shorthair lifespan",
+      "american shorthair size",
+      "american shorthair vs british shorthair"
+    ],
+    "ja": [
+      "アメリカンショートヘア",
+      "アメショー",
+      "アメショー 性格",
+      "アメショー 寿命",
+      "アメショー 大きさ"
+    ],
+    "ko": [
+      "아메리칸 숏헤어",
+      "아메숏",
+      "아메리칸 숏헤어 성격",
+      "아메리칸 숏헤어 수명",
+      "아메리칸 숏헤어 털빠짐"
+    ]
+  },
+  "bengal-cat": {
+    "zh-hant": [
+      "孟加拉貓",
+      "孟加拉貓個性",
+      "孟加拉貓缺點",
+      "孟加拉貓壽命",
+      "孟加拉豹貓"
+    ],
+    "zh-hans": [
+      "孟加拉豹猫",
+      "孟加拉猫",
+      "孟加拉豹猫性格",
+      "孟加拉豹猫怎么养",
+      "孟加拉豹猫缺点"
+    ],
+    "en": [
+      "bengal cat",
+      "bengal cat personality",
+      "bengal cat size",
+      "bengal cat lifespan",
+      "are bengal cats hypoallergenic"
+    ],
+    "ja": [
+      "ベンガル猫",
+      "ベンガル 性格",
+      "ベンガル 大きさ",
+      "ベンガル 寿命",
+      "ベンガル 飼いやすい"
+    ],
+    "ko": [
+      "벵갈 고양이",
+      "벵갈 고양이 성격",
+      "벵갈 고양이 특징",
+      "벵갈 고양이 수명",
+      "벵갈 고양이 키우기"
+    ]
+  },
+  "birman-cat": {
+    "zh-hant": [
+      "伯曼貓",
+      "緬甸聖貓",
+      "伯曼貓個性",
+      "伯曼貓和布偶貓差別",
+      "伯曼貓壽命"
+    ],
+    "zh-hans": [
+      "伯曼猫",
+      "缅甸圣猫",
+      "伯曼猫性格",
+      "伯曼猫和布偶猫区别",
+      "伯曼猫寿命"
+    ],
+    "en": [
+      "birman cat",
+      "birman cat personality",
+      "birman vs ragdoll",
+      "birman cat lifespan",
+      "birman cat size"
+    ],
+    "ja": [
+      "バーマン",
+      "バーマン 猫",
+      "バーマン 性格",
+      "バーマン ラグドール 違い",
+      "バーマン 寿命"
+    ],
+    "ko": [
+      "버만 고양이",
+      "버만 고양이 성격",
+      "버만 랙돌 차이",
+      "버만 고양이 수명",
+      "버만 고양이 특징"
+    ]
+  },
+  "devon-rex": {
+    "zh-hant": [
+      "德文捲毛貓",
+      "德文貓",
+      "德文捲毛貓個性",
+      "德文捲毛貓掉毛",
+      "德文捲毛貓壽命"
+    ],
+    "zh-hans": [
+      "德文卷毛猫",
+      "德文卷毛猫性格",
+      "德文卷毛猫掉毛吗",
+      "德文卷毛猫寿命",
+      "德文卷毛猫怎么养"
+    ],
+    "en": [
+      "devon rex",
+      "devon rex cat",
+      "devon rex personality",
+      "devon rex hypoallergenic",
+      "devon rex lifespan"
+    ],
+    "ja": [
+      "デボンレックス",
+      "デボンレックス 性格",
+      "デボンレックス 抜け毛",
+      "デボンレックス 寿命",
+      "デボンレックス 飼い方"
+    ],
+    "ko": [
+      "데본렉스",
+      "데본렉스 성격",
+      "데본렉스 털빠짐",
+      "데본렉스 수명",
+      "데본렉스 특징"
+    ]
+  },
+  "exotic-shorthair": {
+    "zh-hant": [
+      "異國短毛貓",
+      "加菲貓",
+      "異短",
+      "加菲貓個性",
+      "加菲貓缺點"
+    ],
+    "zh-hans": [
+      "异国短毛猫",
+      "加菲猫",
+      "加菲猫性格",
+      "加菲猫怎么养",
+      "加菲猫缺点"
+    ],
+    "en": [
+      "exotic shorthair",
+      "exotic shorthair personality",
+      "exotic shorthair health problems",
+      "exotic shorthair vs persian",
+      "exotic shorthair lifespan"
+    ],
+    "ja": [
+      "エキゾチックショートヘア",
+      "エキゾチックショートヘア 性格",
+      "エキゾチックショートヘア 寿命",
+      "エキゾチックショートヘア 病気",
+      "エキゾ 鼻ぺちゃ"
+    ],
+    "ko": [
+      "엑조틱 숏헤어",
+      "엑조틱 숏헤어 성격",
+      "엑조틱 숏헤어 수명",
+      "엑조틱 숏헤어 털빠짐",
+      "엑조틱 숏헤어 눈물"
+    ]
+  },
+  "maine-coon": {
+    "zh-hant": [
+      "緬因貓",
+      "緬因貓個性",
+      "緬因貓體重",
+      "緬因貓壽命",
+      "緬因貓缺點"
+    ],
+    "zh-hans": [
+      "缅因猫",
+      "缅因猫性格",
+      "缅因猫体重",
+      "缅因猫寿命",
+      "缅因猫多大"
+    ],
+    "en": [
+      "maine coon",
+      "maine coon size",
+      "maine coon personality",
+      "maine coon lifespan",
+      "maine coon vs norwegian forest cat"
+    ],
+    "ja": [
+      "メインクーン",
+      "メインクーン 大きさ",
+      "メインクーン 性格",
+      "メインクーン 寿命",
+      "メインクーン 飼いやすい"
+    ],
+    "ko": [
+      "메인쿤",
+      "메인쿤 크기",
+      "메인쿤 성격",
+      "메인쿤 수명",
+      "메인쿤 털빠짐"
+    ]
+  },
+  "norwegian-forest-cat": {
+    "zh-hant": [
+      "挪威森林貓",
+      "挪威森林貓個性",
+      "挪威森林貓掉毛",
+      "挪威森林貓體型",
+      "挪威森林貓壽命"
+    ],
+    "zh-hans": [
+      "挪威森林猫",
+      "挪威森林猫性格",
+      "挪威森林猫掉毛",
+      "挪威森林猫多大",
+      "挪威森林猫怎么养"
+    ],
+    "en": [
+      "norwegian forest cat",
+      "norwegian forest cat personality",
+      "norwegian forest cat size",
+      "norwegian forest cat vs maine coon",
+      "norwegian forest cat shedding"
+    ],
+    "ja": [
+      "ノルウェージャンフォレストキャット",
+      "ノルウェージャンフォレストキャット 性格",
+      "ノルウェージャンフォレストキャット 大きさ",
+      "ノルウェージャンフォレストキャット 抜け毛",
+      "ノルウェージャンフォレストキャット 寿命"
+    ],
+    "ko": [
+      "노르웨이 숲 고양이",
+      "노르웨이숲 성격",
+      "노르웨이숲 털빠짐",
+      "노르웨이숲 크기",
+      "노르웨이숲 수명"
+    ]
+  },
+  "persian-cat": {
+    "zh-hant": [
+      "波斯貓",
+      "波斯貓個性",
+      "金吉拉",
+      "波斯貓掉毛",
+      "波斯貓壽命"
+    ],
+    "zh-hans": [
+      "波斯猫",
+      "波斯猫性格",
+      "金吉拉",
+      "波斯猫怎么养",
+      "波斯猫掉毛"
+    ],
+    "en": [
+      "persian cat",
+      "persian cat personality",
+      "persian cat grooming",
+      "persian cat health problems",
+      "persian cat lifespan"
+    ],
+    "ja": [
+      "ペルシャ猫",
+      "ペルシャ猫 性格",
+      "チンチラ 猫",
+      "ペルシャ猫 寿命",
+      "ペルシャ猫 ブラッシング"
+    ],
+    "ko": [
+      "페르시안 고양이",
+      "페르시안 성격",
+      "친칠라 고양이",
+      "페르시안 털빠짐",
+      "페르시안 수명"
+    ]
+  },
+  "russian-blue": {
+    "zh-hant": [
+      "俄羅斯藍貓",
+      "俄羅斯藍貓個性",
+      "俄藍",
+      "俄羅斯藍貓壽命",
+      "俄羅斯藍貓英短差別"
+    ],
+    "zh-hans": [
+      "俄罗斯蓝猫",
+      "俄罗斯蓝猫性格",
+      "俄罗斯蓝猫怎么养",
+      "俄罗斯蓝猫和英短蓝猫区别",
+      "俄罗斯蓝猫寿命"
+    ],
+    "en": [
+      "russian blue cat",
+      "russian blue cat personality",
+      "russian blue lifespan",
+      "russian blue vs british shorthair",
+      "russian blue hypoallergenic"
+    ],
+    "ja": [
+      "ロシアンブルー",
+      "ロシアンブルー 性格",
+      "ロシアンブルー 寿命",
+      "ロシアンブルー 大きさ",
+      "ロシアンブルー 飼いやすい"
+    ],
+    "ko": [
+      "러시안 블루",
+      "러시안 블루 성격",
+      "러시안 블루 수명",
+      "러시안 블루 특징",
+      "러시안 블루 털빠짐"
+    ]
+  },
+  "siamese-cat": {
+    "zh-hant": [
+      "暹羅貓",
+      "暹羅貓個性",
+      "暹羅貓缺點",
+      "暹羅貓壽命",
+      "暹羅貓變黑"
+    ],
+    "zh-hans": [
+      "暹罗猫",
+      "暹罗猫性格",
+      "暹罗猫变黑",
+      "暹罗猫怎么养",
+      "暹罗猫寿命"
+    ],
+    "en": [
+      "siamese cat",
+      "siamese cat personality",
+      "siamese cat lifespan",
+      "siamese cat colors",
+      "traditional siamese cat"
+    ],
+    "ja": [
+      "シャム猫",
+      "シャム猫 性格",
+      "シャム猫 寿命",
+      "シャム猫 鳴き声",
+      "シャム猫 飼いやすい"
+    ],
+    "ko": [
+      "샴고양이",
+      "샴고양이 성격",
+      "샴고양이 수명",
+      "샴고양이 특징",
+      "샴고양이 털색"
+    ]
+  },
+  "siberian-cat": {
+    "zh-hant": [
+      "西伯利亞貓",
+      "西伯利亞森林貓",
+      "西伯利亞貓個性",
+      "西伯利亞貓過敏",
+      "西伯利亞貓掉毛"
+    ],
+    "zh-hans": [
+      "西伯利亚猫",
+      "西伯利亚森林猫",
+      "西伯利亚猫性格",
+      "西伯利亚猫过敏",
+      "西伯利亚猫掉毛"
+    ],
+    "en": [
+      "siberian cat",
+      "siberian cat hypoallergenic",
+      "siberian cat personality",
+      "siberian cat size",
+      "siberian cat lifespan"
+    ],
+    "ja": [
+      "サイベリアン",
+      "サイベリアン 性格",
+      "サイベリアン アレルギー",
+      "サイベリアン 大きさ",
+      "サイベリアン 寿命"
+    ],
+    "ko": [
+      "시베리안 고양이",
+      "시베리안 고양이 성격",
+      "시베리안 고양이 알레르기",
+      "시베리안 고양이 털빠짐",
+      "시베리안 고양이 크기"
+    ]
+  },
+  "sphynx-cat": {
+    "zh-hant": [
+      "無毛貓",
+      "斯芬克斯貓",
+      "無毛貓個性",
+      "無毛貓洗澡",
+      "無毛貓過敏"
+    ],
+    "zh-hans": [
+      "无毛猫",
+      "斯芬克斯猫",
+      "无毛猫性格",
+      "无毛猫怎么洗澡",
+      "无毛猫过敏吗"
+    ],
+    "en": [
+      "sphynx cat",
+      "sphynx cat personality",
+      "sphynx cat care",
+      "sphynx cat bath",
+      "are sphynx cats hypoallergenic"
+    ],
+    "ja": [
+      "スフィンクス 猫",
+      "スフィンクス 猫 性格",
+      "スフィンクス 猫 お風呂",
+      "スフィンクス 猫 寿命",
+      "スフィンクス 猫 アレルギー"
+    ],
+    "ko": [
+      "스핑크스 고양이",
+      "스핑크스 고양이 성격",
+      "스핑크스 고양이 목욕",
+      "스핑크스 고양이 알레르기",
+      "스핑크스 고양이 수명"
+    ]
+  },
+  "burmese-cat": {
+    "zh-hant": [
+      "緬甸貓",
+      "緬甸貓個性",
+      "緬甸貓壽命",
+      "緬甸貓體重",
+      "緬甸貓缺點"
+    ],
+    "zh-hans": [
+      "缅甸猫",
+      "缅甸猫性格",
+      "缅甸猫寿命",
+      "缅甸猫怎么养",
+      "缅甸猫优缺点"
+    ],
+    "en": [
+      "burmese cat",
+      "burmese cat personality",
+      "burmese cat lifespan",
+      "burmese cat health problems",
+      "american vs european burmese"
+    ],
+    "ja": [
+      "バーミーズ",
+      "バーミーズ 性格",
+      "バーミーズ 寿命",
+      "バーミーズ 体重",
+      "バーミーズ 飼いやすい"
+    ],
+    "ko": [
+      "버미즈",
+      "버미즈 고양이",
+      "버미즈 성격",
+      "버미즈 수명",
+      "버미즈 특징"
+    ]
+  },
+  "chartreux-cat": {
+    "zh-hant": [
+      "夏特爾貓",
+      "夏特爾貓個性",
+      "沙特爾貓",
+      "夏特爾貓和俄羅斯藍貓差別",
+      "夏特爾貓壽命"
+    ],
+    "zh-hans": [
+      "沙特尔猫",
+      "沙特尔猫性格",
+      "沙特尔猫和蓝猫区别",
+      "沙特尔猫怎么养",
+      "沙特尔猫价格"
+    ],
+    "en": [
+      "chartreux cat",
+      "chartreux cat personality",
+      "chartreux vs russian blue",
+      "chartreux cat size",
+      "chartreux cat lifespan"
+    ],
+    "ja": [
+      "シャルトリュー",
+      "シャルトリュー 性格",
+      "シャルトリュー ロシアンブルー 違い",
+      "シャルトリュー 大きさ",
+      "シャルトリュー 寿命"
+    ],
+    "ko": [
+      "샤르트뢰",
+      "샤르트뢰 성격",
+      "샤르트뢰 러시안블루 차이",
+      "샤르트뢰 분양",
+      "샤르트뢰 수명"
+    ]
+  },
+  "cornish-rex": {
+    "zh-hant": [
+      "柯尼斯捲毛貓",
+      "柯尼斯捲毛貓個性",
+      "柯尼斯捲毛貓掉毛",
+      "柯尼斯捲毛貓壽命",
+      "柯尼斯和德文捲毛貓差別"
+    ],
+    "zh-hans": [
+      "柯尼斯卷毛猫",
+      "柯尼斯卷毛猫性格",
+      "柯尼斯卷毛猫掉毛吗",
+      "柯尼斯卷毛猫怎么养",
+      "柯尼斯卷毛猫和德文卷毛猫区别"
+    ],
+    "en": [
+      "cornish rex",
+      "cornish rex cat personality",
+      "cornish rex vs devon rex",
+      "cornish rex hypoallergenic",
+      "cornish rex lifespan"
+    ],
+    "ja": [
+      "コーニッシュレックス",
+      "コーニッシュレックス 性格",
+      "コーニッシュレックス 毛",
+      "コーニッシュレックス 寿命",
+      "コーニッシュレックス デボンレックス 違い"
+    ],
+    "ko": [
+      "코니시 렉스",
+      "코니시 렉스 성격",
+      "코니시 렉스 털빠짐",
+      "코니시 렉스 수명",
+      "코니시 렉스 데본 렉스 차이"
+    ]
+  },
+  "egyptian-mau": {
+    "zh-hant": [
+      "埃及貓",
+      "埃及貓個性",
+      "埃及貓斑點",
+      "埃及貓壽命",
+      "埃及貓缺點"
+    ],
+    "zh-hans": [
+      "埃及猫",
+      "埃及猫性格",
+      "埃及猫好养吗",
+      "埃及猫寿命",
+      "埃及猫价格"
+    ],
+    "en": [
+      "egyptian mau",
+      "egyptian mau personality",
+      "egyptian mau speed",
+      "egyptian mau lifespan",
+      "egyptian mau vs bengal"
+    ],
+    "ja": [
+      "エジプシャンマウ",
+      "エジプシャンマウ 性格",
+      "エジプシャンマウ 飼いやすさ",
+      "エジプシャンマウ 寿命",
+      "エジプシャンマウ 大きさ"
+    ],
+    "ko": [
+      "이집션 마우",
+      "이집션 마우 성격",
+      "이집션 마우 특징",
+      "이집션 마우 수명",
+      "이집션 마우 분양"
+    ]
+  },
+  "himalayan-cat": {
+    "zh-hant": [
+      "喜馬拉雅貓",
+      "喜馬拉雅貓個性",
+      "喜馬拉雅貓和波斯貓差別",
+      "喜馬拉雅貓掉毛",
+      "喜馬拉雅貓壽命"
+    ],
+    "zh-hans": [
+      "喜马拉雅猫",
+      "喜马拉雅猫性格",
+      "喜马拉雅猫和波斯猫区别",
+      "喜马拉雅猫掉毛",
+      "喜马拉雅猫寿命"
+    ],
+    "en": [
+      "himalayan cat",
+      "himalayan cat personality",
+      "himalayan vs persian",
+      "himalayan cat grooming",
+      "himalayan cat lifespan"
+    ],
+    "ja": [
+      "ヒマラヤン",
+      "ヒマラヤン 性格",
+      "ヒマラヤン ペルシャ 違い",
+      "ヒマラヤン 抜け毛",
+      "ヒマラヤン 寿命"
+    ],
+    "ko": [
+      "히말라얀",
+      "히말라얀 고양이 성격",
+      "히말라얀 페르시안 차이",
+      "히말라얀 털빠짐",
+      "히말라얀 수명"
+    ]
+  },
+  "japanese-bobtail": {
+    "zh-hant": [
+      "日本短尾貓",
+      "日本短尾貓個性",
+      "日本短尾貓三花",
+      "短尾貓",
+      "日本短尾貓壽命"
+    ],
+    "zh-hans": [
+      "日本短尾猫",
+      "日本短尾猫性格",
+      "短尾猫品种",
+      "日本短尾猫招财猫",
+      "日本短尾猫价格"
+    ],
+    "en": [
+      "japanese bobtail",
+      "japanese bobtail cat personality",
+      "japanese bobtail tail",
+      "japanese bobtail lifespan",
+      "japanese bobtail maneki neko"
+    ],
+    "ja": [
+      "ジャパニーズボブテイル",
+      "ジャパニーズボブテイル 性格",
+      "ジャパニーズボブテイル 尻尾",
+      "ジャパニーズボブテイル 寿命",
+      "しっぽが短い猫"
+    ],
+    "ko": [
+      "재패니즈 밥테일",
+      "재패니즈 밥테일 성격",
+      "재패니즈 밥테일 꼬리",
+      "밥테일 고양이",
+      "재패니즈 밥테일 수명"
+    ]
+  },
+  "korat-cat": {
+    "zh-hant": [
+      "呵叻貓",
+      "柯拉特貓",
+      "呵叻貓個性",
+      "泰國幸運貓",
+      "呵叻貓和俄羅斯藍貓"
+    ],
+    "zh-hans": [
+      "呵叻猫",
+      "呵叻猫性格",
+      "呵叻猫和蓝猫区别",
+      "泰国幸运猫",
+      "呵叻猫寿命"
+    ],
+    "en": [
+      "korat cat",
+      "korat cat personality",
+      "korat vs russian blue",
+      "korat cat lifespan",
+      "korat cat gangliosidosis"
+    ],
+    "ja": [
+      "コラット",
+      "コラット 性格",
+      "コラット ロシアンブルー 違い",
+      "コラット 寿命",
+      "コラット 猫 タイ"
+    ],
+    "ko": [
+      "코랏",
+      "코랏 고양이 성격",
+      "코랏 러시안블루 차이",
+      "코랏 고양이 수명",
+      "태국 고양이 코랏"
+    ]
+  },
+  "manx-cat": {
+    "zh-hant": [
+      "曼島貓",
+      "曼島無尾貓",
+      "曼島貓症候群",
+      "無尾貓",
+      "曼島貓個性"
+    ],
+    "zh-hans": [
+      "马恩岛猫",
+      "马恩岛猫性格",
+      "无尾猫",
+      "马恩岛猫综合征",
+      "曼岛猫"
+    ],
+    "en": [
+      "manx cat",
+      "manx cat personality",
+      "manx syndrome",
+      "tailless cat breed",
+      "manx cat lifespan"
+    ],
+    "ja": [
+      "マンクス",
+      "マンクス 猫 性格",
+      "マンクス症候群",
+      "しっぽのない猫",
+      "マンクス 寿命"
+    ],
+    "ko": [
+      "맹크스",
+      "맹크스 고양이 성격",
+      "맹크스 증후군",
+      "꼬리 없는 고양이",
+      "맹크스 수명"
+    ]
+  },
+  "oriental-shorthair": {
+    "zh-hant": [
+      "東方短毛貓",
+      "東方短毛貓個性",
+      "東方短毛貓壽命",
+      "東方短毛貓叫聲",
+      "東方短毛貓暹羅貓差別"
+    ],
+    "zh-hans": [
+      "东方短毛猫",
+      "东方短毛猫性格",
+      "东方短毛猫寿命",
+      "东方短毛猫怎么养",
+      "东方短毛猫和暹罗猫区别"
+    ],
+    "en": [
+      "oriental shorthair",
+      "oriental shorthair personality",
+      "oriental shorthair lifespan",
+      "oriental shorthair vs siamese",
+      "oriental shorthair health problems"
+    ],
+    "ja": [
+      "オリエンタルショートヘア",
+      "オリエンタルショートヘア 性格",
+      "オリエンタルショートヘア 寿命",
+      "オリエンタルショートヘア 鳴き声",
+      "オリエンタルショートヘア 飼いやすい"
+    ],
+    "ko": [
+      "오리엔탈 숏헤어",
+      "오리엔탈 숏헤어 성격",
+      "오리엔탈 숏헤어 수명",
+      "오리엔탈 숏헤어 특징",
+      "오리엔탈 숏헤어 털빠짐"
+    ]
+  },
+  "ragamuffin-cat": {
+    "zh-hant": [
+      "襤褸貓",
+      "襤褸貓個性",
+      "襤褸貓和布偶貓差別",
+      "襤褸貓壽命",
+      "襤褸貓掉毛"
+    ],
+    "zh-hans": [
+      "褴褛猫",
+      "褴褛猫性格",
+      "褴褛猫和布偶猫的区别",
+      "褴褛猫寿命",
+      "褴褛猫掉毛"
+    ],
+    "en": [
+      "ragamuffin cat",
+      "ragamuffin vs ragdoll",
+      "ragamuffin cat personality",
+      "ragamuffin cat size",
+      "ragamuffin cat lifespan"
+    ],
+    "ja": [
+      "ラガマフィン",
+      "ラガマフィン 性格",
+      "ラガマフィン ラグドール 違い",
+      "ラガマフィン 大きさ",
+      "ラガマフィン 寿命"
+    ],
+    "ko": [
+      "라가머핀",
+      "라가머핀 성격",
+      "라가머핀 랙돌 차이",
+      "라가머핀 털빠짐",
+      "라가머핀 수명"
+    ]
+  },
+  "savannah-cat": {
+    "zh-hant": [
+      "薩凡納貓",
+      "薩凡納貓個性",
+      "熱帶草原貓",
+      "薩凡納貓F1",
+      "薩凡納貓合法嗎"
+    ],
+    "zh-hans": [
+      "萨凡纳猫",
+      "萨凡纳猫性格",
+      "萨凡纳猫F1",
+      "萨凡纳猫价格",
+      "热带草原猫"
+    ],
+    "en": [
+      "savannah cat",
+      "savannah cat size",
+      "f1 savannah cat",
+      "savannah cat legal",
+      "savannah cat personality"
+    ],
+    "ja": [
+      "サバンナキャット",
+      "サバンナキャット 大きさ",
+      "サバンナキャット F1",
+      "サバンナキャット 性格",
+      "サーバル 交雑"
+    ],
+    "ko": [
+      "사바나캣",
+      "사바나캣 크기",
+      "사바나캣 F1",
+      "사바나캣 성격",
+      "사바나캣 분양"
+    ]
+  },
+  "selkirk-rex": {
+    "zh-hant": [
+      "塞爾凱克捲毛貓",
+      "塞爾凱克捲毛貓個性",
+      "塞爾凱克捲毛貓掉毛",
+      "塞爾凱克捲毛貓壽命",
+      "綿羊貓"
+    ],
+    "zh-hans": [
+      "塞尔凯克卷毛猫",
+      "塞尔凯克卷毛猫性格",
+      "塞尔凯克卷毛猫掉毛",
+      "塞尔凯克卷毛猫怎么养",
+      "绵羊猫"
+    ],
+    "en": [
+      "selkirk rex",
+      "selkirk rex cat personality",
+      "selkirk rex longhair",
+      "selkirk rex shedding",
+      "selkirk rex lifespan"
+    ],
+    "ja": [
+      "セルカークレックス",
+      "セルカークレックス 性格",
+      "セルカークレックス 抜け毛",
+      "セルカークレックス 寿命",
+      "セルカークレックス 子猫"
+    ],
+    "ko": [
+      "셀커크 렉스",
+      "셀커크 렉스 성격",
+      "셀커크 렉스 털빠짐",
+      "셀커크 렉스 수명",
+      "셀커크 렉스 특징"
+    ]
+  },
+  "singapura-cat": {
+    "zh-hant": [
+      "新加坡貓",
+      "新加坡貓個性",
+      "新加坡貓體型",
+      "新加坡貓壽命",
+      "最小的貓品種"
+    ],
+    "zh-hans": [
+      "新加坡猫",
+      "新加坡猫性格",
+      "新加坡猫多大",
+      "新加坡猫寿命",
+      "最小的猫品种"
+    ],
+    "en": [
+      "singapura cat",
+      "singapura cat personality",
+      "singapura cat size",
+      "singapura cat lifespan",
+      "smallest cat breed"
+    ],
+    "ja": [
+      "シンガプーラ",
+      "シンガプーラ 性格",
+      "シンガプーラ 大きさ",
+      "シンガプーラ 寿命",
+      "シンガプーラ 飼いやすい"
+    ],
+    "ko": [
+      "싱가푸라",
+      "싱가푸라 고양이",
+      "싱가푸라 성격",
+      "싱가푸라 크기",
+      "싱가푸라 수명"
+    ]
+  },
+  "tonkinese-cat": {
+    "zh-hant": [
+      "東奇尼貓",
+      "東奇尼貓個性",
+      "東奇尼貓壽命",
+      "東奇尼貓毛色",
+      "東奇尼貓缺點"
+    ],
+    "zh-hans": [
+      "东奇尼猫",
+      "东奇尼猫性格",
+      "东奇尼猫寿命",
+      "东奇尼猫怎么养",
+      "东奇尼猫和暹罗猫区别"
+    ],
+    "en": [
+      "tonkinese cat",
+      "tonkinese cat personality",
+      "tonkinese vs siamese",
+      "tonkinese cat lifespan",
+      "mink tonkinese"
+    ],
+    "ja": [
+      "トンキニーズ",
+      "トンキニーズ 性格",
+      "トンキニーズ 寿命",
+      "トンキニーズ ミンク",
+      "トンキニーズ 飼いやすい"
+    ],
+    "ko": [
+      "통키니즈",
+      "통키니즈 고양이",
+      "통키니즈 성격",
+      "통키니즈 수명",
+      "통키니즈 특징"
+    ]
+  },
+  "turkish-angora": {
+    "zh-hant": [
+      "土耳其安哥拉貓",
+      "安哥拉貓個性",
+      "安哥拉貓掉毛",
+      "白貓異色瞳",
+      "安哥拉貓壽命"
+    ],
+    "zh-hans": [
+      "土耳其安哥拉猫",
+      "安哥拉猫性格",
+      "安哥拉猫好养吗",
+      "白猫异色瞳",
+      "安哥拉猫掉毛"
+    ],
+    "en": [
+      "turkish angora",
+      "turkish angora cat personality",
+      "turkish angora vs persian",
+      "turkish angora deafness",
+      "turkish angora lifespan"
+    ],
+    "ja": [
+      "ターキッシュアンゴラ",
+      "ターキッシュアンゴラ 性格",
+      "ターキッシュアンゴラ 抜け毛",
+      "オッドアイ 白猫",
+      "ターキッシュアンゴラ 寿命"
+    ],
+    "ko": [
+      "터키시 앙고라",
+      "터키시 앙고라 성격",
+      "터키시 앙고라 털빠짐",
+      "오드아이 고양이",
+      "터키시 앙고라 수명"
+    ]
+  },
+  "turkish-van": {
+    "zh-hant": [
+      "土耳其梵貓",
+      "梵貓個性",
+      "梵貓游泳",
+      "土耳其梵貓缺點",
+      "梵貓壽命"
+    ],
+    "zh-hans": [
+      "土耳其梵猫",
+      "梵猫性格",
+      "梵猫会游泳吗",
+      "土耳其梵猫好养吗",
+      "梵猫掉毛"
+    ],
+    "en": [
+      "turkish van cat",
+      "turkish van personality",
+      "turkish van swimming",
+      "turkish van size",
+      "turkish van lifespan"
+    ],
+    "ja": [
+      "ターキッシュバン",
+      "ターキッシュバン 性格",
+      "ターキッシュバン 泳ぐ",
+      "ターキッシュバン 大きさ",
+      "ターキッシュバン 寿命"
+    ],
+    "ko": [
+      "터키시 반",
+      "터키시 반 성격",
+      "터키시 반 수영",
+      "반 고양이",
+      "터키시 반 수명"
+    ]
+  },
+  "amsterdam-cat-boat": {
+    "zh-hant": [
+      "阿姆斯特丹貓船",
+      "De Poezenboot",
+      "貓船",
+      "阿姆斯特丹景點",
+      "貓咪收容所"
+    ],
+    "zh-hans": [
+      "阿姆斯特丹猫船",
+      "猫船",
+      "阿姆斯特丹猫咪收容所",
+      "阿姆斯特丹景点",
+      "荷兰猫船"
+    ],
+    "en": [
+      "amsterdam cat boat",
+      "de poezenboot",
+      "catboat amsterdam",
+      "floating cat shelter",
+      "poezenboot opening hours"
+    ],
+    "ja": [
+      "アムステルダム 猫 ボート",
+      "猫の船 アムステルダム",
+      "ポーズンボート",
+      "アムステルダム 観光 猫",
+      "猫 保護施設 船"
+    ],
+    "ko": [
+      "암스테르담 고양이 보트",
+      "고양이 배",
+      "포즌보트",
+      "암스테르담 가볼만한곳",
+      "고양이 보호소 배"
+    ]
+  },
+  "aoshima-cat-island": {
+    "zh-hant": [
+      "青島貓島",
+      "愛媛貓島",
+      "青島貓咪",
+      "大洲青島",
+      "貓島絕育"
+    ],
+    "zh-hans": [
+      "青岛猫岛",
+      "爱媛猫岛",
+      "日本猫岛青岛",
+      "大洲青岛",
+      "青岛猫咪现状"
+    ],
+    "en": [
+      "Aoshima cat island",
+      "Aoshima Ehime cats",
+      "Japan cat island Aoshima",
+      "Aoshima cats neutered",
+      "how to get to Aoshima cat island"
+    ],
+    "ja": [
+      "青島 猫",
+      "猫島 愛媛",
+      "青島 猫 現在",
+      "青島 行き方",
+      "大洲 青島 猫"
+    ],
+    "ko": [
+      "아오시마 고양이 섬",
+      "에히메 고양이 섬",
+      "아오시마",
+      "일본 고양이 섬 아오시마",
+      "아오시마 가는 법"
+    ]
+  },
+  "cat-cafes-history": {
+    "zh-hant": [
+      "貓咪咖啡廳",
+      "世界第一間貓咖啡廳",
+      "貓咖啡廳由來",
+      "小貓花園",
+      "貓咖啡廳注意事項"
+    ],
+    "zh-hans": [
+      "猫咖",
+      "世界第一家猫咖",
+      "猫咖的由来",
+      "猫咖注意事项",
+      "猫咖动物福利"
+    ],
+    "en": [
+      "first cat cafe in the world",
+      "cat cafe history",
+      "oldest cat cafe Taipei",
+      "are cat cafes ethical",
+      "cat cafe etiquette"
+    ],
+    "ja": [
+      "猫カフェ 発祥",
+      "世界初の猫カフェ 台湾",
+      "猫カフェ 歴史",
+      "猫カフェ マナー",
+      "猫カフェ 選び方"
+    ],
+    "ko": [
+      "고양이 카페",
+      "세계 최초 고양이 카페",
+      "고양이 카페 유래",
+      "고양이 카페 에티켓",
+      "고양이 카페 동물복지"
+    ]
+  },
+  "cat-days-around-the-world": {
+    "zh-hant": [
+      "貓之日",
+      "國際貓咪日",
+      "222貓之日由來",
+      "世界貓節日期",
+      "美國國家貓日"
+    ],
+    "zh-hans": [
+      "猫之日",
+      "国际猫咪日",
+      "2月22日猫之日",
+      "世界猫节是哪天",
+      "8月8日国际猫日"
+    ],
+    "en": [
+      "International Cat Day",
+      "National Cat Day",
+      "cat day around the world",
+      "Japan cat day February 22",
+      "when is cat day"
+    ],
+    "ja": [
+      "猫の日 由来",
+      "猫の日 2月22日",
+      "国際猫の日 8月8日",
+      "世界の猫の日",
+      "猫の日 海外"
+    ],
+    "ko": [
+      "고양이의 날",
+      "세계 고양이의 날",
+      "국제 고양이의 날 8월 8일",
+      "일본 고양이의 날",
+      "고양이의 날 유래"
+    ]
+  },
+  "cat-shrines-japan": {
+    "zh-hant": [
+      "日本貓神社",
+      "貓神社",
+      "狛貓",
+      "貓寺",
+      "田代島貓神社"
+    ],
+    "zh-hans": [
+      "日本猫神社",
+      "猫神社",
+      "狛猫",
+      "猫寺",
+      "田代岛猫神社"
+    ],
+    "en": [
+      "cat shrine Japan",
+      "Japanese cat temple",
+      "Tashirojima cat shrine",
+      "komaneko guardian cats",
+      "Neko-dera Kyoto"
+    ],
+    "ja": [
+      "猫神社",
+      "猫 神社 御朱印",
+      "狛猫 京丹後",
+      "猫寺 京都",
+      "猫神様 丸森"
+    ],
+    "ko": [
+      "일본 고양이 신사",
+      "고양이 신사",
+      "고양이 절 교토",
+      "다시로지마 고양이 신사",
+      "고마네코"
+    ]
+  },
+  "cat-sith-legend": {
+    "zh-hant": [
+      "精靈貓",
+      "凱特西",
+      "蘇格蘭精靈貓",
+      "薩溫節傳說",
+      "Kellas貓"
+    ],
+    "zh-hans": [
+      "凯特西",
+      "精灵猫 传说",
+      "苏格兰精灵猫",
+      "萨温节 传说",
+      "凯拉斯猫"
+    ],
+    "en": [
+      "cat sith",
+      "cat sidhe legend",
+      "Scottish fairy cat",
+      "Kellas cat",
+      "cat sith Samhain"
+    ],
+    "ja": [
+      "ケット・シー",
+      "ケットシー 伝説",
+      "ケット・シー スコットランド",
+      "妖精猫",
+      "ケラス猫"
+    ],
+    "ko": [
+      "케트 시",
+      "케트시 전설",
+      "스코틀랜드 요정 고양이",
+      "켈라스 고양이",
+      "삼하인 전설"
+    ]
+  },
+  "cats-in-ancient-china": {
+    "zh-hant": [
+      "古代養貓",
+      "陸游貓詩",
+      "聘貓",
+      "狸奴",
+      "中國貓的歷史"
+    ],
+    "zh-hans": [
+      "古代养猫",
+      "陆游 猫 诗",
+      "聘猫",
+      "狸奴是什么意思",
+      "中国猫的历史"
+    ],
+    "en": [
+      "cats in ancient China",
+      "history of cats in China",
+      "Lu You cat poems",
+      "when did cats come to China",
+      "Chinese cat names ancient"
+    ],
+    "ja": [
+      "古代中国 猫",
+      "中国 猫 歴史",
+      "陸游 猫 詩",
+      "狸奴 意味",
+      "猫 中国 いつから"
+    ],
+    "ko": [
+      "고대 중국 고양이",
+      "중국 고양이 역사",
+      "육유 고양이 시",
+      "리노 고양이 뜻",
+      "중국 고양이 언제부터"
+    ]
+  },
+  "cats-in-literature": {
+    "zh-hant": [
+      "文學作品中的貓",
+      "我是貓夏目漱石",
+      "柴郡貓由來",
+      "艾略特貓詩集",
+      "大師與瑪格麗特黑貓"
+    ],
+    "zh-hans": [
+      "文学作品中的猫",
+      "我是猫 夏目漱石",
+      "柴郡猫的由来",
+      "艾略特 老负鼠的猫经",
+      "大师与玛格丽特 黑猫"
+    ],
+    "en": [
+      "famous cats in literature",
+      "I Am a Cat Natsume Soseki",
+      "Cheshire Cat origin",
+      "Old Possum's Book of Practical Cats",
+      "Behemoth cat Master and Margarita"
+    ],
+    "ja": [
+      "文学 猫 名作",
+      "吾輩は猫である モデル",
+      "チェシャ猫 由来",
+      "キャッツ 原作 エリオット",
+      "巨匠とマルガリータ 猫"
+    ],
+    "ko": [
+      "고양이 문학 작품",
+      "나는 고양이로소이다",
+      "체셔 고양이 유래",
+      "캣츠 원작 엘리엇",
+      "거장과 마르가리타 고양이"
+    ]
+  },
+  "cyprus-cat-monastery": {
+    "zh-hant": [
+      "賽普勒斯貓修道院",
+      "聖尼古拉斯貓修道院",
+      "賽普勒斯旅遊",
+      "貓抓蛇傳說",
+      "加塔角"
+    ],
+    "zh-hans": [
+      "塞浦路斯猫修道院",
+      "圣尼古拉斯猫修道院",
+      "塞浦路斯旅游",
+      "猫抓蛇传说",
+      "利马索尔景点"
+    ],
+    "en": [
+      "St Nicholas of the Cats monastery",
+      "Cyprus cat monastery",
+      "Cape Gata cats",
+      "Cyprus cats snakes legend",
+      "Akrotiri monastery cats"
+    ],
+    "ja": [
+      "キプロス 猫 修道院",
+      "猫の聖ニコラオス修道院",
+      "キプロス 猫",
+      "キプロス 観光",
+      "猫 蛇 伝説"
+    ],
+    "ko": [
+      "키프로스 고양이 수도원",
+      "성 니콜라스 고양이 수도원",
+      "키프로스 고양이",
+      "키프로스 여행",
+      "고양이 뱀 전설"
+    ]
+  },
+  "dick-whittington-cat": {
+    "zh-hant": [
+      "迪克惠廷頓",
+      "惠廷頓與貓",
+      "倫敦市長貓的故事",
+      "英國貓傳說",
+      "惠廷頓石"
+    ],
+    "zh-hans": [
+      "迪克惠廷顿",
+      "惠廷顿和他的猫",
+      "伦敦市长猫的故事",
+      "英国猫传说",
+      "惠廷顿石"
+    ],
+    "en": [
+      "dick whittington and his cat",
+      "dick whittington story",
+      "real richard whittington",
+      "whittington stone cat",
+      "turn again whittington"
+    ],
+    "ja": [
+      "ディック・ホイッティントン",
+      "ホイッティントンと猫",
+      "ロンドン市長 猫 物語",
+      "イギリス 猫 民話",
+      "ホイッティントン 実在"
+    ],
+    "ko": [
+      "딕 휘팅턴",
+      "휘팅턴과 고양이",
+      "런던 시장 고양이 이야기",
+      "영국 고양이 전설",
+      "휘팅턴 실존 인물"
+    ]
+  },
+  "famous-cat-lovers": {
+    "zh-hant": [
+      "愛貓名人",
+      "馬克吐溫的貓",
+      "邱吉爾的貓Jock",
+      "南丁格爾的貓",
+      "牛頓發明貓門"
+    ],
+    "zh-hans": [
+      "爱猫的名人",
+      "马克吐温 猫",
+      "丘吉尔的猫",
+      "南丁格尔 猫",
+      "牛顿发明猫洞"
+    ],
+    "en": [
+      "famous cat lovers",
+      "Mark Twain cats",
+      "Churchill cat Jock",
+      "Florence Nightingale cats",
+      "did Isaac Newton invent the cat flap"
+    ],
+    "ja": [
+      "猫好き 有名人",
+      "マーク・トウェイン 猫",
+      "チャーチル 猫 ジョック",
+      "ナイチンゲール 猫",
+      "ニュートン キャットドア"
+    ],
+    "ko": [
+      "고양이를 사랑한 유명인",
+      "마크 트웨인 고양이",
+      "처칠 고양이",
+      "나이팅게일 고양이",
+      "뉴턴 고양이 문"
+    ]
+  },
+  "greek-island-cats": {
+    "zh-hant": [
+      "希臘貓",
+      "希臘小島貓",
+      "伊茲拉島",
+      "聖托里尼貓",
+      "希臘流浪貓志工"
+    ],
+    "zh-hans": [
+      "希腊猫",
+      "希腊海岛猫",
+      "伊兹拉岛",
+      "圣托里尼猫",
+      "希腊流浪猫志愿者"
+    ],
+    "en": [
+      "greek island cats",
+      "cats of greece",
+      "santorini cats",
+      "hydra greece cats",
+      "volunteer with cats in greece"
+    ],
+    "ja": [
+      "ギリシャ 猫",
+      "ギリシャ 島 猫",
+      "サントリーニ 猫",
+      "イドラ島",
+      "ギリシャ 猫 ボランティア"
+    ],
+    "ko": [
+      "그리스 고양이",
+      "그리스 섬 고양이",
+      "산토리니 고양이",
+      "이드라섬",
+      "그리스 고양이 봉사"
+    ]
+  },
+  "hemingway-home-cats": {
+    "zh-hant": [
+      "海明威故居",
+      "海明威六趾貓",
+      "六趾貓",
+      "多趾貓",
+      "Key West 海明威"
+    ],
+    "zh-hans": [
+      "海明威故居",
+      "海明威六趾猫",
+      "六趾猫",
+      "多趾猫",
+      "基韦斯特海明威故居"
+    ],
+    "en": [
+      "hemingway house key west",
+      "hemingway cats",
+      "six toed cats key west",
+      "polydactyl cats",
+      "hemingway home and museum"
+    ],
+    "ja": [
+      "ヘミングウェイ 猫",
+      "ヘミングウェイの家 キーウェスト",
+      "6本指の猫",
+      "多指症 猫",
+      "ヘミングウェイ 六本指の猫"
+    ],
+    "ko": [
+      "헤밍웨이 고양이",
+      "헤밍웨이 하우스",
+      "육손이 고양이",
+      "다지증 고양이",
+      "키웨스트 헤밍웨이 생가"
+    ]
+  },
+  "hermitage-museum-cats": {
+    "zh-hant": [
+      "冬宮博物館的貓",
+      "艾米塔吉博物館貓",
+      "聖彼得堡貓",
+      "俄羅斯童話的貓",
+      "貓巴雲"
+    ],
+    "zh-hans": [
+      "冬宫博物馆的猫",
+      "艾尔米塔什 猫",
+      "圣彼得堡 猫",
+      "俄罗斯童话 猫",
+      "猫巴云"
+    ],
+    "en": [
+      "Hermitage Museum cats",
+      "Hermitage cats St Petersburg",
+      "Day of the Hermitage Cat",
+      "Kot Bayun",
+      "Russian folklore cats"
+    ],
+    "ja": [
+      "エルミタージュ美術館 猫",
+      "エルミタージュ 猫の日",
+      "サンクトペテルブルク 猫",
+      "ロシア 民話 猫",
+      "コト・バユン"
+    ],
+    "ko": [
+      "에르미타주 박물관 고양이",
+      "에르미타주 고양이의 날",
+      "상트페테르부르크 고양이",
+      "러시아 민담 고양이",
+      "코트 바윤"
+    ]
+  },
+  "king-sukjong-cat": {
+    "zh-hant": [
+      "肅宗的貓",
+      "金孫貓",
+      "朝鮮國王愛貓",
+      "韓國貓傳說",
+      "韓國古畫貓"
+    ],
+    "zh-hans": [
+      "肃宗的猫",
+      "金孙 猫",
+      "朝鲜国王 猫",
+      "韩国 猫 传说",
+      "韩国古画 猫"
+    ],
+    "en": [
+      "King Sukjong cat",
+      "Geumson cat",
+      "Joseon king cat story",
+      "cats in Korean folklore",
+      "Byeon Sang-byeok cat painting"
+    ],
+    "ja": [
+      "粛宗 猫",
+      "朝鮮王 猫 金孫",
+      "韓国 猫 伝説",
+      "朝鮮時代 猫",
+      "卞相璧 猫"
+    ],
+    "ko": [
+      "숙종 고양이",
+      "숙종 고양이 금손",
+      "조선 왕 고양이",
+      "한국 고양이 설화",
+      "변상벽 고양이 그림"
+    ]
+  },
+  "kishi-station-tama": {
+    "zh-hant": [
+      "貴志站",
+      "小玉站長",
+      "貓站長",
+      "和歌山電鐵",
+      "四玉站長"
+    ],
+    "zh-hans": [
+      "贵志站",
+      "小玉站长",
+      "猫站长",
+      "和歌山电铁",
+      "贵志站猫站长"
+    ],
+    "en": [
+      "Kishi Station cat",
+      "Tama stationmaster cat",
+      "Wakayama cat station",
+      "Yontama stationmaster",
+      "Kishigawa Line cat"
+    ],
+    "ja": [
+      "貴志駅 猫",
+      "たま駅長",
+      "よんたま駅長",
+      "貴志川線",
+      "ニタマ駅長"
+    ],
+    "ko": [
+      "기시역 고양이",
+      "고양이 역장",
+      "타마 역장",
+      "와카야마 전철",
+      "와카야마 고양이 역"
+    ]
+  },
+  "kotor-cats": {
+    "zh-hant": [
+      "科托爾貓",
+      "科托爾貓博物館",
+      "蒙特內哥羅貓",
+      "科托爾老城",
+      "黑山旅遊"
+    ],
+    "zh-hans": [
+      "科托尔猫",
+      "科托尔猫博物馆",
+      "黑山 猫城",
+      "科托尔古城",
+      "黑山旅游"
+    ],
+    "en": [
+      "Kotor cats",
+      "Kotor cat museum",
+      "Montenegro cats",
+      "Kotor old town",
+      "why are there so many cats in Kotor"
+    ],
+    "ja": [
+      "コトル 猫",
+      "コトル 猫博物館",
+      "モンテネグロ 猫",
+      "コトル 旧市街",
+      "コトル 観光"
+    ],
+    "ko": [
+      "코토르 고양이",
+      "코토르 고양이 박물관",
+      "몬테네그로 고양이",
+      "코토르 구시가지",
+      "몬테네그로 여행"
+    ]
+  },
+  "kuching-cat-city": {
+    "zh-hant": [
+      "古晉貓城",
+      "古晉貓博物館",
+      "古晉貓雕像",
+      "砂拉越旅遊",
+      "馬來西亞貓景點"
+    ],
+    "zh-hans": [
+      "古晋猫城",
+      "古晋猫博物馆",
+      "古晋猫雕像",
+      "砂拉越旅游",
+      "马来西亚猫景点"
+    ],
+    "en": [
+      "Kuching cat city",
+      "Kuching Cat Museum",
+      "Kuching cat statues",
+      "things to do in Kuching",
+      "why is Kuching called cat city"
+    ],
+    "ja": [
+      "クチン 猫の街",
+      "クチン 猫博物館",
+      "クチン 猫 像",
+      "サラワク 観光",
+      "マレーシア 猫 スポット"
+    ],
+    "ko": [
+      "쿠칭 고양이 도시",
+      "쿠칭 고양이 박물관",
+      "쿠칭 고양이 동상",
+      "쿠칭 여행",
+      "말레이시아 고양이 여행"
+    ]
+  },
+  "norse-cats-freyja": {
+    "zh-hant": [
+      "芙蕾雅的貓",
+      "北歐神話的貓",
+      "芙蕾雅貓車",
+      "挪威森林貓傳說",
+      "維京人養貓"
+    ],
+    "zh-hans": [
+      "芙蕾雅的猫",
+      "北欧神话 猫",
+      "芙蕾雅 猫拉的车",
+      "挪威森林猫 传说",
+      "维京人 猫"
+    ],
+    "en": [
+      "Freyja's cats",
+      "Norse mythology cats",
+      "Freyja cat chariot",
+      "Bygul and Trjegul",
+      "Norwegian forest cat legend"
+    ],
+    "ja": [
+      "フレイヤ 猫",
+      "北欧神話 猫",
+      "フレイヤ 猫の戦車",
+      "ノルウェージャンフォレストキャット 伝説",
+      "ヴァイキング 猫"
+    ],
+    "ko": [
+      "프레이야 고양이",
+      "북유럽 신화 고양이",
+      "프레이야 고양이 전차",
+      "노르웨이숲 고양이 전설",
+      "바이킹 고양이"
+    ]
+  },
+  "puss-in-boots-story": {
+    "zh-hant": [
+      "穿長靴的貓",
+      "穿長靴的貓故事",
+      "穿長靴的貓原著",
+      "貝洛童話",
+      "卡拉巴侯爵"
+    ],
+    "zh-hans": [
+      "穿靴子的猫",
+      "穿靴子的猫故事",
+      "穿靴子的猫原版",
+      "佩罗童话",
+      "卡拉巴侯爵"
+    ],
+    "en": [
+      "puss in boots original story",
+      "puss in boots fairy tale",
+      "puss in boots perrault",
+      "puss in boots origin",
+      "marquis of carabas"
+    ],
+    "ja": [
+      "長靴をはいた猫 原作",
+      "長靴をはいた猫 あらすじ",
+      "ペロー童話",
+      "長靴をはいた猫 グリム",
+      "カラバ侯爵"
+    ],
+    "ko": [
+      "장화 신은 고양이 원작",
+      "장화 신은 고양이 줄거리",
+      "페로 동화",
+      "장화 신은 고양이 동화",
+      "카라바 후작"
+    ]
+  },
+  "ships-cats-history": {
+    "zh-hant": [
+      "船貓",
+      "船上的貓",
+      "水手迷信貓",
+      "英國皇家海軍船貓",
+      "南極探險的貓"
+    ],
+    "zh-hans": [
+      "船猫",
+      "船上养猫",
+      "水手迷信猫",
+      "英国皇家海军船猫",
+      "南极探险的猫"
+    ],
+    "en": [
+      "ship's cat",
+      "ships cats history",
+      "sailors superstitions about cats",
+      "royal navy ship cat ban 1975",
+      "famous ship cats"
+    ],
+    "ja": [
+      "船猫",
+      "船乗り 猫 迷信",
+      "三毛猫 オス 船 縁起",
+      "南極 猫 タケシ",
+      "有名な船猫"
+    ],
+    "ko": [
+      "선박 고양이",
+      "배 고양이 역사",
+      "선원 고양이 미신",
+      "영국 해군 고양이",
+      "유명한 배 고양이"
+    ]
+  },
+  "tashirojima-cat-island": {
+    "zh-hant": [
+      "田代島",
+      "田代島貓神社",
+      "宮城貓島",
+      "石卷貓島",
+      "美與利大明神"
+    ],
+    "zh-hans": [
+      "田代岛",
+      "田代岛猫神社",
+      "宫城猫岛",
+      "石卷猫岛",
+      "日本猫岛田代岛"
+    ],
+    "en": [
+      "Tashirojima cat island",
+      "Tashirojima cat shrine",
+      "Japan cat island Miyagi",
+      "how to get to Tashirojima",
+      "Ishinomaki cat island"
+    ],
+    "ja": [
+      "田代島 猫",
+      "田代島 猫神社",
+      "猫の島 宮城",
+      "田代島 行き方",
+      "網地島ライン 田代島"
+    ],
+    "ko": [
+      "타시로지마",
+      "고양이 섬 일본",
+      "타시로지마 고양이 신사",
+      "미야기 고양이 섬",
+      "이시노마키 고양이 섬"
+    ]
+  },
+  "torre-argentina-cat-sanctuary": {
+    "zh-hant": [
+      "羅馬貓庇護所",
+      "銀塔廣場",
+      "Torre Argentina 貓",
+      "凱撒遇刺地點",
+      "羅馬看貓"
+    ],
+    "zh-hans": [
+      "罗马猫咪收容所",
+      "银塔广场",
+      "罗马猫咪保护区",
+      "凯撒遇刺地点",
+      "罗马旅游 猫"
+    ],
+    "en": [
+      "Torre Argentina cat sanctuary",
+      "Rome cat sanctuary",
+      "cats in Rome ruins",
+      "Largo di Torre Argentina cats",
+      "where Julius Caesar was killed"
+    ],
+    "ja": [
+      "ローマ 猫 保護区",
+      "トッレ・アルジェンティーナ 猫",
+      "ローマ 遺跡 猫",
+      "カエサル 暗殺 場所",
+      "ローマ 猫スポット"
+    ],
+    "ko": [
+      "로마 고양이 보호소",
+      "토레 아르젠티나 고양이",
+      "로마 유적 고양이",
+      "카이사르 암살 장소",
+      "로마 고양이 여행"
+    ]
+  },
+  "ypres-cat-parade": {
+    "zh-hant": [
+      "比利時貓節",
+      "伊珀爾貓節",
+      "丟貓節由來",
+      "Kattenstoet",
+      "貓咪遊行"
+    ],
+    "zh-hans": [
+      "比利时猫节",
+      "伊普尔猫节",
+      "扔猫节由来",
+      "Kattenstoet",
+      "猫咪游行"
+    ],
+    "en": [
+      "Kattenstoet",
+      "Ypres cat festival",
+      "Ieper cat parade 2027",
+      "cat throwing festival Belgium",
+      "Kattenstoet history"
+    ],
+    "ja": [
+      "イーペル 猫祭り",
+      "ベルギー 猫祭り",
+      "猫祭り 猫投げ",
+      "カッテンストゥット",
+      "イーペル 猫祭り 2027"
+    ],
+    "ko": [
+      "벨기에 고양이 축제",
+      "이프르 고양이 축제",
+      "카텐스토트",
+      "고양이 던지기 축제",
+      "이에퍼르 고양이 퍼레이드"
+    ]
+  }
 }
