@@ -8,7 +8,7 @@ keywords: siberian cat, siberian cat hypoallergenic, siberian cat personality, s
 draft: true
 ---
 
-A thick triple coat, a big fluffy tail and a ruff of fur around the chest like a scarf: the Siberian looks like it's always ready for winter. In Taiwan it's also often called the "Siberian Forest Cat," and it's Russia's national cat. You'll often hear online that "Siberian cats don't cause allergies," but that claim deserves a big question mark, and we'll explain why below.
+A thick triple coat, a big fluffy tail and a ruff of fur around the chest like a scarf: the Siberian looks like it's always ready for winter. In Taiwan it's also often called the "Siberian Forest Cat," and in Russia it's often seen as a symbol of the country (though it has no official designation). You'll often hear online that "Siberian cats don't cause allergies," but that claim deserves a big question mark, and we'll explain why below.
 
 This is the Siberian cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 

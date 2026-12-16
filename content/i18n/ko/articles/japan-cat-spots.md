@@ -18,7 +18,7 @@ draft: true
 
 <div class="compare">
 <div><div class="swatch" style="background:#bfe3dc"></div><h4>타시로지마</h4><p>미야기현 이시노마키시</p><p>이시노마키에서 배로 약 50분</p><p>섬에 고양이 신사가 있어요</p></div>
-<div><div class="swatch" style="background:#9fd3e6"></div><h4>아오시마</h4><p>에히메현 오즈시</p><p>나가하마항에서 배로 약 35분</p><p>배편이 아주 적고, 섬에 가게가 없어요</p></div>
+<div><div class="swatch" style="background:#9fd3e6"></div><h4>아오시마</h4><p>에히메현 오즈시</p><p>나가하마항에서 배로 약 35분</p><p>배편이 아주 적고, 섬에 가게가 없고, 고양이는 대부분 나이 든 고양이예요</p></div>
 <div><div class="swatch" style="background:#f7c873"></div><h4>고토쿠지</h4><p>도쿄도 세타가야구</p><p>미야노사카역에서 걸어서 약 5분</p><p>마네키네코가 한가득</p></div>
 </div>
 
@@ -34,7 +34,7 @@ draft: true
 
 ## 아오시마(에히메)
 
-에히메현 오즈시 앞바다, 세토내해에 있는 작은 섬이에요. 사람보다 고양이가 더 많아요.
+에히메현 오즈시 앞바다, 세토내해에 있는 작은 섬이에요. 한때는 고양이가 사람보다 몇 배나 많았어요. 2018년에 섬 고양이들이 모두 중성화 수술을 받았고, 지금은 주민 몇 분과 나이 든 고양이 50~60마리 정도만 남아 있어요. 2024년부터는 들어갈 수 없는 곳도 늘었어요. 섬의 내력과 지금 상황은 [아오시마, 고양이섬의 지금](/ko/aoshima-cat-island/)에 정리해 두었어요.
 
 JR 이요나가하마역 근처 나가하마항에서 배로 35분 정도예요. 배편이 하루에 몇 번 없어서 성수기에는 못 탈 수도 있고, 날씨가 나쁘면 운항을 안 하기도 하니 일정을 일찍 잡으세요.
 
@@ -42,7 +42,7 @@ JR 이요나가하마역 근처 나가하마항에서 배로 35분 정도예요.
 
 <span class="todo">【船班時間和票價出發前再確認一次，補在這裡。】</span>
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="먹이 시간에 골목으로 모여든 아오시마 고양이 수십 마리" loading="lazy"><figcaption>아오시마의 먹이 시간, 섬 고양이들이 거의 다 모였어요. 사진: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="먹이 시간에 골목으로 모여든 아오시마 고양이 수십 마리" loading="lazy"><figcaption>항구 옆에 모인 아오시마 고양이들(몇 년 전 사진이라, 지금은 섬에 고양이가 많이 줄었어요). 사진: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 마네키네코 가득한 고토쿠지(도쿄)
 

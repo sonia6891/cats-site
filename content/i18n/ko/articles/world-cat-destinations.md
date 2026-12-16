@@ -10,7 +10,7 @@ draft: true
 
 고양이가 조연이 아니라, 도시 전체, 섬 전체의 주인공인 곳들이 있어요.
 
-저희에게 가장 가까운 곳은 대만의 허우통이에요. 기차에서 내리면 바로 고양이마을이고, 골목에도, 계단에도, 다리 옆에도 고양이가 있어요. 조금 더 멀리 가면 일본에는 섬 전체가 고양이 세상인 타시로지마와 아오시마가 있고, 도쿄 시내에는 마네키네코가 가득한 고토쿠지가 있어요. 유럽으로 날아가면 이스탄불 고양이는 카페 의자에 앉아 바다를 보고, 그리스 섬 고양이는 파란 지붕 하얀 집 사이에서 낮잠을 자요. 로마 유적 옆에는 길고양이를 백 년 넘게 돌봐 온 보호소가 있고, 암스테르담 운하에는 고양이 배까지 떠 있어요.
+저희에게 가장 가까운 곳은 대만의 허우통이에요. 기차에서 내리면 바로 고양이마을이고, 골목에도, 계단에도, 다리 옆에도 고양이가 있어요. 조금 더 멀리 가면 일본에는 섬 전체가 고양이 세상인 타시로지마와 아오시마가 있고, 도쿄 시내에는 마네키네코가 가득한 고토쿠지가 있어요. 유럽으로 날아가면 이스탄불 고양이는 카페 의자에 앉아 바다를 보고, 그리스 섬 고양이는 파란 지붕 하얀 집 사이에서 낮잠을 자요. 로마 유적에는 길고양이들이 살고 그 옆에는 자원봉사자들이 고양이를 돌보는 보호소가 있고, 암스테르담 운하에는 고양이 배까지 떠 있어요.
 
 이 글은 그냥 '인증샷 리스트'가 아니에요. 정말 쓸모 있는 세계 고양이 여행 안내서로 정리하고 싶었어요. 장소마다 **볼거리가 뭔지, 가는 법(대략), 방문 매너, 가기 좋은 계절**을 분명하게 적었어요. 교통편, 요금, 운영 시간은 바뀌니 출발 전에 공식 정보나 현지 최신 정보를 다시 확인해 주세요. 이 글에 시간표를 정해 두지 않은 것도, 옛날 정보만 믿고 헛걸음하실까 봐서예요.
 
@@ -44,9 +44,9 @@ draft: true
 
 ### 3. 일본 · 아오시마(에히메현 오즈시)
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="먹이 시간에 골목으로 모여든 아오시마 고양이 수십 마리" loading="lazy"><figcaption>아오시마의 먹이 시간, 섬 고양이들이 거의 다 모였어요. 사진: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="먹이 시간에 골목으로 모여든 아오시마 고양이 수십 마리" loading="lazy"><figcaption>항구 옆에 모인 아오시마 고양이들(몇 년 전 사진이라, 지금은 섬에 고양이가 많이 줄었어요). 사진: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
-**볼거리**: 세토내해에 있는 작은 섬으로, '사람보다 고양이가 많은 섬'으로 유명해요. 북적이는 상점가는 없고, 매력은 고요함이에요. 항구, 비탈길, 오래된 집들 사이에서 고양이들이 느긋하게 햇볕을 쬐어요.
+**볼거리**: 세토내해에 있는 작은 섬으로, 한때 '사람보다 고양이가 많은 섬'으로 유명했어요. 2018년에 섬 고양이들이 모두 중성화 수술을 받았고, 지금은 주민 몇 분과 나이 든 고양이들만 남아 있어요. 최근에는 걸어 다닐 수 있는 곳도 줄었어요. 가 보고 싶다면 남의 집에 놀러 간다고 생각하고 조용히 둘러보기만 해 주세요. 지금 상황은 [아오시마 이야기](/ko/aoshima-cat-island/)에 정리해 두었어요.
 
 **가는 법(대략)**: 이요나가하마 일대 항구에서 배를 타요(보통 30분 남짓). 하루 배편이 아주 적고 성수기엔 꽉 찰 수도 있으니, 일찍 가서 줄을 서고 돌아오는 일정도 넉넉하게 잡아 두세요.
 
@@ -70,7 +70,7 @@ draft: true
 
 ### 5. 말레이시아 · 쿠칭 '고양이 도시'(사라왁)
 
-<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="쿠칭 시내의 고양이 가족 동상" loading="lazy"><figcaption>쿠칭의 고양이 가족 동상, '고양이 도시'의 가장 유명한 랜드마크예요. 사진: JKT-c / <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="쿠칭 시내의 고양이 가족 동상" loading="lazy"><figcaption>쿠칭 시내의 고양이 가족 동상, '고양이 도시'에서는 이런 고양이 동상을 어디서나 볼 수 있어요. 사진: JKT-c / <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 **볼거리**: 쿠칭이라는 이름은 말레이어로 '고양이'와 관련이 있어서, 도시 전체가 고양이를 마스코트로 삼고 있어요. 강변에는 고양이 동상이 있고, 시내에는 세계 각지의 고양이 유물, 예술, 이야기를 모은 고양이 박물관이 있어요. '고양이'를 도시 브랜드로 만든 몇 안 되는 곳이라, 아이와 함께하는 여행이나 고양이 덕후가 천천히 둘러보기 좋아요.
 
@@ -166,9 +166,9 @@ draft: true
 
 ### 13. 미국 · 키웨스트 헤밍웨이 옛집(플로리다주)
 
-<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="키웨스트 헤밍웨이 옛집의 하얀 저택과 정원" loading="lazy"><figcaption>헤밍웨이 옛집, 여섯 발가락 고양이 수십 마리가 사는 하얀 저택이에요. 사진: Acroterion / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="키웨스트 헤밍웨이 옛집의 하얀 저택과 정원" loading="lazy"><figcaption>헤밍웨이 옛집, 다지증 고양이들이 사는 하얀 저택이에요. 사진: Acroterion / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
 
-**볼거리**: 작가 헤밍웨이의 옛집과 정원에는 다지증(여섯 발가락) 고양이 수십 마리가 살고 있고, 그중 많은 고양이가 헤밍웨이가 키우던 고양이의 후손이에요. 가이드 투어에서 집의 역사와 고양이들을 소개해 주고, 초록 정원과 하얀 집이 사진도 정말 잘 나와서 고양이 덕후도 문학 덕후도 좋아할 곳이에요.
+**볼거리**: 작가 헤밍웨이의 옛집과 정원에는 고양이 60마리 가까이가 살고 있고, 그중 절반 정도가 다지증(여섯 발가락) 고양이예요. 옛집 측은 이 고양이들이 헤밍웨이가 키우던 여섯 발가락 고양이의 후손이라고 하지만, 이 말에 의문을 품는 사람도 있어요. 가이드 투어에서 집의 역사와 고양이들을 소개해 주고, 초록 정원과 하얀 집이 사진도 정말 잘 나와서 고양이 덕후도 문학 덕후도 좋아할 곳이에요.
 
 **가는 법(대략)**: 키웨스트로 바로 날아가거나, 플로리다에서 바다를 건너는 도로를 따라 운전해서 가요. 옛집은 구시가지에서 걸어갈 수 있는 곳에 있고, 입장권과 가이드 투어는 공식 홈페이지 공지를 기준으로 하세요. 이 글에는 가격을 정해 두지 않았어요.
 

@@ -18,7 +18,7 @@ draft: true
 
 <div class="compare">
 <div><div class="swatch" style="background:#bfe3dc"></div><h4>田代島</h4><p>宮城県石巻市</p><p>石巻から船で約 50 分</p><p>島に猫神社があります</p></div>
-<div><div class="swatch" style="background:#9fd3e6"></div><h4>青島</h4><p>愛媛県大洲市</p><p>長浜港から船で約 35 分</p><p>船の便が少なく、島にお店はありません</p></div>
+<div><div class="swatch" style="background:#9fd3e6"></div><h4>青島</h4><p>愛媛県大洲市</p><p>長浜港から船で約 35 分</p><p>船の便が少なく、島にお店はなく、猫はほとんどが年をとった猫です</p></div>
 <div><div class="swatch" style="background:#f7c873"></div><h4>豪徳寺</h4><p>東京都世田谷区</p><p>宮の坂駅から徒歩約 5 分</p><p>招き猫がずらり</p></div>
 </div>
 
@@ -34,7 +34,7 @@ draft: true
 
 ## 猫の島・青島（愛媛）
 
-愛媛県大洲市の沖、瀬戸内海に浮かぶ小さな島で、人より猫のほうが多い島です。
+愛媛県大洲市の沖、瀬戸内海に浮かぶ小さな島で、かつては人の何倍も猫がいました。2018年に島の猫はすべて不妊・去勢手術を受け、今は数人の住民と50〜60匹ほどの年をとった猫が残るだけで、2024年からは立ち入れない場所も増えています。島の成り立ちと今のようすは [青島：猫島の今](/ja/aoshima-cat-island/) にまとめました。
 
 JR伊予長浜駅の近くにある長浜港から、船で約 35 分。船は1日の便数がとても少なく、混む時期には乗れないこともありますし、天気が悪いと欠航になることもあるので、早めに予定を立てておきましょう。
 
@@ -42,7 +42,7 @@ JR伊予長浜駅の近くにある長浜港から、船で約 35 分。船は1�
 
 <span class="todo">【船班時間和票價出發前再確認一次，補在這裡。】</span>
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島のエサやりの時間、路地に数十匹の猫が集まっている" loading="lazy"><figcaption>青島のエサやりの時間。島の猫たちがほぼ全員集合です。写真：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島のエサやりの時間、路地に数十匹の猫が集まっている" loading="lazy"><figcaption>港に集まる青島の猫たち（数年前の写真で、今は島の猫はだいぶ少なくなっています）。写真：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 豪徳寺の招き猫（東京）
 

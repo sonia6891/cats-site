@@ -10,7 +10,7 @@ draft: true
 
 In some places, cats aren't the supporting cast. They're the stars of the whole town or the whole island.
 
-The first one you might know is Houtong, the closest to us here in Taiwan: step off the train and you're in the cat village, with cats in the alleys, on the stairs and by the bridge. Go a little further and Japan has Tashirojima and Aoshima, cat islands where the whole island belongs to the cats, plus Gotokuji in the middle of Tokyo, packed with maneki-neko. Fly to Europe and you'll find Istanbul's cats sitting on café chairs looking out at the sea, cats on the Greek islands napping between blue-and-white houses, a sanctuary next to ancient ruins in Rome that has been caring for street cats for over a hundred years, and even a cat boat floating on the canals of Amsterdam.
+The first one you might know is Houtong, the closest to us here in Taiwan: step off the train and you're in the cat village, with cats in the alleys, on the stairs and by the bridge. Go a little further and Japan has Tashirojima and Aoshima, cat islands where the whole island belongs to the cats, plus Gotokuji in the middle of Tokyo, packed with maneki-neko. Fly to Europe and you'll find Istanbul's cats sitting on café chairs looking out at the sea, cats on the Greek islands napping between blue-and-white houses, street cats living among the ancient ruins of Rome, with a sanctuary right beside them where volunteers look after them, and even a cat boat floating on the canals of Amsterdam.
 
 This isn't just a list of places to check off. We wanted to put together a world tour of places to see cats that you can actually use. For each place we spell out **what there is to see, how to get there (the basics), visiting etiquette, and what season suits it best**. Transport schedules, ticket prices and opening hours change, so check the official or latest local information before you go. We don't list fixed schedules here precisely because we don't want you making a wasted trip based on old information.
 
@@ -44,9 +44,9 @@ We'll start in Asia, loop around Europe, then head to the Americas and Africa / 
 
 ### 3. Aoshima, Japan (Ozu, Ehime Prefecture)
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="Feeding time on Aoshima, with dozens of cats gathered in a lane" loading="lazy"><figcaption>Feeding time on Aoshima, when just about every cat on the island shows up. Photo: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="Feeding time on Aoshima, with dozens of cats gathered in a lane" loading="lazy"><figcaption>Aoshima's cats gathered by the harbor (this photo is from a few years ago, and there are fewer cats on the island now). Photo: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
-**What to see**: a small island in the Seto Inland Sea, famous for having "more cats than people." There's no busy shopping street. The charm is in the quiet: around the port, the slopes and the old houses, groups of cats lounge in the sun.
+**What to see**: a small island in the Seto Inland Sea that was once famous for having "more cats than people." In 2018 all the cats on the island were neutered, and now only a few residents and a group of older cats remain, and in recent years there are fewer places you can walk. If you go, think of it as visiting someone else's home, and just look around quietly. We cover how things stand now in our [in-depth Aoshima post](/en/aoshima-cat-island/).
 
 **Getting there (the basics)**: take a boat from the port around Iyo-Nagahama (usually somewhere over thirty minutes). There are very few sailings a day and boats can fill up in peak season, so we suggest getting there early to line up and leaving yourself some flexibility for the trip back.
 
@@ -70,7 +70,7 @@ We'll start in Asia, loop around Europe, then head to the Americas and Africa / 
 
 ### 5. Kuching, "Cat City," Malaysia (Sarawak)
 
-<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="A cat family statue in downtown Kuching" loading="lazy"><figcaption>Kuching's cat family statue, the best-known landmark in "Cat City." Photo: JKT-c / <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="A cat family statue in downtown Kuching" loading="lazy"><figcaption>A cat family statue in downtown Kuching. In "Cat City," you'll see cat statues like this all over. Photo: JKT-c / <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 **What to see**: the name Kuching is linked to the word for "cat" in Malay, and the whole city uses the cat as its mascot. There are cat statues along the riverfront and a cat museum in town that collects cat artifacts, art and stories from all over the world. It's one of the few places that has turned "cat" into a city brand, and it's great for families and cat fans to explore at a slow pace.
 
@@ -166,9 +166,9 @@ We'll start in Asia, loop around Europe, then head to the Americas and Africa / 
 
 ### 13. Hemingway Home, Key West, USA (Florida)
 
-<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="The white house and garden of the Hemingway Home in Key West" loading="lazy"><figcaption>The Hemingway Home, a white house where dozens of six-toed cats live. Photo: Acroterion / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="The white house and garden of the Hemingway Home in Key West" loading="lazy"><figcaption>The Hemingway Home, the white house where a colony of polydactyl cats lives. Photo: Acroterion / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
 
-**What to see**: dozens of polydactyl (six-toed) cats live in the writer Hemingway's former home and garden, and many of them are descendants of the cats Hemingway kept. The guided tour covers the history of the house and the cats, and the green garden and white house are very photogenic. Cat fans and literature fans will both love it.
+**What to see**: nearly 60 cats live in the writer Hemingway's former home and garden, and about half of them are polydactyl (six-toed) cats. The museum says they're descendants of Hemingway's six-toed cat from back then, though some people have doubts about that claim. The guided tour covers the history of the house and the cats, and the green garden and white house are very photogenic. Cat fans and literature fans will both love it.
 
 **Getting there (the basics)**: fly into Key West, or drive from elsewhere in Florida along the highway that crosses the sea. The house is within walking distance in the old town. For tickets and tours, go by what the official website posts. We don't list fixed prices here.
 

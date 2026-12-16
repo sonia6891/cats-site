@@ -10,7 +10,7 @@ draft: true
 
 猫が脇役ではなく、街や島まるごとの主役になっている場所があります。
 
-最初に知るのは、わたしたちにいちばん近い猴硐（ホウトン）かもしれません。電車を降りればそこは猫村で、路地にも階段にも橋のそばにも猫がいます。もう少し足をのばせば、日本には島じゅう猫だらけの田代島や青島があり、東京の街なかには招き猫がずらりと並ぶ豪徳寺があります。ヨーロッパへ飛べば、イスタンブールの猫はカフェの椅子に座って海をながめ、ギリシャの島の猫は青と白の家々のあいだで昼寝をし、ローマの遺跡のそばには外猫の世話を百年以上続けている保護施設があって、アムステルダムの運河には猫のボートまで浮かんでいます。
+最初に知るのは、わたしたちにいちばん近い猴硐（ホウトン）かもしれません。電車を降りればそこは猫村で、路地にも階段にも橋のそばにも猫がいます。もう少し足をのばせば、日本には島じゅう猫だらけの田代島や青島があり、東京の街なかには招き猫がずらりと並ぶ豪徳寺があります。ヨーロッパへ飛べば、イスタンブールの猫はカフェの椅子に座って海をながめ、ギリシャの島の猫は青と白の家々のあいだで昼寝をし、ローマの遺跡には外猫が暮らしていて、そのすぐそばにはボランティアが猫たちの世話をする保護施設があり、アムステルダムの運河には猫のボートまで浮かんでいます。
 
 この記事は、ただの「スポットめぐりリスト」ではありません。本当に使える世界めぐりのガイドにしたくて、どの場所も**見どころ、行き方（基本）、訪れるときのマナー、おすすめの季節**をはっきり書きました。交通の便や料金、開いている時間は変わることがあるので、出発前に必ず公式や現地の最新情報を確認してください。この記事で便の時刻を決めて書いていないのは、古い情報のまま出かけて無駄足になってほしくないからです。
 
@@ -44,9 +44,9 @@ draft: true
 
 ### 3. 日本・青島（愛媛県大洲市）
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島のエサやりの時間、路地に数十匹の猫が集まっている" loading="lazy"><figcaption>青島のエサやりの時間。島の猫たちがほぼ全員集合です。写真：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島のエサやりの時間、路地に数十匹の猫が集まっている" loading="lazy"><figcaption>港に集まる青島の猫たち（数年前の写真で、今は島の猫はだいぶ少なくなっています）。写真：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
-**見どころ**：瀬戸内海に浮かぶ小さな島で、「人より猫のほうが多い」ことで知られています。にぎやかな商店街はなく、魅力はその静けさ。港や坂道、古い家々のあいだで、猫たちが思い思いに日なたぼっこをしています。
+**見どころ**：瀬戸内海に浮かぶ小さな島で、かつては「人より猫のほうが多い」ことで知られていました。2018年に島の猫はすべて不妊・去勢手術を受け、今は数人の住民と年をとった猫たちが残るだけで、ここ数年は歩ける場所も少なくなっています。行くなら、よその人の家におじゃまするつもりで、静かに見守るだけにしましょう。今のようすは [青島の記事](/ja/aoshima-cat-island/) にまとめています。
 
 **行き方（基本）**：伊予長浜あたりの港から船で渡ります（一般的には30分あまり）。1日の便数がとても少なく、混む時期は満員になることもあるので、早めに行って並び、帰りの予定にも余裕を持たせておくのがおすすめです。
 
@@ -70,7 +70,7 @@ draft: true
 
 ### 5. マレーシア・クチン「猫の街」（サラワク州）
 
-<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="クチン市内にある猫の家族の像" loading="lazy"><figcaption>クチンの猫の家族の像。「猫の街」でいちばん有名なランドマークです。写真：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="クチン市内にある猫の家族の像" loading="lazy"><figcaption>クチン市内の猫の家族の像。「猫の街」では、こんな猫の像をあちこちで見かけます。写真：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 **見どころ**：クチンという名前はマレー語の「猫」と関係があって、街全体が猫をマスコットにしています。川沿いには猫の像があり、市内には世界中の猫にまつわる品やアート、物語を集めた猫の博物館もあります。「猫」を街のブランドにしている数少ない場所で、親子連れや猫好きがのんびり見て回るのにぴったりです。
 
@@ -166,9 +166,9 @@ draft: true
 
 ### 13. アメリカ・キーウェストのヘミングウェイの家（フロリダ州）
 
-<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="キーウェストのヘミングウェイの家の白い洋館と庭" loading="lazy"><figcaption>ヘミングウェイの家。数十匹の六本指の猫が暮らす白い洋館です。写真：Acroterion／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="キーウェストのヘミングウェイの家の白い洋館と庭" loading="lazy"><figcaption>ヘミングウェイの家。多指症の猫たちが暮らす白い洋館です。写真：Acroterion／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
 
-**見どころ**：作家ヘミングウェイの旧邸と庭には、数十匹の多指症（六本指）の猫が暮らしていて、その多くはヘミングウェイが当時飼っていた猫の子孫です。ガイドツアーでは旧邸の歴史や猫たちのことを紹介してくれます。庭の緑と白い家はとても写真映えして、猫好きにも文学好きにも喜ばれる場所です。
+**見どころ**：作家ヘミングウェイの旧邸と庭には60匹近くの猫が暮らしていて、そのおよそ半分が多指症（六本指）の猫です。旧邸では、ヘミングウェイが当時飼っていた六本指の猫の子孫だと説明していますが、この話を疑う声もあります。ガイドツアーでは旧邸の歴史や猫たちのことを紹介してくれます。庭の緑と白い家はとても写真映えして、猫好きにも文学好きにも喜ばれる場所です。
 
 **行き方（基本）**：飛行機でキーウェストへ行くか、フロリダから海の上を渡るハイウェイを車で走って向かいます。旧邸は旧市街の歩ける範囲にあり、入場料やガイドツアーについては公式サイトの案内を確認してください。この記事では決まった料金は書いていません。
 

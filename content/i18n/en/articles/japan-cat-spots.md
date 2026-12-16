@@ -18,7 +18,7 @@ Japan has quite a few places that are all about cats. This post rounds up three 
 
 <div class="compare">
 <div><div class="swatch" style="background:#bfe3dc"></div><h4>Tashirojima</h4><p>Ishinomaki, Miyagi Prefecture</p><p>About 50 min by boat from Ishinomaki</p><p>Has a cat shrine on the island</p></div>
-<div><div class="swatch" style="background:#9fd3e6"></div><h4>Aoshima</h4><p>Ozu, Ehime Prefecture</p><p>About 35 min by boat from Nagahama Port</p><p>Very few boats, no shops on the island</p></div>
+<div><div class="swatch" style="background:#9fd3e6"></div><h4>Aoshima</h4><p>Ozu, Ehime Prefecture</p><p>About 35 min by boat from Nagahama Port</p><p>Very few boats, no shops on the island, mostly older cats</p></div>
 <div><div class="swatch" style="background:#f7c873"></div><h4>Gotokuji</h4><p>Setagaya, Tokyo</p><p>About 5 min walk from Miyanosaka Station</p><p>Maneki-neko everywhere</p></div>
 </div>
 
@@ -34,7 +34,7 @@ From Ishinomaki, take the Ajishima Line (網地島ライン) boat. The ride is a
 
 ## Aoshima Cat Island (Ehime)
 
-A small island in the Seto Inland Sea, off the coast of Ozu in Ehime Prefecture, where cats outnumber people.
+A small island in the Seto Inland Sea, off the coast of Ozu in Ehime Prefecture, where cats once outnumbered people several times over. In 2018 all the cats on the island were neutered, and now only a few residents and about 50 to 60 older cats remain, and since 2024 more areas have been closed off. We cover its history and how things stand now in [Aoshima, the Cat Island Today](/en/aoshima-cat-island/).
 
 Boats leave from Nagahama Port, near JR Iyo-Nagahama Station, and the ride is about 35 minutes. There are very few sailings a day, so in peak season you might not get a spot, and the boat doesn't run in bad weather either. Plan to get there early.
 
@@ -42,7 +42,7 @@ Boats leave from Nagahama Port, near JR Iyo-Nagahama Station, and the ride is ab
 
 <span class="todo">【船班時間和票價出發前再確認一次，補在這裡。】</span>
 
-<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="Feeding time on Aoshima, with dozens of cats gathered in a lane" loading="lazy"><figcaption>Feeding time on Aoshima, when just about every cat on the island shows up. Photo: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="Feeding time on Aoshima, with dozens of cats gathered in a lane" loading="lazy"><figcaption>Aoshima's cats gathered by the harbor (this photo is from a few years ago, and there are fewer cats on the island now). Photo: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## Gotokuji Temple (Tokyo)
 
