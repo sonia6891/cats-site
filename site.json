@@ -1,0 +1,26 @@
+{
+  "name": "這群喵在幹嘛?",
+  "tagline": "養貓的日常、真的用過的東西，還有跟貓有關的地方",
+  "description": "養貓新手需要的東西、用品心得和貓咪景點整理。",
+  "url": "https://cats.pocketjoystudio.com",
+  "noindex": true,
+  "showDrafts": true,
+  "disclosureShort": "部分連結是合作連結，你透過連結購買，我們可能會拿到一點分潤，價格不會因此變貴。",
+  "categories": [
+    {
+      "slug": "supplies",
+      "name": "養貓好物",
+      "description": "貓砂、飼料、飲水機這些每天都會用到的東西，買之前可以先看看。"
+    },
+    {
+      "slug": "places",
+      "name": "貓咪景點",
+      "description": "貓村、貓咖啡廳、有貓的地方，怎麼去、怎麼玩。"
+    },
+    {
+      "slug": "life",
+      "name": "養貓日常",
+      "description": "新手養貓、租屋養貓、上班族養貓會遇到的事。"
+    }
+  ]
+}
