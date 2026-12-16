@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 랙돌 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="파란 눈의 포인트 컬러 랙돌" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Ragdoll_Cat_Eyes_ACAS-RG-5.jpg/1280px-Ragdoll_Cat_Eyes_ACAS-RG-5.jpg" alt="랙돌의 파란 눈" loading="lazy"><figcaption>랙돌의 파란 눈. 사진: Shadowmeld Photography / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Ragdoll_Cat_Eyes_ACAS-RG-5.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 랙돌은 어떻게 생겨났을까?
 

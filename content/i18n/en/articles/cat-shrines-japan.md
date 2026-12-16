@@ -12,7 +12,7 @@ At a Japanese shrine, there's usually a pair of komainu guardian lion-dogs at th
 
 In this post we've gathered a few shrines and temples connected to cats, and for each one we'll tell the legend first, then what can actually be checked. The stories of Gōtoku-ji and Imado Shrine, the birthplaces of the maneki-neko, are already in [The Story Behind the Maneki-neko](/en/maneki-neko-legend/), so we won't repeat them here. Instead, we'll take you to places fewer people talk about.
 
-<figure class="illust wide"><img src="/img/ill-cat-shrines-japan-1.svg" alt="Calico cat, stone cat and ema at a shrine" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Calico_cat_on_a_bridge_in_a_shrine_in_Japan_%2856%29.jpg/1280px-Calico_cat_on_a_bridge_in_a_shrine_in_Japan_%2856%29.jpg" alt="A calico cat on a bridge at a shrine in Japan" loading="lazy"><figcaption>A calico cat on a bridge at a shrine in Japan. Photo: Savannah Rivka / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Calico_cat_on_a_bridge_in_a_shrine_in_Japan_%2856%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Why Do People in Japan Worship Cats? Silkworms, Fish and Mice
 

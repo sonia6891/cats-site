@@ -34,7 +34,7 @@ keywords: 猫好き プレゼント, 猫 グッズ ギフト
 <li><img src="/img/i-plane.svg" alt=""><b>猫スポットへの旅</b><span>一緒に猫に会いに行く</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="猫のマグやトートなどの雑貨" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Day8_cat_attack.jpg/1280px-Day8_cat_attack.jpg" alt="おもちゃに飛びつく猫" loading="lazy"><figcaption>おもちゃに飛びつく猫。写真：Rachel Hofton／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Day8_cat_attack.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 

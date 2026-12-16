@@ -59,7 +59,7 @@ draft: true
 
 剛回家的貓通常會先躲起來，這很正常。準備一個紙箱或有蓋的窩，讓牠有安全感，不要硬把牠拉出來。
 
-<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="從紙箱裡探出頭的黑白貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cat_into_the_box.jpg/1280px-Cat_into_the_box.jpg" alt="鑽進紙箱裡的貓" loading="lazy"><figcaption>鑽進紙箱裡的貓。照片：公有領域／<a href="https://commons.wikimedia.org/wiki/File:Cat_into_the_box.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 第一週要做的事
 

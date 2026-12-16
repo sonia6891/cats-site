@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 러시안 블루 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-russian-blue-1.svg" alt="창가에 앉은 초록 눈 러시안 블루" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Russian_Blue_Cat_Looking_Up.jpg/1280px-Russian_Blue_Cat_Looking_Up.jpg" alt="위를 올려다보는 러시안 블루" loading="lazy"><figcaption>위를 올려다보는 러시안 블루. 사진: Buls1585 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_Looking_Up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 러시안 블루는 어떻게 생겨났을까?
 
@@ -72,7 +72,7 @@ draft: true
 
 러시안 블루는 어디서나 볼 수 있는 품종은 아니지만, 보호소나 임시 보호처에도 가끔 회청색 품종묘나 러시안 블루 피가 섞인 고양이가 있어요. [믹스묘](/ko/mixed-breed-cats/)도 살펴보세요. 회색 믹스묘도 똑같이 조용하고 귀엽고, 성격도 아주 다양해요. 꼭 분양받아야 한다면, 부모 고양이와 건강검진 기록을 보여 주는 합법적인 브리더를 찾으시고, '순종'이라는 말만 보고 고르지 마세요.
 
-<figure class="illust"><img src="/img/ill-russian-blue-2.svg" alt="창가 선반에 앉은 초록 눈 러시안블루" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Russian_Blue_Cat_American_type.jpg/1280px-Russian_Blue_Cat_American_type.jpg" alt="러시안 블루" loading="lazy"><figcaption>러시안 블루. 사진: Doug Miller / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_American_type.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 자주 묻는 질문
 

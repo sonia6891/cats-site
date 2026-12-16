@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のトンキニーズ編です。
 
-<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="青緑の目でのぞくトンキニーズ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tonkinese_Cat_-_Leo.jpg/1280px-Tonkinese_Cat_-_Leo.jpg" alt="トンキニーズのレオ" loading="lazy"><figcaption>トンキニーズのレオ。写真：Luigi Leahy／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tonkinese_Cat_-_Leo.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## トンキニーズはどうやって生まれたの？
 
@@ -78,7 +78,7 @@ draft: true
 
 トンキニーズは台湾ではとても珍しい品種ですが、台湾の保護施設や預かりボランティアのところには、シャムの血が入った猫がよくいて、なかにはきれいな淡いグラデーションの毛を持つ子もいます。[ミックス猫](/ja/mixed-breed-cats/) にも、元気で人が大好きな子はたくさんいます。どうしても買う場合は、親猫の遺伝子検査や健康の記録を見せてくれる、きちんとしたブリーダーを選びましょう。
 
-<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="ミンク、ポイント、ソリッドのトンキニーズ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tonkinese_cats_asleep.jpg/1280px-Tonkinese_cats_asleep.jpg" alt="一緒に眠る2匹のトンキニーズ" loading="lazy"><figcaption>一緒に眠る2匹のトンキニーズ。写真：Angela Thomas／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tonkinese_cats_asleep.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

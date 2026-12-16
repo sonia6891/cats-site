@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のメインクーン編です。
 
-<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="耳の飾り毛とふさふさ尻尾のメインクーン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Maine_Coon_male_NO_Sigdalskauen_Balder.jpg/1280px-Maine_Coon_male_NO_Sigdalskauen_Balder.jpg" alt="ノルウェーのオスのメインクーン。耳先の飾り毛" loading="lazy"><figcaption>ノルウェーのオスのメインクーン。耳先の飾り毛。写真：T. Bjornstad／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Maine_Coon_male_NO_Sigdalskauen_Balder.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## メインクーンはどうやって生まれたの？
 

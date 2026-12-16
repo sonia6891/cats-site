@@ -40,7 +40,7 @@ The number of cats keeps changing. Depending on the year and the source, you'll 
 
 It hasn't always been smooth sailing. In 2012, the archaeological authorities asked the sanctuary to move out of the ruins, which caused a big backlash. Reportedly more than 30,000 people signed a petition for it to stay. In the end the two sides reached a compromise, and the sanctuary stayed.
 
-<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="Cats napping on Roman ruin columns" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg/1280px-Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg" alt="Cats among the ruins of Largo di Torre Argentina, Rome" loading="lazy"><figcaption>Cats among the ruins of Largo di Torre Argentina, Rome. Photo: Andy Rusch / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Getting There and When to Go
 

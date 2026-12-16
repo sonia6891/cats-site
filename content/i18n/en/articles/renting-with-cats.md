@@ -32,7 +32,7 @@ If you rent and have a cat, it's best to **be upfront with your landlord from th
 
 Scratching is pure instinct, and scolding won't help. The trick is to give them **something better to scratch**. Try both upright and flat scratchers and see which kind your cat likes.
 
-<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="Tabby stretching on a scratching post" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Homemade_scratching_post.jpg" alt="A homemade scratching post" loading="lazy"><figcaption>A homemade scratching post. Photo: Jess / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Homemade_scratching_post.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ Most of the smell comes from the litter box.
 
 If anything's damaged, talk it through with your landlord: will you hire someone to fix it, or will it come out of your deposit? Agree on that first, then deal with it.
 
-<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="Cat napping in its bed among moving boxes" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cat-sleeping-curled-up.jpg/1280px-Cat-sleeping-curled-up.jpg" alt="A cat sleeping curled up" loading="lazy"><figcaption>A cat sleeping curled up. Photo: Sonkiki / <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat-sleeping-curled-up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

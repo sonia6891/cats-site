@@ -12,7 +12,7 @@ draft: true
 
 [世界の猫スポットまとめ](/ja/world-cat-destinations/) では、サントリーニ島とイドラ島の見どころをすでに紹介しました。この記事では、もう一歩ふみこんでみます。きれいな写真の外側で、猫たちはふだんどんなふうに暮らしているのか。誰が世話をしているのか。旅人の私たちは、どうすれば本当に力になれるのか。
 
-<figure class="illust wide"><img src="/img/ill-greek-island-cats-1.svg" alt="青と白の家と海辺にいる二匹の猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chora_of_Mykonos_cat.jpg/1280px-Chora_of_Mykonos_cat.jpg" alt="ギリシャ・ミコノス島の旧市街の猫" loading="lazy"><figcaption>ギリシャ・ミコノス島の旧市街の猫。写真：Radosław Botev／<a href="https://creativecommons.org/licenses/by/3.0/pl/">CC BY 3.0 pl</a>／<a href="https://commons.wikimedia.org/wiki/File:Chora_of_Mykonos_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ギリシャの島にはなぜ猫が多いの？
 

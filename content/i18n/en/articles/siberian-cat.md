@@ -12,7 +12,7 @@ A thick triple coat, a big fluffy tail and a ruff of fur around the chest like a
 
 This is the Siberian cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-siberian-cat-1.svg" alt="Fluffy Siberian with a big tail in snow" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Siberian_cat_in_summercoat.JPG/1280px-Siberian_cat_in_summercoat.JPG" alt="A Siberian in its summer coat" loading="lazy"><figcaption>A Siberian in its summer coat. Photo: Roswitha Budde / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Siberian_cat_in_summercoat.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Siberian Cat Come From?
 

@@ -12,7 +12,7 @@ draft: true
 
 おとぎ話のようですが、主人公は実在の人物です。ただ、本当の彼と物語のなかの彼は、ほとんど別人といっていいくらい。この記事では、まずおなじみの伝説を紹介し、次に歴史上のリチャード・ホイッティントンを見て、最後にこの猫がどうやって彼に「くっついた」のかをお話しします。
 
-<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="屋根の上から街を眺める猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dick_Whittington%E2%80%99s_Cat_in_London.jpg/1280px-Dick_Whittington%E2%80%99s_Cat_in_London.jpg" alt="ロンドン・ハイゲートの丘のふもとにあるウィッティントンの猫の像" loading="lazy"><figcaption>ロンドン・ハイゲートの丘のふもとにあるウィッティントンの猫の像。写真：Felipe Tofani／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Dick_Whittington%E2%80%99s_Cat_in_London.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## イギリスの猫の民話：一匹の猫が変えた人生
 

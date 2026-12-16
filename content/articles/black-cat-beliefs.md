@@ -12,7 +12,7 @@ draft: true
 
 答案其實要看你在哪裡長大。同樣一身黑毛，在某些地方被當成女巫的同伴，在另一些地方卻是船員、商家搶著要的幸運符。這篇我們繞地球一圈，看看黑貓在各地的名聲，最後也聊聊現實中黑貓面對的處境。先說好：下面說的都是**各地流傳的說法**，不是科學事實——黑貓就是貓，牠不管運氣，只管討摸。
 
-<figure class="illust"><img src="/img/ill-black-cat-beliefs-1.svg" alt="月光下坐在坐墊上的黃眼黑貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Yellow-eyed_Black_Cat.jpg/1280px-Yellow-eyed_Black_Cat.jpg" alt="黃眼睛的黑貓" loading="lazy"><figcaption>黃眼睛的黑貓。照片：Mcheer372／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Yellow-eyed_Black_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 歐洲：黑貓怎麼和女巫綁在一起？
 

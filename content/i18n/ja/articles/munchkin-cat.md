@@ -12,7 +12,7 @@ draft: true
 
 この記事では、マンチカンの由来、短足のしくみ、健康をめぐる議論をまとめました。判断はみなさん自身でしてみてください。この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のマンチカン編です。
 
-<figure class="illust wide"><img src="/img/ill-munchkin-cat-1.svg" alt="後ろ足で立ち上がる短足マンチカン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Munchkin_cat_2_%28cropped%29.jpg/1280px-Munchkin_cat_2_%28cropped%29.jpg" alt="短い足のマンチカン" loading="lazy"><figcaption>短い足のマンチカン。写真：Tasy Hong／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Munchkin_cat_2_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## マンチカンはどうやって生まれたの？
 

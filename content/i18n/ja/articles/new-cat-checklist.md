@@ -59,7 +59,7 @@ keywords: 猫 飼い始め 必要なもの, 子猫 準備, 猫 初心者
 
 家に来たばかりの猫は、まずどこかに隠れることが多いです。これはごく普通のこと。段ボール箱や屋根つきのベッドを用意して安心できる場所をつくってあげて、無理に引っぱり出さないでくださいね。
 
-<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="段ボール箱から顔を出すハチワレ猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cat_into_the_box.jpg/1280px-Cat_into_the_box.jpg" alt="箱に入り込む猫" loading="lazy"><figcaption>箱に入り込む猫。写真：パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:Cat_into_the_box.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 最初の1週間にやること
 

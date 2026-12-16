@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 싱가푸라 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-singapura-cat-1.svg" alt="큰 눈과 큰 귀의 싱가푸라" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Singapura_cat%2C_crouching.JPG/1280px-Singapura_cat%2C_crouching.JPG" alt="큰 눈과 큰 귀의 싱가퓨라" loading="lazy"><figcaption>큰 눈과 큰 귀의 싱가퓨라. 사진: Wikimedia Commons 사용자 / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Singapura_cat%2C_crouching.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 싱가푸라 고양이는 어떻게 생겨났을까?
 
@@ -76,7 +76,7 @@ TICA는 1979년에, CFA는 1988년에 챔피언십 자격을 줬어요.
 
 싱가푸라는 대만에서 아주 보기 드물어요. 많은 분이 사실 원하는 건 '작고, 귀엽고, 사람을 잘 따르는' 고양이인데, 이런 아이는 보호소나 임시 보호처의 [믹스묘](/ko/mixed-breed-cats/) 중에서도 찾을 수 있어요. 꼭 분양받아야 한다면 부모 고양이의 PK 결핍증, PRA 유전자 검사와 건강 기록을 보여 주는 합법적인 브리더를 찾으세요.
 
-<figure class="illust"><img src="/img/ill-singapura-cat-2.svg" alt="책장 위에서 내려다보는 싱가퓨라" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Singapura_Cats_%28cropped%29.jpg" alt="싱가퓨라 두 마리" loading="lazy"><figcaption>싱가퓨라 두 마리. 사진: Straits Singapuras / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Singapura_Cats_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 자주 묻는 질문
 

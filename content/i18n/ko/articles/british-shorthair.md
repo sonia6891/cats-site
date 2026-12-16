@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 브리티시 숏헤어 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="쿠션에 앉은 동그란 얼굴 브리티시 숏헤어" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/British_Shorthair_Blue_on_August_23%2C_2022.jpg/1280px-British_Shorthair_Blue_on_August_23%2C_2022.jpg" alt="동그란 얼굴의 블루 브리티시 쇼트헤어" loading="lazy"><figcaption>동그란 얼굴의 블루 브리티시 쇼트헤어. 사진: George E. Koronaios / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:British_Shorthair_Blue_on_August_23%2C_2022.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 브숏은 어떻게 생겨났을까?
 

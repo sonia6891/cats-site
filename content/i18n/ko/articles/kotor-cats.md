@@ -40,7 +40,7 @@ draft: true
 
 또 2018년에는 이곳에 놀러 왔던 여행자 몇 명이 Kotor Kitties라는 비영리 단체를 만들어 길고양이 중성화, 밥 주기, 진료를 하고 있고, 2022년에 몬테네그로에 정식으로 등록했어요. 고양이가 많다는 건, 그 뒤에서 누군가 돌보고 있고, 또 누군가는 숫자가 감당 못 할 만큼 늘지 않도록 애쓰고 있다는 뜻이에요.
 
-<figure class="illust wide"><img src="/img/ill-kotor-cats-1.svg" alt="구시가지 계단의 고양이와 쇼윈도" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/A_feral_cat_in_Kotor%2C_Montenegro-3.jpg/1280px-A_feral_cat_in_Kotor%2C_Montenegro-3.jpg" alt="몬테네그로 코토르 구시가지의 길고양이" loading="lazy"><figcaption>몬테네그로 코토르 구시가지의 길고양이. 사진: Alexey Komarov / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:A_feral_cat_in_Kotor%2C_Montenegro-3.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 가는 법과 가기 좋은 때
 

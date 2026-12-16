@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のバーマン編です。
 
-<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="青い目と白い手袋のバーマン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Tallulah%2C_a_Seal-Point_Birman_cat.jpg/1280px-Tallulah%2C_a_Seal-Point_Birman_cat.jpg" alt="ブルーの目と白い足先のシールポイントのバーマン" loading="lazy"><figcaption>ブルーの目と白い足先のシールポイントのバーマン。写真：Jon McKnight／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tallulah%2C_a_Seal-Point_Birman_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## バーマンはどうやって生まれたの？
 

@@ -12,7 +12,7 @@ A round rump, hind legs longer than the front legs, and when it turns around... 
 
 But "no tail" isn't just about looks. It comes from a gene that affects how the spine develops. This post covers both the adorable side and the things to watch out for. This is the Manx post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-manx-cat-1.svg" alt="Round tailless rump of a Manx" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Female_Manx_cat.jpg" alt="A female Manx with no tail" loading="lazy"><figcaption>A female Manx with no tail. Photo: Joachim Jesußek / Public domain / <a href="https://commons.wikimedia.org/wiki/File:Female_Manx_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Manx Cat Come From?
 

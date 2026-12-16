@@ -12,7 +12,7 @@ A pair of huge ears, a long, slim body and almond-shaped green eyes: at first gl
 
 This is the Oriental Shorthair post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="Oriental Shorthair profile with big ears" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg/1280px-Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg" alt="An Oriental Shorthair kitten, chocolate spotted tabby, with its big ears" loading="lazy"><figcaption>An Oriental Shorthair kitten, chocolate spotted tabby, with its big ears. Photo: Felinlove / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Oriental Shorthair Come From?
 

@@ -12,7 +12,7 @@ A white body, two auburn patches on the head and a big tail in the same color: t
 
 This is the Turkish Van post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="Turkish Van pawing at lake water" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Red_Turkish_Van_Male_Tom.png" alt="A red Turkish Van tom: white body, colour on the head and tail" loading="lazy"><figcaption>A red Turkish Van tom: white body, colour on the head and tail. Photo: SamD7 / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Red_Turkish_Van_Male_Tom.png">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Turkish Van Cat Come From?
 

@@ -12,7 +12,7 @@ In history books, some people are great writers, great statesmen or pioneers of 
 
 In this post we've picked a few famous cat lovers with reliable records, from the US and Britain to Japan and China. We'll also set the record straight on a widely shared story that actually **has no evidence behind it**: did Newton really invent the cat flap? Hemingway and his six-toed cats are so famous that we've written about them separately in [The Six-Toed Cats of the Hemingway Home](/en/hemingway-home-cats/), so we won't repeat them here.
 
-<figure class="illust wide"><img src="/img/ill-famous-cat-lovers-1.svg" alt="Orange cat lying by a desk notebook" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/1280px-2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg" alt="A tabby cat on a desk, looking at a laptop keyboard" loading="lazy"><figcaption>A tabby cat on a desk, looking at a laptop keyboard. Photo: Famartin / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Mark Twain — He Even "Rented" Cats When He Traveled
 

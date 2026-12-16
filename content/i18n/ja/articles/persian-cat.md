@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のペルシャ猫編です。
 
-<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="クッションでくつろぐふわふわのペルシャ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Persian_in_Cat_Cafe.jpg/1280px-Persian_in_Cat_Cafe.jpg" alt="猫カフェのペルシャ。ふわふわの長毛" loading="lazy"><figcaption>猫カフェのペルシャ。ふわふわの長毛。写真：Takashi Hososhima／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Persian_in_Cat_Cafe.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ペルシャ猫はどうやって生まれたの？
 

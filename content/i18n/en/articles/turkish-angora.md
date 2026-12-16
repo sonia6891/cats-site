@@ -12,7 +12,7 @@ A snow-white, silky long coat, a long, slender body, odd eyes (one blue, one gol
 
 This is the Turkish Angora post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="White odd-eyed Angora with plume tail" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG/1280px-White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG" alt="A white Turkish Angora with odd eyes" loading="lazy"><figcaption>A white Turkish Angora with odd eyes. Photo: Ramachrh / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Turkish Angora Come From?
 
@@ -74,7 +74,7 @@ Less suited to: people who want a quiet cat that curls up in their lap, or homes
 
 There aren't many purebred Angoras in Taiwan, but shelters and foster homes there often have white longhaired cats, including odd-eyed [mixed-breed cats](/en/mixed-breed-cats/) that are just as beautiful and just as full of personality. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and explain their hearing and health checks.
 
-<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="White Angora atop a tall cat tree" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Turkish_angora_tortie_tabby_white.jpg/1280px-Turkish_angora_tortie_tabby_white.jpg" alt="A tortie tabby and white Turkish Angora" loading="lazy"><figcaption>A tortie tabby and white Turkish Angora. Photo: Vinydeluz / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Turkish_angora_tortie_tabby_white.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

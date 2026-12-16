@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 세계 문학에서 가장 유명한 '고양이 책' 몇 권을 골라, 일본에서 영국, 러시아까지 이 고양이들이 어떻게 쓰였는지, 작가 곁에 정말 고양이가 있었는지, 그리고 이 고양이들이 오늘날 책장 밖에서 어떻게 살아가고 있는지 이야기해 볼게요. 줄거리는 모두 저희 말로 간단히 소개했어요. 원문이 궁금하다면 역시 책을 직접 읽어 보는 게 가장 좋아요.
 
-<figure class="illust wide"><img src="/img/ill-cats-in-literature-1.svg" alt="펼친 책 위에서 잠든 고등어 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Cat_selling_books%2C_Krasnodar%2C_Russia.jpg/1280px-Cat_selling_books%2C_Krasnodar%2C_Russia.jpg" alt="러시아 크라스노다르 책 노점을 지키는 고양이" loading="lazy"><figcaption>러시아 크라스노다르 책 노점을 지키는 고양이. 사진: Alexey Komarov / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_selling_books%2C_Krasnodar%2C_Russia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 일본, 나쓰메 소세키 『나는 고양이로소이다』
 

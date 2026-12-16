@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のジャパニーズボブテイル編です。
 
-<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="前足を上げる三毛のジャパニーズボブテイル" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alicia_the_Bobtail_Cat.jpg/1280px-Alicia_the_Bobtail_Cat.jpg" alt="短いしっぽのジャパニーズボブテイル" loading="lazy"><figcaption>短いしっぽのジャパニーズボブテイル。写真：Linrx81／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Alicia_the_Bobtail_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ジャパニーズボブテイルはどうやって生まれたの？
 

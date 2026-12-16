@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のセルカークレックス編です。
 
-<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="ふわふわ巻き毛のセルカークレックス" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg/1280px-Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg" alt="セルカークレックスのふわふわの巻き毛" loading="lazy"><figcaption>セルカークレックスのふわふわの巻き毛。写真：Nickolas Titkov／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## セルカークレックスはどうやって生まれたの？
 

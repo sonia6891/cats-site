@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 통키니즈 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="청록색 눈으로 엿보는 통키니즈" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tonkinese_Cat_-_Leo.jpg/1280px-Tonkinese_Cat_-_Leo.jpg" alt="통키니즈 레오" loading="lazy"><figcaption>통키니즈 레오. 사진: Luigi Leahy / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Tonkinese_Cat_-_Leo.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 통키니즈 고양이는 어떻게 생겨났을까?
 
@@ -78,7 +78,7 @@ draft: true
 
 통키니즈는 대만에서 아주 보기 드물지만, 보호소나 임시 보호처에는 샴의 피가 섞인 고양이가 자주 있고, 그중에는 아주 예쁜 옅은 그러데이션 털을 가진 아이도 있어요. [믹스묘](/ko/mixed-breed-cats/) 중에도 활발하고 사람을 좋아하는 아이가 많아요. 꼭 분양받아야 한다면 부모 고양이의 유전자 검사와 건강 기록을 보여 주는 합법적인 브리더를 찾으세요.
 
-<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="밍크, 포인트, 솔리드 통키니즈" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tonkinese_cats_asleep.jpg/1280px-Tonkinese_cats_asleep.jpg" alt="함께 자는 통키니즈 두 마리" loading="lazy"><figcaption>함께 자는 통키니즈 두 마리. 사진: Angela Thomas / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Tonkinese_cats_asleep.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 자주 묻는 질문
 

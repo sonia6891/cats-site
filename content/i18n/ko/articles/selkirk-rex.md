@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 셀커크 렉스 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="복슬복슬 곱슬털 셀커크 렉스" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg/1280px-Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg" alt="셀커크렉스의 복슬복슬한 곱슬 털" loading="lazy"><figcaption>셀커크렉스의 복슬복슬한 곱슬 털. 사진: Nickolas Titkov / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 셀커크 렉스는 어떻게 생겨났을까?
 

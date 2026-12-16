@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のターキッシュアンゴラ編です。
 
-<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="オッドアイの白いターキッシュアンゴラ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG/1280px-White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG" alt="左右の目の色が違う白いターキッシュアンゴラ" loading="lazy"><figcaption>左右の目の色が違う白いターキッシュアンゴラ。写真：Ramachrh／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## ターキッシュアンゴラはどうやって生まれたの？
 
@@ -74,7 +74,7 @@ draft: true
 
 台湾には純血種のアンゴラはあまりいませんが、台湾の保護施設や預かりボランティアのところには白い長毛の猫がよくいて、オッドアイの [ミックス猫](/ja/mixed-breed-cats/) に出会えることもあります。同じようにきれいで、同じように個性的です。どうしても買う場合は、親猫を見せてくれて、聴力や健康診断について説明してくれる、きちんとしたブリーダーを選びましょう。
 
-<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="キャットタワーの上の白いアンゴラ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Turkish_angora_tortie_tabby_white.jpg/1280px-Turkish_angora_tortie_tabby_white.jpg" alt="トーティタビー＆ホワイトのターキッシュアンゴラ" loading="lazy"><figcaption>トーティタビー＆ホワイトのターキッシュアンゴラ。写真：Vinydeluz／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Turkish_angora_tortie_tabby_white.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

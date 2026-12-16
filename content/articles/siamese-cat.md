@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的暹羅貓篇。
 
-<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="深色臉、藍眼睛的暹羅貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Siamese_cat%2C_modern-style.jpg/1280px-Siamese_cat%2C_modern-style.jpg" alt="現代型的暹羅貓，深色的臉和藍眼睛" loading="lazy"><figcaption>現代型的暹羅貓，深色的臉和藍眼睛。照片：Felinlove／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Siamese_cat%2C_modern-style.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 暹羅貓是怎麼來的？
 
@@ -77,7 +77,7 @@ draft: true
 
 暹羅很熱門，被棄養的也不少，收容所和中途常常會有暹羅或帶有暹羅血統的貓。很多 [米克斯](/mixed-breed-cats/) 也有重點色，一樣愛講話、愛黏人。如果真的要買，請找願意讓你看父母貓和健康檢查紀錄的合法繁殖者。
 
-<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="暹羅貓張嘴對沙發上的人說話" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Siamese_cat_outside.jpg/1280px-Siamese_cat_outside.jpg" alt="在戶外的暹羅貓" loading="lazy"><figcaption>在戶外的暹羅貓。照片：Wiki wolwa／<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Siamese_cat_outside.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇從那間店說起，看貓咖啡怎麼紅到日本、再走到歐美和韓國；也老實談談動物團體對貓咖啡的疑慮，最後整理出挑一間「對貓好」的店的方法。
 
-<figure class="illust wide"><img src="/img/ill-cat-cafes-history-1.svg" alt="貓咪咖啡廳裡在高處和貓窩睡覺的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cat_cafe_vilnius_02.jpg/1280px-Cat_cafe_vilnius_02.jpg" alt="立陶宛維爾紐斯一間貓咪咖啡廳裡的貓" loading="lazy"><figcaption>立陶宛維爾紐斯一間貓咪咖啡廳裡的貓。照片：Sh.aliaksei／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_cafe_vilnius_02.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 起點：1998 年，台北的小貓花園
 

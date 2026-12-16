@@ -12,7 +12,7 @@ draft: true
 
 [세계 고양이 여행지 총정리](/ko/world-cat-destinations/)에서 짧게 소개했는데, 이 글에서는 이야기를 끝까지 들려드릴게요. 한 여성과 나무 한 그루, 몇 척의 배, 그리고 오늘날까지 어떻게 운영되고 있는지까지요.
 
-<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="운하 위 고양이 배와 고양이들" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg/1280px-Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg" alt="네덜란드 국립기록원의 옛 사진, 암스테르담 고양이 보트에서 케이지를 여는 돌봄이들" loading="lazy"><figcaption>네덜란드 국립기록원의 옛 사진, 암스테르담 고양이 보트에서 케이지를 여는 돌봄이들. 사진: Roland Gerrits / Anefo / <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> / <a href="https://commons.wikimedia.org/wiki/File:Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 나무 아래 어미 고양이에서 시작됐어요
 

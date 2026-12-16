@@ -12,7 +12,7 @@ draft: true
 
 이 글은 겁을 주려는 것도, 이미 키우고 있는 분들을 탓하려는 것도 아니에요. 지금까지 알려진 사실을 분명하게 정리해서, 키우고 싶은 분은 먼저 생각해 볼 수 있게, 이미 키우는 분은 무엇을 살펴야 하는지 알 수 있게 하려는 거예요. 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 스코티시 폴드 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-scottish-fold-1.svg" alt="귀가 접힌 스코티시 폴드 옆모습" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Scottish_Fold_cat_%28blue%29.jpg/1280px-Scottish_Fold_cat_%28blue%29.jpg" alt="블루 스코티시 폴드" loading="lazy"><figcaption>블루 스코티시 폴드. 사진: Peter Perepelkin / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Scottish_Fold_cat_%28blue%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 스코티시 폴드는 어떻게 생겨났을까?
 

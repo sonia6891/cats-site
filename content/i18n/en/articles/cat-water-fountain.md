@@ -31,7 +31,7 @@ A lot of cats drink very little, but they get more interested when the water is 
 <li><img src="/img/i-water.svg" alt=""><b>You can see the water level</b><span>Know at a glance when it's empty</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="Cat watching water fountain parts laid out" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/A_cat_drinking_water.jpg/1280px-A_cat_drinking_water.jpg" alt="A cat drinking running water" loading="lazy"><figcaption>A cat drinking running water. Photo: TrainSimFan / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:A_cat_drinking_water.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## When You Clean It
 

@@ -26,7 +26,7 @@ Houtong used to be a coal-mining town in Taiwan. After mining died out, more and
 
 ## What to See in the Cat Village
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="Cats resting on the Houtong cat bridge" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Interior_of_Houtong_Cat_Bridge_20260427.jpg/1280px-Interior_of_Houtong_Cat_Bridge_20260427.jpg" alt="Inside the Houtong Cat Bridge, decorated with cats everywhere" loading="lazy"><figcaption>Inside the Houtong Cat Bridge, decorated with cats everywhere. Photo: 阿道 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Houtong_Cat_Bridge_20260427.jpg">Wikimedia Commons</a></figcaption></figure>
 
 - **Cat Bridge**: the bridge from the station over to the cat village is a photo spot all on its own.
 - **The old dormitory area**: this is where the miners used to live. Now there are cats all over the alleys and stairways.
@@ -34,7 +34,7 @@ Houtong used to be a coal-mining town in Taiwan. After mining died out, more and
 - **Cat cafés**: there are several in the little lanes up in the village. Good for a break when your feet get tired, and some of them have their own resident cats.
 - **Houtong Coal Mine Museum Park**: if you want to see what the village used to be like, it's worth a look while you're there.
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="Calico cat in an old dormitory alley" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Black_cat_at_Houtong_Cat_Village_February_2026.jpg/1280px-Black_cat_at_Houtong_Cat_Village_February_2026.jpg" alt="A black cat at Houtong Cat Village (February 2026)" loading="lazy"><figcaption>A black cat at Houtong Cat Village (February 2026). Photo: 4300streetcar / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Black_cat_at_Houtong_Cat_Village_February_2026.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## What to Know Before You Go See the Cats
 

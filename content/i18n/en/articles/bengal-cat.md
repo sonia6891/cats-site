@@ -12,7 +12,7 @@ A golden coat dotted with leopard-like spots, and muscles that ripple when it wa
 
 This is the Bengal cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="Spotted Bengal cat lounging on a log" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bengal_-_19.jpg/1280px-Bengal_-_19.jpg" alt="The leopard-like spots of a Bengal" loading="lazy"><figcaption>The leopard-like spots of a Bengal. Photo: Medium69 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Bengal_-_19.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Do Bengal Cats Come From?
 

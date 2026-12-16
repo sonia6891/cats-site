@@ -12,7 +12,7 @@ draft: true
 
 這也讓牠跟其他品種很不一樣：個性、需要的空間、各地的法規，甚至繁殖本身的動物福利問題，都要先想清楚。這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的薩凡納貓篇。
 
-<figure class="illust wide"><img src="/img/ill-savannah-cat-1.svg" alt="大耳朵、滿身斑點的薩凡納貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Savannah_Cat_closeup.jpg/1280px-Savannah_Cat_closeup.jpg" alt="薩凡納貓的臉部特寫，大耳朵和斑點" loading="lazy"><figcaption>薩凡納貓的臉部特寫，大耳朵和斑點。照片：Jason Douglas／公有領域／<a href="https://commons.wikimedia.org/wiki/File:Savannah_Cat_closeup.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 薩凡納貓是怎麼來的？
 

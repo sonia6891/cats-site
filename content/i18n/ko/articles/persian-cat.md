@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 페르시안 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="쿠션 위 복슬복슬한 페르시안" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Persian_in_Cat_Cafe.jpg/1280px-Persian_in_Cat_Cafe.jpg" alt="고양이 카페의 페르시안, 풍성한 장모" loading="lazy"><figcaption>고양이 카페의 페르시안, 풍성한 장모. 사진: Takashi Hososhima / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Persian_in_Cat_Cafe.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 페르시안 고양이는 어떻게 생겨났을까?
 

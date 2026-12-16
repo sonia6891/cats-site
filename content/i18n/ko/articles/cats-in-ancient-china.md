@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 출처를 확인할 수 있는 문헌과 연구만으로 이야기하고, 전설인 부분은 따로 표시할게요. 십이지에 왜 고양이가 없는지에 관한 민간 이야기는 [세계 신화와 전설 속 고양이](/ko/cats-in-world-myths/)에 이미 써 두었으니 여기서는 다시 다루지 않을게요.
 
-<figure class="illust wide"><img src="/img/ill-cats-in-ancient-china-1.svg" alt="고서 위에서 자는 고양이와 둥근 창" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg/1280px-Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg" alt="오대 주문구의 그림, 타이베이 고궁박물원 소장" loading="lazy"><figcaption>오대 주문구의 그림, 타이베이 고궁박물원 소장. 사진: 周文矩 / 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 먼저 반전 하나, 옛 책 속 '고양이'가 꼭 집고양이는 아니에요
 

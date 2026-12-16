@@ -32,7 +32,7 @@ keywords: 원룸 고양이 키우기, 고양이 스크래치 방지, 고양이 �
 
 긁는 건 고양이 본능이라 혼내도 소용없어요. 핵심은 **더 긁기 좋은 걸** 주는 거예요. 세워 두는 것도, 눕혀 두는 것도 다 놓아 보고 우리 고양이가 어떤 걸 좋아하는지 보세요.
 
-<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="스크래처 기둥을 긁는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Homemade_scratching_post.jpg" alt="직접 만든 스크래칭 기둥" loading="lazy"><figcaption>직접 만든 스크래칭 기둥. 사진: Jess / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Homemade_scratching_post.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ keywords: 원룸 고양이 키우기, 고양이 스크래치 방지, 고양이 �
 
 망가진 곳이 있다면 직접 사람을 불러 고칠지, 보증금에서 뺄지 집주인과 먼저 이야기해서 정한 다음 처리하세요.
 
-<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="이삿짐 상자 옆 쿠션에서 자는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cat-sleeping-curled-up.jpg/1280px-Cat-sleeping-curled-up.jpg" alt="몸을 말고 자는 고양이" loading="lazy"><figcaption>몸을 말고 자는 고양이. 사진: Sonkiki / <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat-sleeping-curled-up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

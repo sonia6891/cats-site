@@ -12,7 +12,7 @@ draft: true
 
 這是朝鮮第十九代國王肅宗（在位 1674–1720 年）和他的貓的故事，在韓國常被拿來說「貓也很重感情」。不過故事是怎麼流傳下來的？哪些寫在文獻裡、哪些是後來加的？這篇我們一段一段拆開來看。中國古人怎麼養貓，可以先看 [中國古代的貓](/cats-in-ancient-china/)。
 
-<figure class="illust wide"><img src="/img/ill-king-sukjong-cat-1.svg" alt="趴在窗邊望著外面等人的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg/1280px-A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg" alt="在門口等著人開門的貓（保加利亞瓦爾納）" loading="lazy"><figcaption>在門口等著人開門的貓（保加利亞瓦爾納）。照片：Alexey Komarov／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 從後花園撿回來的貓
 

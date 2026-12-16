@@ -12,7 +12,7 @@ Picture this: on a Sunday in May, the square of a small Belgian town is packed, 
 
 This is Kattenstoet, the cat festival of Ypres, Belgium (Ieper in Dutch), and the name roughly means "cat parade." Today it's a lively, adorable carnival, but what it commemorates is a chapter of history that wasn't adorable at all for the cats. This post lays out that history clearly and rounds up what you need to know if you want to go.
 
-<figure class="illust wide"><img src="/img/ill-ypres-cat-parade-1.svg" alt="Giant cat floats parading by the Cloth Hall" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kattenstoet_2012.JPG/1280px-Kattenstoet_2012.JPG" alt="Giant cat figures in the Kattenstoet parade in Ypres, Belgium (2012)" loading="lazy"><figcaption>Giant cat figures in the Kattenstoet parade in Ypres, Belgium (2012). Photo: Zeisterre / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kattenstoet_2012.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## The Dark History First — Cats Really Were Thrown From the Belfry
 

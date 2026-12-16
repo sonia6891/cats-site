@@ -12,7 +12,7 @@ Dark spots scattered across a silver coat, an "M" marking on the forehead, and a
 
 This is the Egyptian Mau post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="Silver spotted Egyptian Mau with green eyes" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Egyptian_Mau_Bronze.jpg/1280px-Egyptian_Mau_Bronze.jpg" alt="A bronze Egyptian Mau with its natural spots" loading="lazy"><figcaption>A bronze Egyptian Mau with its natural spots. Photo: liz west / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Bronze.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Egyptian Mau Come From?
 
@@ -78,7 +78,7 @@ Less suited to: homes with lots of visitors, people who want a cat that cuddles 
 
 The Egyptian Mau is very rare in Taiwan. Shelters there actually have plenty of spotted and tabby [mixed-breed cats](/en/mixed-breed-cats/) that are just as active and just as beautiful. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and their health check records, and watch out for people passing off an ordinary spotted mixed-breed as an Egyptian Mau.
 
-<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="Egyptian Mau leaping at a feather toy" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Egyptian_Mau_Kitten.jpg" alt="An Egyptian Mau kitten" loading="lazy"><figcaption>An Egyptian Mau kitten. Photo: Christophermxyoung / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Kitten.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

@@ -12,7 +12,7 @@ Black and orange patches on white, one paw raised, and a short tail like a littl
 
 This is the Japanese Bobtail post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="Calico Japanese Bobtail raising a paw" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alicia_the_Bobtail_Cat.jpg/1280px-Alicia_the_Bobtail_Cat.jpg" alt="A Japanese Bobtail with its short tail" loading="lazy"><figcaption>A Japanese Bobtail with its short tail. Photo: Linrx81 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Alicia_the_Bobtail_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Japanese Bobtail Come From?
 

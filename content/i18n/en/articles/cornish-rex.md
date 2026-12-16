@@ -12,7 +12,7 @@ A coat of fine waves that lies close to the skin, big ears, long slender legs, a
 
 This is the Cornish Rex post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-cornish-rex-1.svg" alt="Wavy-coated Cornish Rex with arched back" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Gatos_Cornish_Rex_01.jpg/1280px-Gatos_Cornish_Rex_01.jpg" alt="A Cornish Rex with its slender body and arched back" loading="lazy"><figcaption>A Cornish Rex with its slender body and arched back. Photo: Alexandre Gonçalves / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Gatos_Cornish_Rex_01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Cornish Rex Come From?
 
@@ -77,7 +77,7 @@ Less suited to: people who are often out all day, or people who want a quiet cat
 
 The Cornish Rex isn't very common in Taiwan, but purebred cats do still get abandoned, so ask shelters and foster homes first. If what you love is their playful, clingy personality, plenty of [mixed-breed cats](/en/mixed-breed-cats/) are just as affectionate. If you really do want to buy, please find a legal breeder who's willing to explain the parent cats' health and has had their blood types tested.
 
-<figure class="illust"><img src="/img/ill-cornish-rex-2.svg" alt="Cornish Rex wrapped in a blanket" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20170604_kot_wystawa_Krak%C3%B3w_8006.jpg/1280px-20170604_kot_wystawa_Krak%C3%B3w_8006.jpg" alt="A Cornish Rex at a cat show in Kraków, Poland" loading="lazy"><figcaption>A Cornish Rex at a cat show in Kraków, Poland. Photo: Jakub Hałun / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:20170604_kot_wystawa_Krak%C3%B3w_8006.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

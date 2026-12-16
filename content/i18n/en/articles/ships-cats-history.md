@@ -12,7 +12,7 @@ On the wooden sailing ships of the past, there was one crew member who drew no w
 
 Its job was catching rats to protect the ship's food, ropes and cargo. Off duty, it was one of the few warm things sailors could hold on those long voyages. In this post we'll look at how cats went to sea with people, what sailors said about cats, and a few real ship's cats who made it into the history books.
 
-<figure class="illust wide"><img src="/img/ill-ships-cats-history-1.svg" alt="Orange-and-white cat lying on a harbor dock" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg/1280px-%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg" alt="Tiddles, the ship&#x27;s cat of HMS Victorious (1942)" loading="lazy"><figcaption>Tiddles, the ship&#x27;s cat of HMS Victorious (1942). Photo: Royal Navy official photographer / Public domain / <a href="https://commons.wikimedia.org/wiki/File:%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Why Did Ships Keep Cats?
 

@@ -12,7 +12,7 @@ draft: true
 
 [歴史の有名な猫](/ja/famous-cats-in-history/) でもこの6本指の猫たちを少しだけ紹介しました。この記事は、この家のためだけに書いています。話はどこから来たのか、どこまでが記録でたしかめられて、どこに「？」をつけるべきか、そして訪ねるなら知っておきたいこと。
 
-<figure class="illust wide"><img src="/img/ill-hemingway-home-cats-1.svg" alt="洋館の前で六本指の足を見せる猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ernest_Hemingway_House_cats_2019.jpg/1280px-Ernest_Hemingway_House_cats_2019.jpg" alt="ヘミングウェイの家の猫たち（2019年）" loading="lazy"><figcaption>ヘミングウェイの家の猫たち（2019年）。写真：Cullen328／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Ernest_Hemingway_House_cats_2019.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## この家とヘミングウェイ
 

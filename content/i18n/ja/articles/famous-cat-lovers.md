@@ -12,7 +12,7 @@ draft: true
 
 この記事では、信頼できる記録が残っている猫好きの有名人を何人か選び、アメリカ、イギリスから日本、中国まで紹介します。それから、広く出回っているけれど実は**証拠が見つからない**話もひとつ取り上げて、はっきりさせておきます。ニュートンは本当にキャットドアを発明したのか？ヘミングウェイと六本指の猫たちはあまりに有名なので、[ヘミングウェイの家の六本指の猫](/ja/hemingway-home-cats/) に別に書いていて、ここでは繰り返しません。
 
-<figure class="illust wide"><img src="/img/ill-famous-cat-lovers-1.svg" alt="机のノートのそばで寝そべる茶トラ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/1280px-2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg" alt="机の上でノートパソコンのキーボードを見るキジトラ" loading="lazy"><figcaption>机の上でノートパソコンのキーボードを見るキジトラ。写真：Famartin／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## マーク・トウェインの猫：旅に出るときは「猫をレンタル」
 

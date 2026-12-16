@@ -12,7 +12,7 @@ draft: true
 
 먼저 저희 입장부터 말씀드릴게요. 품종은 참고일 뿐이고 **고양이마다 성격이 정말 많이 달라요.** 그리고 가장 흔하고 집이 가장 필요한 고양이는 사실 품종이 없는 [믹스묘](/ko/mixed-breed-cats/)예요. 이 부분은 마지막에 제대로 이야기해 볼게요.
 
-<figure class="illust wide"><img src="/img/ill-cat-breeds-guide-1.svg" alt="여섯 품종의 고양이가 나란히 앉음" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Indian_Cat_breed.jpg/1280px-Indian_Cat_breed.jpg" alt="함께 쉬고 있는 고양이 두 마리" loading="lazy"><figcaption>함께 쉬고 있는 고양이 두 마리. 사진: Kottairajcs / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Indian_Cat_breed.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 인기 고양이 품종 15가지 한눈에 보기
 
@@ -135,7 +135,7 @@ draft: true
 
 **정말 품종묘를 사고 싶다면**, 합법적으로 등록돼 있고 부모 고양이와 건강검진 기록을 보여 주는 브리더를 찾으세요. 싸다거나 '바로 데려갈 수 있다'는 이유로 출처를 알 수 없는 고양이를 사지 마시고, 외모 특징을 일부러 과장해서 고양이를 고통스럽게 하는 번식도 지지하지 말아 주세요.
 
-<figure class="illust"><img src="/img/ill-cat-breeds-guide-2.svg" alt="보호소에서 가족을 기다리는 고양이들" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg/1280px-FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg" alt="미국 노스다코타주의 동물 보호소" loading="lazy"><figcaption>미국 노스다코타주의 동물 보호소. 사진: Patsy Lynch / FEMA / 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg">Wikimedia Commons</a></figcaption></figure>
 
 어떤 아이를 고르든, 그 아이는 15년 정도, 어쩌면 그보다 더 오래 곁에 있어 줄 거예요. 인기 품종을 고르는 것보다 내 생활에 맞는 고양이를 고르는 게 훨씬 중요해요.
 

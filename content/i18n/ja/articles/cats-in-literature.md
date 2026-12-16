@@ -12,7 +12,7 @@ draft: true
 
 この記事では、世界の文学のなかから特に有名な「猫の本」をいくつか選び、日本からイギリス、ロシアまで、猫たちがどうやって描かれたのか、作者のそばに本当に猫がいたのか、そして猫たちがいまも本棚の外でどう生き続けているのかをお話しします。物語の中身はどれも自分のことばでかんたんに紹介しているので、原文を味わいたいなら、やっぱり本そのものを読むのがいちばんです。
 
-<figure class="illust wide"><img src="/img/ill-cats-in-literature-1.svg" alt="開いた本の上で眠るトラ猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Cat_selling_books%2C_Krasnodar%2C_Russia.jpg/1280px-Cat_selling_books%2C_Krasnodar%2C_Russia.jpg" alt="ロシア・クラスノダールの本屋台で店番をする猫" loading="lazy"><figcaption>ロシア・クラスノダールの本屋台で店番をする猫。写真：Alexey Komarov／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_selling_books%2C_Krasnodar%2C_Russia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 日本：夏目漱石『吾輩は猫である』
 

@@ -12,7 +12,7 @@ Long legs, big ears and a coat of black, cheetah-like spots: when a Savannah sta
 
 That also makes it very different from other breeds. Its personality, the space it needs, the laws in different places, and even the animal welfare questions around breeding it are all things to think through first. This is the Savannah post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-savannah-cat-1.svg" alt="Spotted Savannah cat with big ears" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Savannah_Cat_closeup.jpg/1280px-Savannah_Cat_closeup.jpg" alt="A close-up of a Savannah cat, with big ears and spots" loading="lazy"><figcaption>A close-up of a Savannah cat, with big ears and spots. Photo: Jason Douglas / Public domain / <a href="https://commons.wikimedia.org/wiki/File:Savannah_Cat_closeup.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Savannah Cat Come From?
 

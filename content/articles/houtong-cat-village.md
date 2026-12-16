@@ -26,7 +26,7 @@ draft: true
 
 ## 貓村可以看什麼
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="猴硐貓橋上散步休息的貓咪" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Interior_of_Houtong_Cat_Bridge_20260427.jpg/1280px-Interior_of_Houtong_Cat_Bridge_20260427.jpg" alt="猴硐貓橋的內部，橋上到處是貓的圖案" loading="lazy"><figcaption>猴硐貓橋的內部，橋上到處是貓的圖案。照片：阿道／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Interior_of_Houtong_Cat_Bridge_20260427.jpg">Wikimedia Commons</a></figcaption></figure>
 
 - **貓橋**：從車站通往貓村的那座橋，本身就是拍照點。
 - **貓村老宿舍區**：以前礦工住的宿舍，現在巷子裡、樓梯上到處都是貓。
@@ -34,7 +34,7 @@ draft: true
 - **貓咪咖啡廳**：貓村上面的小巷有好幾家，走累了可以坐下來休息，有些店裡也有店貓。
 - **猴硐煤礦博物園區**：想了解貓村以前是什麼樣子，可以順便去看。
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="老宿舍巷子裡的三花貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Black_cat_at_Houtong_Cat_Village_February_2026.jpg/1280px-Black_cat_at_Houtong_Cat_Village_February_2026.jpg" alt="猴硐貓村的黑貓（2026 年 2 月）" loading="lazy"><figcaption>猴硐貓村的黑貓（2026 年 2 月）。照片：4300streetcar／<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Black_cat_at_Houtong_Cat_Village_February_2026.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 看貓之前一定要知道的事
 

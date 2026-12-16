@@ -61,7 +61,7 @@ draft: true
 
 真っ白な猫は、聴力にとくに気をつけてあげたい猫です。白猫、とくに両目とも青い白猫は、生まれつき耳が聞こえない割合が高いです。アメリカのコーネル大学猫健康センターが引用している説によると、両目とも青い白猫の約8割に聴力のトラブルがあらわれるそうです。白猫を迎えるときは、獣医さんに聴力を調べてもらうといいでしょう。耳が聞こえない猫も十分幸せに暮らせますが、振動や手ぶりでコミュニケーションをとる工夫が必要で、外に出すのには向いていません。
 
-<figure class="illust"><img src="/img/ill-mixed-breed-cats-2.svg" alt="ベンチに並ぶ茶トラ・三毛・ハチワレ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg/1280px-Calico_cat%2C_-_Assisi%2C_Italy.jpg" alt="イタリア・アッシジの三毛猫" loading="lazy"><figcaption>イタリア・アッシジの三毛猫。写真：Terragio67／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Calico_cat%2C_-_Assisi%2C_Italy.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 「毛色で性格が決まる」って本当？
 

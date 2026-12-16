@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のオリエンタルショートヘア編です。
 
-<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="大きな耳のオリエンタルの横顔" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg/1280px-Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg" alt="大きな耳のオリエンタルショートヘアの子猫（チョコレートスポテッドタビー）" loading="lazy"><figcaption>大きな耳のオリエンタルショートヘアの子猫（チョコレートスポテッドタビー）。写真：Felinlove／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## オリエンタルショートヘアはどうやって生まれたの？
 

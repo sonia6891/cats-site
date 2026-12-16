@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 메인쿤 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="귀 끝 장모와 풍성한 꼬리의 메인쿤" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Maine_Coon_male_NO_Sigdalskauen_Balder.jpg/1280px-Maine_Coon_male_NO_Sigdalskauen_Balder.jpg" alt="노르웨이의 수컷 메인쿤, 귀 끝의 털" loading="lazy"><figcaption>노르웨이의 수컷 메인쿤, 귀 끝의 털. 사진: T. Bjornstad / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Maine_Coon_male_NO_Sigdalskauen_Balder.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 메인쿤은 어떻게 생겨났을까?
 

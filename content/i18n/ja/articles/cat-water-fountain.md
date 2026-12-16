@@ -31,7 +31,7 @@ keywords: 猫 給水器 おすすめ, 自動給水器 猫, 給水器 掃除
 <li><img src="/img/i-water.svg" alt=""><b>水の量が見える</b><span>水がなくなってもひと目でわかる</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="分解した給水器の部品を見る猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/A_cat_drinking_water.jpg/1280px-A_cat_drinking_water.jpg" alt="流れる水を飲む猫" loading="lazy"><figcaption>流れる水を飲む猫。写真：TrainSimFan／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_cat_drinking_water.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 給水器の掃除のしかた
 

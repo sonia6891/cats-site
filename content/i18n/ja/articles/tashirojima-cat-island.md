@@ -12,7 +12,7 @@ draft: true
 
 田代島の基本情報とアクセスは [日本の猫スポットまとめ](/ja/japan-cat-spots/) に書きました。この記事では、ゆっくりお話ししたいと思います。猫はどうやってこの島に住みついたのか、あの猫神社にはどんな物語があるのか、そしてこの島がここ十数年で何を経験してきたのか。
 
-<figure class="illust wide"><img src="/img/ill-tashirojima-cat-island-1.svg" alt="港の猫たちと丘の上の猫神社" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/%E7%94%B0%E4%BB%A3%E5%B3%B6%E3%81%AE%E7%8C%AB_%EF%BC%88Cats_in_Tashiro_island%EF%BC%892013_001.jpg/1280px-%E7%94%B0%E4%BB%A3%E5%B3%B6%E3%81%AE%E7%8C%AB_%EF%BC%88Cats_in_Tashiro_island%EF%BC%892013_001.jpg" alt="宮城県・田代島の猫（2013年）" loading="lazy"><figcaption>宮城県・田代島の猫（2013年）。写真：Kirin7739／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:%E7%94%B0%E4%BB%A3%E5%B3%B6%E3%81%AE%E7%8C%AB_%EF%BC%88Cats_in_Tashiro_island%EF%BC%892013_001.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## とても小さくて、人の少ない島
 

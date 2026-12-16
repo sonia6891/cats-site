@@ -12,7 +12,7 @@ draft: true
 
 많은 사람들이 '타마 역장이 철도 한 노선을 살렸다'는 이야기로 기시역을 알게 됐어요. 타마의 일생은 [역사 속 유명한 고양이들](/ko/famous-cats-in-history/)에 조금 썼는데, 이 글에서는 조금 더 들어가 보고 싶어요. 타마가 어떻게 뽑혔는지, 타마가 떠난 뒤 역은 타마를 어떻게 기억하는지, 지금 유리창 뒤에 앉아 있는 건 누구인지, 그리고 가 보고 싶다면 미리 알아 둘 것까지요.
 
-<figure class="illust wide"><img src="/img/ill-kishi-station-tama-1.svg" alt="고양이 얼굴 역사 앞 삼색 고양이 역장" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kishi_Station_200810_2.jpg/1280px-Kishi_Station_200810_2.jpg" alt="2008년 와카야마 기시역에서 근무 중인 다마 역장과 조역들" loading="lazy"><figcaption>2008년 와카야마 기시역에서 근무 중인 다마 역장과 조역들. 사진: Sakumata / <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kishi_Station_200810_2.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 모든 건 역 옆의 고양이 무리에서 시작됐어요
 

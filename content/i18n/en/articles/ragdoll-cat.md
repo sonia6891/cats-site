@@ -12,7 +12,7 @@ Blue eyes, long fur, soft and floppy when you pick them up: the Ragdoll is proba
 
 This is the Ragdoll post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="Blue-eyed colorpoint Ragdoll" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Ragdoll_Cat_Eyes_ACAS-RG-5.jpg/1280px-Ragdoll_Cat_Eyes_ACAS-RG-5.jpg" alt="A Ragdoll&#x27;s blue eyes" loading="lazy"><figcaption>A Ragdoll&#x27;s blue eyes. Photo: Shadowmeld Photography / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Ragdoll_Cat_Eyes_ACAS-RG-5.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Do Ragdolls Come From?
 

@@ -12,7 +12,7 @@ Blue eyes, a dark face and tail, and four paws that look like they're wearing wh
 
 This is the Birman post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="Blue-eyed Birman with white gloves" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Tallulah%2C_a_Seal-Point_Birman_cat.jpg/1280px-Tallulah%2C_a_Seal-Point_Birman_cat.jpg" alt="A seal-point Birman with blue eyes and white paws" loading="lazy"><figcaption>A seal-point Birman with blue eyes and white paws. Photo: Jon McKnight / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Tallulah%2C_a_Seal-Point_Birman_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Birman Cat Come From?
 

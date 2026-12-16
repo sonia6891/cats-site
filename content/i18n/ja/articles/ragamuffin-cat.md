@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のラガマフィン編です。
 
-<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="丸い大きな目のふわふわラガマフィン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/What_are_you_up_to%3F_%287750736126%29.jpg/1280px-What_are_you_up_to%3F_%287750736126%29.jpg" alt="東京・新宿の猫カフェのラガマフィン" loading="lazy"><figcaption>東京・新宿の猫カフェのラガマフィン。写真：Takashi Hososhima／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:What_are_you_up_to%3F_%287750736126%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ラガマフィンはどうやって生まれたの？
 

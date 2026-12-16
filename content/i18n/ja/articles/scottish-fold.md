@@ -12,7 +12,7 @@ draft: true
 
 この記事は、こわがらせたいわけでも、すでに飼っている人を責めたいわけでもありません。今わかっていることをきちんとお伝えして、これから飼いたい人には考える材料に、すでに飼っている人には気をつけたいポイントにしてもらえたらと思っています。この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のスコティッシュフォールド編です。
 
-<figure class="illust wide"><img src="/img/ill-scottish-fold-1.svg" alt="耳が折れたスコティッシュの横顔" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Scottish_Fold_cat_%28blue%29.jpg/1280px-Scottish_Fold_cat_%28blue%29.jpg" alt="ブルーのスコティッシュフォールド" loading="lazy"><figcaption>ブルーのスコティッシュフォールド。写真：Peter Perepelkin／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Scottish_Fold_cat_%28blue%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## スコティッシュフォールドはどうやって生まれたの？
 

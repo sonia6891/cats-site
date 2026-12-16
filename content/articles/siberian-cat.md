@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的西伯利亞貓篇。
 
-<figure class="illust wide"><img src="/img/ill-siberian-cat-1.svg" alt="雪地裡胸毛蓬鬆的西伯利亞貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Siberian_cat_in_summercoat.JPG/1280px-Siberian_cat_in_summercoat.JPG" alt="換成夏毛的西伯利亞貓" loading="lazy"><figcaption>換成夏毛的西伯利亞貓。照片：Roswitha Budde／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Siberian_cat_in_summercoat.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 西伯利亞貓是怎麼來的？
 

@@ -12,7 +12,7 @@ A big body, a bushy tail, and little lynx-like tufts of fur on the tips of the e
 
 This is the Maine Coon post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="Maine Coon with ear tufts and bushy tail" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Maine_Coon_male_NO_Sigdalskauen_Balder.jpg/1280px-Maine_Coon_male_NO_Sigdalskauen_Balder.jpg" alt="A male Maine Coon in Norway, with tufts on its ears" loading="lazy"><figcaption>A male Maine Coon in Norway, with tufts on its ears. Photo: T. Bjornstad / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Maine_Coon_male_NO_Sigdalskauen_Balder.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Do Maine Coons Come From?
 

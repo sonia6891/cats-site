@@ -12,7 +12,7 @@ draft: true
 
 這篇我們想當個好奇的偵探，從貓怎麼走進人類生活開始，一路看到貓神芭絲特（Bastet）和她的聖城，最後把「傳說」和「證據」排在一起比一比。
 
-<figure class="illust"><img src="/img/ill-ancient-egypt-cats-1.svg" alt="博物館裡的貓木乃伊和芭絲特雕像" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Cat_mummy_-_Museo_Egizio%2C_Turin_C_2349_01_p06.jpg/1280px-Cat_mummy_-_Museo_Egizio%2C_Turin_C_2349_01_p06.jpg" alt="義大利杜林埃及博物館收藏的貓木乃伊" loading="lazy"><figcaption>義大利杜林埃及博物館收藏的貓木乃伊。照片：Marco Chemello／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_mummy_-_Museo_Egizio%2C_Turin_C_2349_01_p06.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 貓是什麼時候走進人類生活的？
 

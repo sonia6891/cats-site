@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的挪威森林貓篇。
 
-<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="胸前毛蓬鬆、大尾巴的挪威森林貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Norwegian_Forest_Cat_in_snow.jpg/1280px-Norwegian_Forest_Cat_in_snow.jpg" alt="雪地裡的挪威森林貓" loading="lazy"><figcaption>雪地裡的挪威森林貓。照片：Durator／公有領域／<a href="https://commons.wikimedia.org/wiki/File:Norwegian_Forest_Cat_in_snow.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 挪威森林貓是怎麼來的？
 

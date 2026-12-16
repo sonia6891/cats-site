@@ -14,7 +14,7 @@ Its name gets straight to the point: the Monastery of St Nicholas of the Cats (i
 
 We mentioned it briefly in our [roundup of dream cat destinations around the world](/en/world-cat-destinations/). This post untangles its legend, the historical records and how things stand today.
 
-<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="Cats sunbathing by a stone cloister" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg/1280px-Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg" alt="The Monastery of St Nicholas of the Cats at Akrotiri, Cyprus" loading="lazy"><figcaption>The Monastery of St Nicholas of the Cats at Akrotiri, Cyprus. Photo: Chris06 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## The Legend — A Shipload of Cats vs. an Island of Snakes
 

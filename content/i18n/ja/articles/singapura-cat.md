@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のシンガプーラ編です。
 
-<figure class="illust wide"><img src="/img/ill-singapura-cat-1.svg" alt="大きな目と耳のシンガプーラ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Singapura_cat%2C_crouching.JPG/1280px-Singapura_cat%2C_crouching.JPG" alt="大きな目と耳のシンガプーラ" loading="lazy"><figcaption>大きな目と耳のシンガプーラ。写真：Wikimedia Commons のユーザー／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Singapura_cat%2C_crouching.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## シンガプーラはどうやって生まれたの？
 
@@ -76,7 +76,7 @@ TICAは1979年に、CFAは1988年にチャンピオンシップのステータ�
 
 シンガプーラは台湾ではとても珍しい品種です。でも、多くの人が本当にほしいのは「小さくてかわいくて人なつこい」猫で、そういう子なら台湾の保護施設や預かりボランティアのところにいる [ミックス猫](/ja/mixed-breed-cats/) のなかにも見つかります。どうしても買う場合は、親猫のPK欠損症やPRAの遺伝子検査、健康の記録を見せてくれる、きちんとしたブリーダーを選びましょう。
 
-<figure class="illust"><img src="/img/ill-singapura-cat-2.svg" alt="本棚の上から見下ろすシンガプーラ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Singapura_Cats_%28cropped%29.jpg" alt="2匹のシンガプーラ" loading="lazy"><figcaption>2匹のシンガプーラ。写真：Straits Singapuras／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Singapura_Cats_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

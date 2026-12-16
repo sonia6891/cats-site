@@ -59,7 +59,7 @@ Your cat is going to scratch things, no question. Rather than letting them go at
 
 A cat that's just come home will usually hide first, and that's completely normal. Set out a cardboard box or a covered bed so they feel safe, and don't drag them out.
 
-<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="Tuxedo cat peeking out of a box" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cat_into_the_box.jpg/1280px-Cat_into_the_box.jpg" alt="A cat squeezing into a box" loading="lazy"><figcaption>A cat squeezing into a box. Photo: Public domain / <a href="https://commons.wikimedia.org/wiki/File:Cat_into_the_box.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Things to Do in the First Week
 

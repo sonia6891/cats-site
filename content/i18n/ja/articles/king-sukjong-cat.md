@@ -12,7 +12,7 @@ draft: true
 
 これは朝鮮の第19代国王・粛宗（在位1674～1720年）と彼の猫の話で、韓国では「猫だって情が深い」という例としてよく語られます。でも、この話はどうやって伝わってきたのでしょう。どこまでが文献に書かれていて、どこからがあとで加わったのか。この記事では、ひとつずつ分けて見ていきます。中国の昔の人がどう猫を飼っていたかは、先に [古代中国の猫](/ja/cats-in-ancient-china/) を読んでみてください。
 
-<figure class="illust wide"><img src="/img/ill-king-sukjong-cat-1.svg" alt="窓辺で誰かを待つ猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg/1280px-A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg" alt="ドアの前で開けてもらうのを待つ猫（ブルガリア・ヴァルナ）" loading="lazy"><figcaption>ドアの前で開けてもらうのを待つ猫（ブルガリア・ヴァルナ）。写真：Alexey Komarov／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 後苑で拾われた猫
 

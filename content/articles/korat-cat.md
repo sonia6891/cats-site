@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的呵叻貓篇。
 
-<figure class="illust wide"><img src="/img/ill-korat-cat-1.svg" alt="心形臉、綠眼睛的銀藍呵叻貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Korat_cat_wikipedia.jpg" alt="呵叻貓，銀藍色的毛和綠眼睛" loading="lazy"><figcaption>呵叻貓，銀藍色的毛和綠眼睛。照片：Jacques Julien Photo／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Korat_cat_wikipedia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 呵叻貓是怎麼來的？
 

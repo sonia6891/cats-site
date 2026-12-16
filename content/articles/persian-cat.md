@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的波斯貓篇。
 
-<figure class="illust wide"><img src="/img/ill-persian-cat-1.svg" alt="趴在枕頭上毛蓬蓬的波斯貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Persian_in_Cat_Cafe.jpg/1280px-Persian_in_Cat_Cafe.jpg" alt="貓咪咖啡廳裡的波斯貓，蓬蓬的長毛" loading="lazy"><figcaption>貓咪咖啡廳裡的波斯貓，蓬蓬的長毛。照片：Takashi Hososhima／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Persian_in_Cat_Cafe.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 波斯貓是怎麼來的？
 

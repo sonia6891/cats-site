@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のデボンレックス編です。
 
-<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="大きな耳と巻き毛のデボンレックス" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Devon_rex_sweet_nose_%282416838046%29.jpg/1280px-Devon_rex_sweet_nose_%282416838046%29.jpg" alt="大きな目と耳のデボンレックス" loading="lazy"><figcaption>大きな目と耳のデボンレックス。写真：Nickolas Titkov／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Devon_rex_sweet_nose_%282416838046%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## デボンレックスはどうやって生まれたの？
 
@@ -37,7 +37,7 @@ draft: true
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="毛布で寝そべる巻き毛のデボンレックス" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Wavy_fur_of_a_Devon_Rex_cat.jpg/1280px-Wavy_fur_of_a_Devon_Rex_cat.jpg" alt="デボンレックスの波打つ巻き毛" loading="lazy"><figcaption>デボンレックスの波打つ巻き毛。写真：Sonja Pauen／<a href="https://creativecommons.org/licenses/by/2.0/de/">CC BY 2.0 de</a>／<a href="https://commons.wikimedia.org/wiki/File:Wavy_fur_of_a_Devon_Rex_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## デボンレックスの飼い方
 

@@ -12,7 +12,7 @@ draft: true
 
 先說我們的立場：品種只是參考，**每隻貓的個性差很多**，而且最常見、最需要家的，其實是沒有品種的 [米克斯](/mixed-breed-cats/)。這部分我們放在最後好好聊。
 
-<figure class="illust wide"><img src="/img/ill-cat-breeds-guide-1.svg" alt="六種不同品種的貓排排坐" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Indian_Cat_breed.jpg/1280px-Indian_Cat_breed.jpg" alt="兩隻依偎在一起的貓" loading="lazy"><figcaption>兩隻依偎在一起的貓。照片：Kottairajcs／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Indian_Cat_breed.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 15 種熱門品種一覽表
 
@@ -135,7 +135,7 @@ draft: true
 
 **如果真的想買品種貓**，請找合法登記、願意讓你看父母貓和健康檢查紀錄的繁殖者，不要因為便宜或「可以馬上帶走」就買來路不明的貓，也不要支持刻意放大外型特徵、讓貓痛苦的繁殖。
 
-<figure class="illust"><img src="/img/ill-cat-breeds-guide-2.svg" alt="收容所裡等待領養的貓咪" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg/1280px-FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg" alt="美國北達科他州一間動物收容所" loading="lazy"><figcaption>美國北達科他州一間動物收容所。照片：Patsy Lynch / FEMA／公有領域／<a href="https://commons.wikimedia.org/wiki/File:FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg">Wikimedia Commons</a></figcaption></figure>
 
 不管選哪一隻，牠都會陪你 15 年左右甚至更久。選一隻適合你生活的貓，比選一個熱門品種重要得多。
 

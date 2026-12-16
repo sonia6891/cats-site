@@ -61,7 +61,7 @@ draft: true
 
 全白的貓要特別注意聽力。白貓，尤其是兩隻眼睛都是藍色的白貓，天生耳聾的比例比較高。美國康乃爾大學貓健康中心引用的說法是：兩眼都是藍色的白貓，約八成會出現聽力問題。領養白貓時可以請獸醫檢查聽力，聽不到的貓一樣可以過得很好，只是要多用震動、手勢跟牠溝通，而且不適合放出門。
 
-<figure class="illust"><img src="/img/ill-mixed-breed-cats-2.svg" alt="橘貓、三花和賓士貓坐在長椅上" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg/1280px-Calico_cat%2C_-_Assisi%2C_Italy.jpg" alt="義大利阿西西的三花貓" loading="lazy"><figcaption>義大利阿西西的三花貓。照片：Terragio67／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Calico_cat%2C_-_Assisi%2C_Italy.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 「毛色決定個性」是真的嗎？
 

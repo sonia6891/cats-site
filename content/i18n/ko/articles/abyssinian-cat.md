@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 아비시니안 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-abyssinian-cat-1.svg" alt="캣타워 위 큰 귀의 아비시니안 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Abyssinian_cat_-_Patricia.jpg/1280px-Abyssinian_cat_-_Patricia.jpg" alt="큰 귀와 붉은 갈색 털의 아비시니안" loading="lazy"><figcaption>큰 귀와 붉은 갈색 털의 아비시니안. 사진: Oleg Royko / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Abyssinian_cat_-_Patricia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 아비시니안은 어떻게 생겨났을까?
 

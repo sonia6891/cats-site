@@ -44,7 +44,7 @@ Cats aren't big fans of still water, and a lot of them are more willing to drink
 
 We wrote a separate post with all the details: [How to Choose a Cat Water Fountain That's Easy to Clean](/en/cat-water-fountain/).
 
-<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="Cat drinking from a fountain at night" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg/1280px-Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg" alt="A cat drinking from a fountain basin in Monsanto, Portugal" loading="lazy"><figcaption>A cat drinking from a fountain basin in Monsanto, Portugal. Photo: Jules Verne Times Two / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Machines Can't Do Everything
 

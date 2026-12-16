@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 오리엔탈 숏헤어 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="큰 귀의 오리엔탈 숏헤어 옆모습" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg/1280px-Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg" alt="큰 귀가 돋보이는 오리엔탈 쇼트헤어 아기 고양이(초콜릿 스포티드 태비)" loading="lazy"><figcaption>큰 귀가 돋보이는 오리엔탈 쇼트헤어 아기 고양이(초콜릿 스포티드 태비). 사진: Felinlove / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 오리엔탈 숏헤어는 어떻게 생겨났을까?
 

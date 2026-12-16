@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のターキッシュバン編です。
 
-<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="湖の水に前足をつけるターキッシュバン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Red_Turkish_Van_Male_Tom.png" alt="赤い柄のオスのターキッシュバン。白い体に頭としっぽだけ色" loading="lazy"><figcaption>赤い柄のオスのターキッシュバン。白い体に頭としっぽだけ色。写真：SamD7／<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Red_Turkish_Van_Male_Tom.png">Wikimedia Commons</a></figcaption></figure>
 
 ## ターキッシュバンはどうやって生まれたの？
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 라가머핀 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="동그란 눈의 복슬복슬한 라가머핀" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/What_are_you_up_to%3F_%287750736126%29.jpg/1280px-What_are_you_up_to%3F_%287750736126%29.jpg" alt="도쿄 신주쿠 고양이 카페의 라가머핀" loading="lazy"><figcaption>도쿄 신주쿠 고양이 카페의 라가머핀. 사진: Takashi Hososhima / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:What_are_you_up_to%3F_%287750736126%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 라가머핀은 어떻게 생겨났을까?
 

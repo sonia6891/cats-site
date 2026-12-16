@@ -12,7 +12,7 @@ draft: true
 
 이게 바로 스코틀랜드 전설 속의 Cat Sìth(Cait Sìth, Cat Sidhe라고도 써요, 한국어로는 흔히 '케트 시'라고 옮겨요)예요. [세계 신화와 전설 속 고양이](/ko/cats-in-world-myths/)에서 짧게 소개한 적이 있는데, 이 글에서는 그 이야기와 출처, 그리고 1980년대에 '실제로 잡힌' 검은 고양이까지 한 번에 정리해 볼게요.
 
-<figure class="illust wide"><img src="/img/ill-cat-sith-legend-1.svg" alt="스코틀랜드 고원의 가슴 흰 검은 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/A_black_cat_with_dab_of_white_paint_on_chest_%282014%3B_cropped_2025%29.jpg/1280px-A_black_cat_with_dab_of_white_paint_on_chest_%282014%3B_cropped_2025%29.jpg" alt="가슴에 흰 털이 조금 있는 검은 고양이, 전설 속 캣 시처럼" loading="lazy"><figcaption>가슴에 흰 털이 조금 있는 검은 고양이, 전설 속 캣 시처럼. 사진: Michael Palmer / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:A_black_cat_with_dab_of_white_paint_on_chest_%282014%3B_cropped_2025%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 케트 시는 어떤 존재일까요?
 

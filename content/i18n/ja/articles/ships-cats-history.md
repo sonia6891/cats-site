@@ -12,7 +12,7 @@ draft: true
 
 猫の仕事はネズミをとって、船の食料やロープ、積み荷を守ること。仕事が終われば、長い航海のなかで船乗りたちが抱きしめられる、数少ないぬくもりでもありました。この記事では、猫がどうやって人といっしょに海へ出たのか、船乗りたちに猫にまつわるどんな言い伝えがあったのか、そして実在して歴史に名を残した何匹かの船猫を紹介します。
 
-<figure class="illust wide"><img src="/img/ill-ships-cats-history-1.svg" alt="漁港の桟橋で寝そべる茶白猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg/1280px-%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg" alt="英国海軍の空母ヴィクトリアスの船猫ティドルズ（1942年）" loading="lazy"><figcaption>英国海軍の空母ヴィクトリアスの船猫ティドルズ（1942年）。写真：Royal Navy official photographer／パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 船ではなぜ猫を飼ったの？
 

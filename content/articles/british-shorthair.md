@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的英短篇。
 
-<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="圓臉藍灰英短坐在坐墊上" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/British_Shorthair_Blue_on_August_23%2C_2022.jpg/1280px-British_Shorthair_Blue_on_August_23%2C_2022.jpg" alt="藍色的英國短毛貓，圓圓的臉" loading="lazy"><figcaption>藍色的英國短毛貓，圓圓的臉。照片：George E. Koronaios／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:British_Shorthair_Blue_on_August_23%2C_2022.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 英短是怎麼來的？
 

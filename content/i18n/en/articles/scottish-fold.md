@@ -12,7 +12,7 @@ A round face, big eyes, and ears folded forward flat against the head: the Scott
 
 This post isn't meant to scare anyone, or to criticize people who already have a Fold. It's about laying out clearly what we know so far, so people thinking of getting one can think it through, and people who already have one know what to watch for. This is the Scottish Fold post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-scottish-fold-1.svg" alt="Scottish Fold profile with folded ears" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Scottish_Fold_cat_%28blue%29.jpg/1280px-Scottish_Fold_cat_%28blue%29.jpg" alt="A blue Scottish Fold" loading="lazy"><figcaption>A blue Scottish Fold. Photo: Peter Perepelkin / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Scottish_Fold_cat_%28blue%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Do Scottish Folds Come From?
 

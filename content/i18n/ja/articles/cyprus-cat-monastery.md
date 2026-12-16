@@ -14,7 +14,7 @@ draft: true
 
 [世界の猫スポットまとめ](/ja/world-cat-destinations/) でも少しだけ紹介しましたが、この記事では伝説と史料と今のようすを、きちんと分けてお話しします。
 
-<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="修道院の回廊前で日向ぼっこする猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg/1280px-Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg" alt="キプロス・アクロティリの「猫の聖ニコラオス修道院」" loading="lazy"><figcaption>キプロス・アクロティリの「猫の聖ニコラオス修道院」。写真：Chris06／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 伝説：船いっぱいの猫と、島じゅうの蛇
 

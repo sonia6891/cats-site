@@ -14,7 +14,7 @@ Kuching is the capital of the Malaysian state of Sarawak, on the island of Borne
 
 Whether Kuching's name really comes from "cat" is actually up for debate, and we've rounded up the different explanations in [Cats in World Myths and Legends](/en/cats-in-world-myths/). This post focuses on taking you around the cat statues and the cat museum.
 
-<figure class="illust wide"><img src="/img/ill-kuching-cat-city-1.svg" alt="Kuching cat statue and cat-face entrance" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kuching_Cat_Statue_-_01.JPG/1280px-Kuching_Cat_Statue_-_01.JPG" alt="A cat statue on the streets of Kuching, Malaysia" loading="lazy"><figcaption>A cat statue on the streets of Kuching, Malaysia. Photo: JKT-c / <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## First, a Walk — Kuching's Cat Statues
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的土耳其梵貓篇。
 
-<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="湖邊用腳掌碰水的土耳其梵貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Red_Turkish_Van_Male_Tom.png" alt="紅色花紋的土耳其梵貓公貓，白身體配上有色的頭和尾巴" loading="lazy"><figcaption>紅色花紋的土耳其梵貓公貓，白身體配上有色的頭和尾巴。照片：SamD7／<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Red_Turkish_Van_Male_Tom.png">Wikimedia Commons</a></figcaption></figure>
 
 ## 土耳其梵貓是怎麼來的？
 

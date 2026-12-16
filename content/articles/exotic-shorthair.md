@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的異國短毛貓篇。
 
-<figure class="illust wide"><img src="/img/ill-exotic-shorthair-1.svg" alt="扁臉圓眼的橘色加菲貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg/1280px-HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg" alt="香港紅磡的一隻異國短毛貓，扁扁的臉" loading="lazy"><figcaption>香港紅磡的一隻異國短毛貓，扁扁的臉。照片：Zoebufigahvex／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 異國短毛貓是怎麼來的？
 

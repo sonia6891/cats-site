@@ -34,7 +34,7 @@ When you're buying a gift for a friend with a cat, the safest bets are **everyda
 <li><img src="/img/i-plane.svg" alt=""><b>A trip to a cat spot</b><span>Go see cats together</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="Cat mug, tote, socks and other gifts" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Day8_cat_attack.jpg/1280px-Day8_cat_attack.jpg" alt="A cat pouncing on a toy" loading="lazy"><figcaption>A cat pouncing on a toy. Photo: Rachel Hofton / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Day8_cat_attack.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 

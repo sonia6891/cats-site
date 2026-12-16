@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 아메리칸 숏헤어 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="소용돌이 무늬 실버 태비 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/American_Shorthair.jpg/1280px-American_Shorthair.jpg" alt="아메리칸 쇼트헤어의 태비 무늬" loading="lazy"><figcaption>아메리칸 쇼트헤어의 태비 무늬. 사진: Dustin Warrington / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:American_Shorthair.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 아메숏은 어떻게 생겨났을까?
 

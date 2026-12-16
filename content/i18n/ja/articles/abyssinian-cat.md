@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のアビシニアン編です。
 
-<figure class="illust wide"><img src="/img/ill-abyssinian-cat-1.svg" alt="猫タワーに座る大きな耳のアビシニアン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Abyssinian_cat_-_Patricia.jpg/1280px-Abyssinian_cat_-_Patricia.jpg" alt="大きな耳と赤みがかった毛色のアビシニアン" loading="lazy"><figcaption>大きな耳と赤みがかった毛色のアビシニアン。写真：Oleg Royko／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Abyssinian_cat_-_Patricia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## アビシニアンはどうやって生まれたの？
 

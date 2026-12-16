@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的東方短毛貓篇。
 
-<figure class="illust wide"><img src="/img/ill-oriental-shorthair-1.svg" alt="大耳朵東方短毛貓的側臉" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg/1280px-Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg" alt="巧克力色斑點的東方短毛貓幼貓，大耳朵很明顯" loading="lazy"><figcaption>巧克力色斑點的東方短毛貓幼貓，大耳朵很明顯。照片：Felinlove／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Oriental_Shorthair_kitten_chocolate_spotted_tabby.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 東方短毛貓是怎麼來的？
 

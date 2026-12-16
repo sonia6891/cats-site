@@ -12,7 +12,7 @@ draft: true
 
 この記事では世界をぐるっと一周して、出どころをたどれる猫の伝説をいくつか選びました。どの話についても、どこまでが神話や昔話で、どこからが文献に本当に書かれていることなのかを、はっきり分けて書いています。古代エジプトの猫の女神バステトはとても面白いので、[古代エジプトの猫とバステト](/ja/ancient-egypt-cats/) という記事を別に書きました。日本の猫の妖怪については [日本の猫の妖怪](/ja/japanese-cat-yokai/) をどうぞ。
 
-<figure class="illust"><img src="/img/ill-cats-in-world-myths-1.svg" alt="星空の下の茶トラ猫と猫の像" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Freyja_and_cats_and_angels_by_Blommer.jpg" alt="スウェーデンの画家ブロンメールが描いたフレイヤと猫たち（1852年）" loading="lazy"><figcaption>スウェーデンの画家ブロンメールが描いたフレイヤと猫たち（1852年）。写真：Nils Blommér／パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:Freyja_and_cats_and_angels_by_Blommer.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 北欧神話：女神フレイヤの猫が引く車
 

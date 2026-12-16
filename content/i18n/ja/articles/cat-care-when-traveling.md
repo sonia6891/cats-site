@@ -28,7 +28,7 @@ keywords: 猫 留守番 何日, ペットシッター 猫, ペットホテル �
 
 **確認しておきたいこと**：1日に何回、1回どのくらい来てくれるか。写真や動画で様子を報告してくれるか。猫を飼ったりお世話したりした経験があるか。はじめてお願いするときは、一度家に来てもらって顔合わせをして、猫との相性を見ておくと安心です。
 
-<figure class="illust"><img src="/img/ill-cat-care-when-traveling-1.svg" alt="玄関マットで帰りを待つ黒猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Waiting_for_you.jpg/1280px-Waiting_for_you.jpg" alt="玄関で帰りを待つ猫" loading="lazy"><figcaption>玄関で帰りを待つ猫。写真：Chiffkinney1000／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Waiting_for_you.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ペットホテル
 
@@ -36,7 +36,7 @@ keywords: 猫 留守番 何日, ペットシッター 猫, ペットホテル �
 
 **気をつけたいこと**：猫は環境が変わると緊張しやすく、ごはんを食べなくなる子もいます。事前に施設を見学して、猫と犬の部屋が分かれているか聞いておきましょう。猫が慣れている毛布やおもちゃも一緒に持って行くといいです。ワクチン接種を条件にしているホテルも多いので、何を準備すればいいか先に確認しておきましょう。
 
-<figure class="illust"><img src="/img/ill-cat-care-when-traveling-2.svg" alt="キャリーの中で眠る三毛猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/2007-01-13_Cat_in_a_carrier_%28square%29.jpg/1280px-2007-01-13_Cat_in_a_carrier_%28square%29.jpg" alt="キャリーの中の猫" loading="lazy"><figcaption>キャリーの中の猫。写真：Greg Mote／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2007-01-13_Cat_in_a_carrier_%28square%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 自動給餌器だけで留守番させるなら何日まで？
 

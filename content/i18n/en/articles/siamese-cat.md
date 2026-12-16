@@ -12,7 +12,7 @@ A cream-colored body, a dark face and ears, blue eyes, and a mouth that never st
 
 This is the Siamese cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="Siamese with blue eyes and dark face" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Siamese_cat%2C_modern-style.jpg/1280px-Siamese_cat%2C_modern-style.jpg" alt="A modern-style Siamese with a dark face and blue eyes" loading="lazy"><figcaption>A modern-style Siamese with a dark face and blue eyes. Photo: Felinlove / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Siamese_cat%2C_modern-style.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Do Siamese Cats Come From?
 
@@ -77,7 +77,7 @@ Not such a good fit: people who are often out all day, people who like a very qu
 
 Siamese are very popular, and quite a few get abandoned too, so shelters and foster homes often have Siamese or cats with Siamese in them. Lots of [mixed-breed cats](/en/mixed-breed-cats/) have pointed coloring too, and they're just as chatty and clingy. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and their health check records.
 
-<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="Siamese cat chatting with a person" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Siamese_cat_outside.jpg/1280px-Siamese_cat_outside.jpg" alt="A Siamese cat outdoors" loading="lazy"><figcaption>A Siamese cat outdoors. Photo: Wiki wolwa / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Siamese_cat_outside.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

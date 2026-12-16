@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のアメリカンショートヘア編です。
 
-<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="渦巻き模様のシルバータビー" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/American_Shorthair.jpg/1280px-American_Shorthair.jpg" alt="アメリカンショートヘアのタビー柄" loading="lazy"><figcaption>アメリカンショートヘアのタビー柄。写真：Dustin Warrington／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:American_Shorthair.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## アメショーはどうやって生まれたの？
 

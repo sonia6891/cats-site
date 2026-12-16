@@ -61,7 +61,7 @@ An all-black cat actually has its stripes "covered up," and on some black cats y
 
 With an all-white cat, pay special attention to their hearing. White cats, especially those with two blue eyes, are more likely to be born deaf. Cornell University's Feline Health Center cites a figure that about 80% of white cats with two blue eyes will have hearing problems. When you adopt a white cat, you can ask the vet to check their hearing. A deaf cat can live a perfectly good life too, you just need to communicate more through vibrations and hand signals, and they shouldn't be let outside.
 
-<figure class="illust"><img src="/img/ill-mixed-breed-cats-2.svg" alt="Orange, calico and tuxedo cats on a bench" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg/1280px-Calico_cat%2C_-_Assisi%2C_Italy.jpg" alt="A calico cat in Assisi, Italy" loading="lazy"><figcaption>A calico cat in Assisi, Italy. Photo: Terragio67 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Calico_cat%2C_-_Assisi%2C_Italy.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Does Coat Color Really Decide Personality?
 

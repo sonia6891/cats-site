@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のラグドール編です。
 
-<figure class="illust wide"><img src="/img/ill-ragdoll-cat-1.svg" alt="青い目のポイントカラーのラグドール" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Ragdoll_Cat_Eyes_ACAS-RG-5.jpg/1280px-Ragdoll_Cat_Eyes_ACAS-RG-5.jpg" alt="ラグドールの青い目" loading="lazy"><figcaption>ラグドールの青い目。写真：Shadowmeld Photography／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Ragdoll_Cat_Eyes_ACAS-RG-5.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ラグドールはどうやって生まれたの？
 

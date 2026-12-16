@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のアメリカンカール編です。
 
-<figure class="illust wide"><img src="/img/ill-american-curl-1.svg" alt="耳が後ろに反ったアメリカンカールの横顔" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%91%D1%80%D0%BB_ShiningCurl_Lepel_ZBS_%28American_curl_ShiningCurl_Lepel_ZBS-%29_%282261124998%29.jpg/1280px-%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%91%D1%80%D0%BB_ShiningCurl_Lepel_ZBS_%28American_curl_ShiningCurl_Lepel_ZBS-%29_%282261124998%29.jpg" alt="耳が後ろにカールしたアメリカンカール" loading="lazy"><figcaption>耳が後ろにカールしたアメリカンカール。写真：Nickolas Titkov／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%91%D1%80%D0%BB_ShiningCurl_Lepel_ZBS_%28American_curl_ShiningCurl_Lepel_ZBS-%29_%282261124998%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## アメリカンカールはどうやって生まれたの？
 

@@ -14,7 +14,7 @@ draft: true
 
 青島への基本的なアクセスは [日本の猫スポットまとめ](/ja/japan-cat-spots/) に書きました。この記事では、この島の物語をきちんとお話ししたいと思います。島はどこから来て、どうやって有名になったのか。そして今、猫に会いに行くなら、どんな気持ちで行けばいいのか。
 
-<figure class="illust wide"><img src="/img/ill-aoshima-cat-island-1.svg" alt="青島の港で餌を待つ猫たち" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cats_in_aoshima_island_2.JPG/1280px-Cats_in_aoshima_island_2.JPG" alt="愛媛・青島で集まる猫たち" loading="lazy"><figcaption>愛媛・青島で集まる猫たち。写真：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_2.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## イワシ漁の村
 

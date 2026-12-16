@@ -12,7 +12,7 @@ draft: true
 
 이건 조선 제19대 왕 숙종(재위 1674–1720년)과 그의 고양이 이야기로, 한국에서 '고양이도 정이 깊다'는 이야기를 할 때 자주 등장해요. 그런데 이 이야기는 어떻게 전해졌을까요? 어떤 건 문헌에 적혀 있고, 어떤 건 나중에 덧붙여졌을까요? 이 글에서 한 대목씩 풀어 볼게요. 옛 중국 사람들이 고양이를 어떻게 키웠는지는 [고대 중국의 고양이](/ko/cats-in-ancient-china/)를 먼저 읽어 보셔도 좋아요.
 
-<figure class="illust wide"><img src="/img/ill-king-sukjong-cat-1.svg" alt="창가에 엎드려 누군가를 기다리는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg/1280px-A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg" alt="문 앞에서 문을 열어 주길 기다리는 고양이(불가리아 바르나)" loading="lazy"><figcaption>문 앞에서 문을 열어 주길 기다리는 고양이(불가리아 바르나). 사진: Alexey Komarov / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 후원에서 데려온 고양이
 

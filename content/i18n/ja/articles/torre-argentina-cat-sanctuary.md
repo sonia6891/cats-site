@@ -40,7 +40,7 @@ draft: true
 
 ここもずっと順調だったわけではありません。2012年には、遺跡を管理する当局が保護区に遺跡からの立ち退きを求め、大きな反発が起きました。報道によると、3万人以上が残留を支持する署名をしたそうです。その後、両者が歩み寄り、保護区は残ることになりました。
 
-<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="ローマの遺跡の柱で眠る猫たち" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg/1280px-Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg" alt="ローマ・トッレ・アルジェンティーナ広場の遺跡にいる猫" loading="lazy"><figcaption>ローマ・トッレ・アルジェンティーナ広場の遺跡にいる猫。写真：Andy Rusch／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 行き方とおすすめの時期
 

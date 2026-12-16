@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的喜馬拉雅貓篇。
 
-<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="坐在扶手椅上的藍眼喜馬拉雅貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Himalayan_Cat.jpg/1280px-Himalayan_Cat.jpg" alt="喜馬拉雅貓，藍眼睛和深色的臉" loading="lazy"><figcaption>喜馬拉雅貓，藍眼睛和深色的臉。照片：Joseph Morris／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Himalayan_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 喜馬拉雅貓是怎麼來的？
 

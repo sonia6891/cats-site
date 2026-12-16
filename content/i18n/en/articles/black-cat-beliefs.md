@@ -12,7 +12,7 @@ A black cat crosses your path. Do you think "today's going to be a bad day," or 
 
 The answer really depends on where you grew up. The very same all-black coat makes a cat a witch's companion in some places, and a lucky charm that sailors and shopkeepers are eager to have in others. In this post we'll travel once around the globe to see what reputation black cats have in different places, and at the end we'll talk a little about the real situation black cats face. Let's be clear up front: everything below is **what people in different places believe**, not scientific fact. A black cat is just a cat. It doesn't care about luck, only about getting petted.
 
-<figure class="illust"><img src="/img/ill-black-cat-beliefs-1.svg" alt="Yellow-eyed black cat on a cushion at night" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Yellow-eyed_Black_Cat.jpg/1280px-Yellow-eyed_Black_Cat.jpg" alt="A yellow-eyed black cat" loading="lazy"><figcaption>A yellow-eyed black cat. Photo: Mcheer372 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Yellow-eyed_Black_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Europe — How Did Black Cats Get Tied to Witches?
 

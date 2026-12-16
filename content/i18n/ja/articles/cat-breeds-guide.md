@@ -12,7 +12,7 @@ draft: true
 
 先にわたしたちの立場をお伝えしておくと、品種はあくまで目安です。**猫の性格は1匹1匹かなり違います**。それに、いちばん多くて、いちばん家を必要としているのは、実は品種のない [ミックス猫](/ja/mixed-breed-cats/) なんです。このことは最後にしっかりお話しします。
 
-<figure class="illust wide"><img src="/img/ill-cat-breeds-guide-1.svg" alt="いろいろな猫種が六匹並んで座る" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Indian_Cat_breed.jpg/1280px-Indian_Cat_breed.jpg" alt="寄り添う2匹の猫" loading="lazy"><figcaption>寄り添う2匹の猫。写真：Kottairajcs／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Indian_Cat_breed.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 猫の種類一覧表：人気の15品種
 
@@ -135,7 +135,7 @@ draft: true
 
 **どうしても品種猫を買いたい場合は**、きちんと登録していて、親猫や健康診断の記録を見せてくれるブリーダーを選んでください。安いから、「すぐ連れて帰れる」からといって、どこから来たのかわからない猫を買わないこと。見た目の特徴をわざと強調して猫を苦しめるような繁殖を応援しないことも大切です。
 
-<figure class="illust"><img src="/img/ill-cat-breeds-guide-2.svg" alt="保護施設で家族を待つ猫たち" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg/1280px-FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg" alt="アメリカ・ノースダコタ州の動物保護施設" loading="lazy"><figcaption>アメリカ・ノースダコタ州の動物保護施設。写真：Patsy Lynch / FEMA／パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:FEMA_-_40654_-_Animal_shelter_in_North_Dakota.jpg">Wikimedia Commons</a></figcaption></figure>
 
 どの子を選んでも、その猫は15年くらい、あるいはそれ以上一緒にいてくれます。人気の品種を選ぶことより、自分の暮らしに合う猫を選ぶことのほうがずっと大切です。
 

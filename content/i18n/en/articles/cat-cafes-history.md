@@ -12,7 +12,7 @@ A lot of people go to their first cat café while traveling in Japan, so they as
 
 This post starts with that café and follows cat cafés as they took off in Japan and then spread to the West and Korea. We'll also be honest about the concerns animal groups have with cat cafés, and finish with how to pick a café that's "good for cats."
 
-<figure class="illust wide"><img src="/img/ill-cat-cafes-history-1.svg" alt="Cats napping on shelves in a cat café" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cat_cafe_vilnius_02.jpg/1280px-Cat_cafe_vilnius_02.jpg" alt="A cat at a cat café in Vilnius, Lithuania" loading="lazy"><figcaption>A cat at a cat café in Vilnius, Lithuania. Photo: Sh.aliaksei / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_cafe_vilnius_02.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where It Began — Taipei's Cat Flower Garden, 1998
 

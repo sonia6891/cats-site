@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的埃及貓篇。
 
-<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="銀色斑點、綠眼睛的埃及貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Egyptian_Mau_Bronze.jpg/1280px-Egyptian_Mau_Bronze.jpg" alt="青銅色的埃及貓，身上天生的斑點" loading="lazy"><figcaption>青銅色的埃及貓，身上天生的斑點。照片：liz west／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Bronze.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 埃及貓是怎麼來的？
 
@@ -78,7 +78,7 @@ draft: true
 
 埃及貓在台灣很少見。其實收容所裡有很多斑點、虎斑的 [米克斯](/mixed-breed-cats/)，一樣好動、一樣漂亮。如果真的要買，請找願意讓你看父母貓和健康檢查紀錄的合法繁殖者，也要小心有人拿一般的斑點米克斯冒充。
 
-<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="跳起來撲逗貓棒的埃及貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Egyptian_Mau_Kitten.jpg" alt="埃及貓幼貓" loading="lazy"><figcaption>埃及貓幼貓。照片：Christophermxyoung／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Kitten.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

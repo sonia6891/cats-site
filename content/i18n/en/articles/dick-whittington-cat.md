@@ -12,7 +12,7 @@ If you spend Christmas in Britain, there's a good chance you'll see one name on 
 
 It sounds like a fairy tale, but the main character really existed. It's just that the real man and the man in the story are almost two different people. In this post we'll start with the familiar legend, then look at the historical Richard Whittington, and finally talk about how this cat got "stuck" to him.
 
-<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="Cat on a rooftop gazing at the city" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dick_Whittington%E2%80%99s_Cat_in_London.jpg/1280px-Dick_Whittington%E2%80%99s_Cat_in_London.jpg" alt="The statue of Whittington&#x27;s cat at the foot of Highgate Hill, London" loading="lazy"><figcaption>The statue of Whittington&#x27;s cat at the foot of Highgate Hill, London. Photo: Felipe Tofani / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Dick_Whittington%E2%80%99s_Cat_in_London.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## The Legend — A Life Changed by a Cat
 

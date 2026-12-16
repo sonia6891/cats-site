@@ -12,7 +12,7 @@ draft: true
 
 동화처럼 들리지만, 주인공은 실제로 있었던 사람이에요. 다만 실제의 그와 이야기 속의 그는 거의 다른 사람이에요. 이 글에서는 먼저 익숙한 전설을 이야기하고, 이어서 역사 속 리처드 휘팅턴을 살펴본 다음, 이 고양이가 어떻게 그에게 '딱 붙게' 됐는지 이야기해 볼게요.
 
-<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="지붕 위에서 도시를 바라보는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dick_Whittington%E2%80%99s_Cat_in_London.jpg/1280px-Dick_Whittington%E2%80%99s_Cat_in_London.jpg" alt="런던 하이게이트 언덕 아래의 휘팅턴의 고양이 동상" loading="lazy"><figcaption>런던 하이게이트 언덕 아래의 휘팅턴의 고양이 동상. 사진: Felipe Tofani / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Dick_Whittington%E2%80%99s_Cat_in_London.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 런던 시장 고양이 이야기, 고양이 한 마리로 바뀐 인생
 

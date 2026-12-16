@@ -37,7 +37,7 @@ keywords: 猫 自動トイレ おすすめ, 全自動猫トイレ, 自動トイ�
 
 はじめて見ると怖がる猫は多いです。最初は**電源を入れずに**、普通のトイレとして何日か置いておきましょう。前のトイレもまだ片づけないでください。猫が自分から入るようになったら、自動モードをオンにします。
 
-<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="新しいトイレをのぞく猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Japanese_litter_box_in_use.jpg/1280px-Japanese_litter_box_in_use.jpg" alt="日本でよく見るタイプの猫トイレを使う猫" loading="lazy"><figcaption>日本でよく見るタイプの猫トイレを使う猫。写真：Ocdp／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Japanese_litter_box_in_use.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## デメリットも：自分でやることは残ります
 

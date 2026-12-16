@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的俄羅斯藍貓篇。
 
-<figure class="illust wide"><img src="/img/ill-russian-blue-1.svg" alt="窗台上綠眼睛的俄羅斯藍貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Russian_Blue_Cat_Looking_Up.jpg/1280px-Russian_Blue_Cat_Looking_Up.jpg" alt="抬頭往上看的俄羅斯藍貓" loading="lazy"><figcaption>抬頭往上看的俄羅斯藍貓。照片：Buls1585／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_Looking_Up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 俄羅斯藍貓是怎麼來的？
 
@@ -72,7 +72,7 @@ draft: true
 
 俄藍不是到處都有的品種，但收容所和中途偶爾也會有灰藍色的品種貓或混到俄藍血統的貓。也可以看看 [米克斯](/mixed-breed-cats/)，灰色的米克斯一樣安靜可愛，個性也很多樣。如果真的要買，請找願意讓你看父母貓和健康檢查紀錄的合法繁殖者，不要只看「純種」兩個字。
 
-<figure class="illust"><img src="/img/ill-russian-blue-2.svg" alt="坐在窗邊層架上的綠眼俄羅斯藍貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Russian_Blue_Cat_American_type.jpg/1280px-Russian_Blue_Cat_American_type.jpg" alt="一隻俄羅斯藍貓" loading="lazy"><figcaption>一隻俄羅斯藍貓。照片：Doug Miller／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_American_type.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

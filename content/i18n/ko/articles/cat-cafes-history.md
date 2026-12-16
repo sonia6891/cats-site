@@ -12,7 +12,7 @@ draft: true
 
 이 글은 그 가게에서 시작해서, 고양이 카페가 어떻게 일본에서 인기를 얻고 유럽과 미국, 한국까지 퍼졌는지 살펴봐요. 동물 단체들이 고양이 카페에 대해 품는 우려도 솔직하게 이야기하고, 마지막으로 '고양이에게 좋은' 가게를 고르는 방법을 정리했어요.
 
-<figure class="illust wide"><img src="/img/ill-cat-cafes-history-1.svg" alt="고양이 카페 선반과 방석에서 자는 고양이들" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cat_cafe_vilnius_02.jpg/1280px-Cat_cafe_vilnius_02.jpg" alt="리투아니아 빌뉴스의 고양이 카페에 있는 고양이" loading="lazy"><figcaption>리투아니아 빌뉴스의 고양이 카페에 있는 고양이. 사진: Sh.aliaksei / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_cafe_vilnius_02.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 시작, 1998년 타이베이의 샤오마오화위안
 

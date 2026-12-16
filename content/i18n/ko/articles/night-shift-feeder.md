@@ -44,7 +44,7 @@ keywords: 고양이 자동급식기 추천, 직장인 고양이, 야간근무 �
 
 자세한 내용은 따로 글을 썼어요. [세척하기 쉬운 고양이 정수기 고르는 법](/ko/cat-water-fountain/)
 
-<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="밤에 급수기에서 물 마시는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg/1280px-Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg" alt="포르투갈 몬산투 마을의 분수에서 물을 마시는 고양이" loading="lazy"><figcaption>포르투갈 몬산투 마을의 분수에서 물을 마시는 고양이. 사진: Jules Verne Times Two / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 기계가 다 해 주지는 않아요
 

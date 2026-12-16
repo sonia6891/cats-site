@@ -26,7 +26,7 @@ draft: true
 
 ## 猫村で見られるもの
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="猴硐の猫橋でくつろぐ猫たち" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Interior_of_Houtong_Cat_Bridge_20260427.jpg/1280px-Interior_of_Houtong_Cat_Bridge_20260427.jpg" alt="猴硐の猫橋の内部。あちこちに猫のデザイン" loading="lazy"><figcaption>猴硐の猫橋の内部。あちこちに猫のデザイン。写真：阿道／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Interior_of_Houtong_Cat_Bridge_20260427.jpg">Wikimedia Commons</a></figcaption></figure>
 
 - **猫橋**：駅から猫村へ渡る橋で、橋そのものがフォトスポットです。
 - **猫村の旧宿舎エリア**：昔、炭鉱で働く人たちが住んでいた宿舎です。今は路地にも階段にも、あちこちに猫がいます。
@@ -34,7 +34,7 @@ draft: true
 - **猫カフェ**：猫村の上のほうの路地に何軒かあって、歩き疲れたらひと休みできます。看板猫がいるお店もあります。
 - **猴硐炭鉱博物園区**：猫村が昔どんな場所だったのか知りたい人は、ついでに寄ってみてください。
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="古い宿舎の路地にいる三毛猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Black_cat_at_Houtong_Cat_Village_February_2026.jpg/1280px-Black_cat_at_Houtong_Cat_Village_February_2026.jpg" alt="猴硐猫村の黒猫（2026年2月）" loading="lazy"><figcaption>猴硐猫村の黒猫（2026年2月）。写真：4300streetcar／<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Black_cat_at_Houtong_Cat_Village_February_2026.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 猫に会う前に知っておきたいこと
 

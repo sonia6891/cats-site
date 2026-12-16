@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のコーニッシュレックス編です。
 
-<figure class="illust wide"><img src="/img/ill-cornish-rex-1.svg" alt="背中が弓なりの巻き毛の猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Gatos_Cornish_Rex_01.jpg/1280px-Gatos_Cornish_Rex_01.jpg" alt="細い体と弓なりの背中のコーニッシュレックス" loading="lazy"><figcaption>細い体と弓なりの背中のコーニッシュレックス。写真：Alexandre Gonçalves／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Gatos_Cornish_Rex_01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## コーニッシュレックスはどうやって生まれたの？
 
@@ -77,7 +77,7 @@ CFAの記事によると、多くの飼い主がコーニッシュレックス�
 
 台湾ではコーニッシュレックスはあまり見かけませんが、品種猫が飼育放棄されることもあるので、まずは保護施設や預かりボランティアに聞いてみてください。遊び好きで甘えん坊な性格にひかれたのなら、同じように人なつこい [ミックス猫](/ja/mixed-breed-cats/) もたくさんいます。どうしても買う場合は、親猫の健康状態を説明してくれて、血液型検査もしている、きちんとしたブリーダーを選びましょう。
 
-<figure class="illust"><img src="/img/ill-cornish-rex-2.svg" alt="毛布にくるまるコーニッシュレックス" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20170604_kot_wystawa_Krak%C3%B3w_8006.jpg/1280px-20170604_kot_wystawa_Krak%C3%B3w_8006.jpg" alt="ポーランド・クラクフのキャットショーのコーニッシュレックス" loading="lazy"><figcaption>ポーランド・クラクフのキャットショーのコーニッシュレックス。写真：Jakub Hałun／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:20170604_kot_wystawa_Krak%C3%B3w_8006.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

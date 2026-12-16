@@ -28,7 +28,7 @@ The sitter comes to your place to feed your cat, scoop the litter and play with 
 
 **Things to ask**: how many times a day they'll come, how long each visit is, whether they'll send you photos or videos, and whether they've had cats or looked after cats before. The first time you work with someone, it's best to have them come over and meet first, so you can see whether your cat gets along with them.
 
-<figure class="illust"><img src="/img/ill-cat-care-when-traveling-1.svg" alt="Black cat waiting by the front door" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Waiting_for_you.jpg/1280px-Waiting_for_you.jpg" alt="A cat waiting at the door for someone to come home" loading="lazy"><figcaption>A cat waiting at the door for someone to come home. Photo: Chiffkinney1000 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Waiting_for_you.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Pet Hotel (Boarding)
 
@@ -36,7 +36,7 @@ Your cat stays at the hotel, where someone is around all day. It's a good fit fo
 
 **Watch out for**: cats tend to get nervous in a new place, and some stop eating. Go see the place in person first, ask whether cats and dogs are kept apart, and bring along a blanket or toy your cat knows. Many hotels require vaccinations to be up to date, so ask what you need to get ready.
 
-<figure class="illust"><img src="/img/ill-cat-care-when-traveling-2.svg" alt="Calico napping in a pet carrier" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/2007-01-13_Cat_in_a_carrier_%28square%29.jpg/1280px-2007-01-13_Cat_in_a_carrier_%28square%29.jpg" alt="A cat in a carrier" loading="lazy"><figcaption>A cat in a carrier. Photo: Greg Mote / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:2007-01-13_Cat_in_a_carrier_%28square%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Just an Automatic Feeder? How Long Can a Cat Be Left Alone
 

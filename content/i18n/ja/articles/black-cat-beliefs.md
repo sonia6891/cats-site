@@ -12,7 +12,7 @@ draft: true
 
 その答えは、じつはどこで育ったかによって変わります。同じ黒い毛並みでも、ある場所では魔女の仲間とされ、別の場所では船乗りや商売人がほしがる幸運のお守りになる。この記事では地球をぐるっと一周して、各地での黒猫の評判を見ていきます。最後に、現実の黒猫たちが置かれている状況についてもお話しします。先にお断りしておくと、ここで紹介するのはどれも**各地に伝わる言い伝え**で、科学的な事実ではありません。黒猫はただの猫。運のことなんて気にせず、なでてもらうことしか考えていません。
 
-<figure class="illust"><img src="/img/ill-black-cat-beliefs-1.svg" alt="月夜にクッションに座る黒猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Yellow-eyed_Black_Cat.jpg/1280px-Yellow-eyed_Black_Cat.jpg" alt="黄色い目の黒猫" loading="lazy"><figcaption>黄色い目の黒猫。写真：Mcheer372／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Yellow-eyed_Black_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ヨーロッパ：黒猫はどうして魔女と結びついたの？
 

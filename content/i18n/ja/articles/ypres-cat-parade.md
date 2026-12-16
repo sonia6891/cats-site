@@ -12,7 +12,7 @@ draft: true
 
 これはベルギーのイーペル（オランダ語で Ieper、英語ではよく Ypres と書かれます）の猫祭り、カッテンストゥット（Kattenstoet）。意味はだいたい「猫の行列」です。今ではにぎやかでかわいいカーニバルですが、このお祭りが記念しているのは、猫にとってちっともかわいくない歴史なんです。この記事ではその歴史をきちんと整理して、見に行きたい人が知っておきたいこともまとめました。
 
-<figure class="illust wide"><img src="/img/ill-ypres-cat-parade-1.svg" alt="織物会館前を進む巨大猫の山車" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kattenstoet_2012.JPG/1280px-Kattenstoet_2012.JPG" alt="ベルギー・イーペルの猫祭りパレードの巨大な猫（2012年）" loading="lazy"><figcaption>ベルギー・イーペルの猫祭りパレードの巨大な猫（2012年）。写真：Zeisterre／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kattenstoet_2012.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## まずは黒歴史から：鐘楼から本当に猫が投げられていた
 

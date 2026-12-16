@@ -12,7 +12,7 @@ In Japan, cats have two faces. One is the smiling maneki neko at the shop door w
 
 How can the same animal be both a bringer of good fortune and a monster? In this post we'll talk about Japan's most famous cat yokai: the nekomata, the bakeneko, and the "Nabeshima bakeneko disturbance" that gave a domain lord such a headache. The stories are a little spooky, but we promise they won't scare you.
 
-<figure class="illust"><img src="/img/ill-japanese-cat-yokai-1.svg" alt="Two-tailed nekomata on a moonlit roof" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Apparition_of_the_monstrous_cat.jpg/1280px-Apparition_of_the_monstrous_cat.jpg" alt="A monstrous cat in an Edo-period ukiyo-e print" loading="lazy"><figcaption>A monstrous cat in an Edo-period ukiyo-e print. Photo: Public domain / <a href="https://commons.wikimedia.org/wiki/File:Apparition_of_the_monstrous_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Nekomata (猫又) — From Mountain Beast to the Old Cat at Home
 

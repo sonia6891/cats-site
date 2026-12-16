@@ -12,7 +12,7 @@ draft: true
 
 可是翻開最早的文字紀錄，關於這兩隻貓的描述其實少得驚人。我們在 [世界神話與傳說裡的貓](/cats-in-world-myths/) 簡單提過芙蕾雅的貓車，這篇再往下挖一層：原典到底寫了幾句？維京人身邊真的有貓嗎？挪威人說的「森林貓」又是怎麼回事？
 
-<figure class="illust wide"><img src="/img/ill-norse-cats-freyja-1.svg" alt="木屋旁雪地裡的長毛大貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Dalaja_Doll-norvegien_ambre-blotched-tabby-blanc-neige2009b.jpg" alt="雪地裡的挪威森林貓" loading="lazy"><figcaption>雪地裡的挪威森林貓。照片：Gangburgondes／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Dalaja_Doll-norvegien_ambre-blotched-tabby-blanc-neige2009b.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 原典裡的芙蕾雅與貓：其實只有三處
 

@@ -12,7 +12,7 @@ draft: true
 
 그래서 사바나캣은 다른 품종과 많이 달라요. 성격, 필요한 공간, 지역마다 다른 법규, 그리고 번식 자체에 얽힌 동물 복지 문제까지 미리 잘 생각해 봐야 해요. 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 사바나캣 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-savannah-cat-1.svg" alt="큰 귀와 점무늬의 사바나 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Savannah_Cat_closeup.jpg/1280px-Savannah_Cat_closeup.jpg" alt="사바나 고양이 클로즈업, 큰 귀와 점무늬" loading="lazy"><figcaption>사바나 고양이 클로즈업, 큰 귀와 점무늬. 사진: Jason Douglas / 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:Savannah_Cat_closeup.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 사바나캣은 어떻게 생겨났을까?
 

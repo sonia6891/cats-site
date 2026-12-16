@@ -40,7 +40,7 @@ draft: true
 
 さらに2018年には、旅行で訪れた人たちが Kotor Kitties という公益団体をつくり、外猫の不妊・去勢手術やごはん、診察をしています。2022年にはモンテネグロで正式に登録されました。猫が多い場所の裏には、必ず世話をしている人がいて、数が増えすぎないようにがんばっている人もいるんです。
 
-<figure class="illust wide"><img src="/img/ill-kotor-cats-1.svg" alt="旧市街の階段の猫と猫雑貨の窓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/A_feral_cat_in_Kotor%2C_Montenegro-3.jpg/1280px-A_feral_cat_in_Kotor%2C_Montenegro-3.jpg" alt="モンテネグロ・コトル旧市街の猫" loading="lazy"><figcaption>モンテネグロ・コトル旧市街の猫。写真：Alexey Komarov／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_feral_cat_in_Kotor%2C_Montenegro-3.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 行き方とおすすめの時期
 

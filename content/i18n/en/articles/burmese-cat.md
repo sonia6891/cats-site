@@ -12,7 +12,7 @@ A deep brown coat that feels like silk, and a body that's much heavier than it l
 
 This is the Burmese post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-burmese-cat-1.svg" alt="Dark brown Burmese with golden eyes" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg/1280px-BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg" alt="A champagne Burmese kitten" loading="lazy"><figcaption>A champagne Burmese kitten. Photo: Sergey Lubov / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Burmese Cat Come From?
 

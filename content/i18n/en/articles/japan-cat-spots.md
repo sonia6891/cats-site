@@ -12,7 +12,7 @@ draft: true
 
 Japan has quite a few places that are all about cats. This post rounds up three of the better-known ones. For some you need to catch a boat, and one you can reach right inside Tokyo.
 
-<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="Cat under a torii beside a lucky cat" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg/1280px-Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg" alt="The famous Sleeping Cat carving at Toshogu Shrine, Nikko" loading="lazy"><figcaption>The famous Sleeping Cat carving at Toshogu Shrine, Nikko. Photo: Adam Jones / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## The Three Spots Side by Side
 

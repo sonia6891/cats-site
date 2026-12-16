@@ -12,7 +12,7 @@ A short blue-gray coat with a silvery sheen, paired with green eyes. A Russian B
 
 This is the Russian Blue post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-russian-blue-1.svg" alt="Green-eyed Russian Blue on a windowsill" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Russian_Blue_Cat_Looking_Up.jpg/1280px-Russian_Blue_Cat_Looking_Up.jpg" alt="A Russian Blue looking up" loading="lazy"><figcaption>A Russian Blue looking up. Photo: Buls1585 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_Looking_Up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Do Russian Blue Cats Come From?
 
@@ -72,7 +72,7 @@ Not such a good fit: homes that are often lively with frequent guests, or homes 
 
 The Russian Blue isn't a breed you'll find everywhere, but shelters and foster homes do sometimes have blue-gray purebred cats or cats with some Russian Blue in them. You can also take a look at [mixed-breed cats](/en/mixed-breed-cats/). Gray mixed-breed cats are just as quiet and lovable, with all kinds of personalities. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats and their health check records, and don't go just by the word "purebred."
 
-<figure class="illust"><img src="/img/ill-russian-blue-2.svg" alt="Green-eyed Russian Blue on a high shelf" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Russian_Blue_Cat_American_type.jpg/1280px-Russian_Blue_Cat_American_type.jpg" alt="A Russian Blue" loading="lazy"><figcaption>A Russian Blue. Photo: Doug Miller / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_American_type.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

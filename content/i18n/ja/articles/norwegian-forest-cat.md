@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のノルウェージャンフォレストキャット編です。
 
-<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="胸毛ふさふさのノルウェージャン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Norwegian_Forest_Cat_in_snow.jpg/1280px-Norwegian_Forest_Cat_in_snow.jpg" alt="雪の中のノルウェージャンフォレストキャット" loading="lazy"><figcaption>雪の中のノルウェージャンフォレストキャット。写真：Durator／パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:Norwegian_Forest_Cat_in_snow.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ノルウェージャンフォレストキャットはどうやって生まれたの？
 

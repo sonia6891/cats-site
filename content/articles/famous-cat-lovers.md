@@ -12,7 +12,7 @@ draft: true
 
 這篇我們挑了幾位查得到可靠紀錄的愛貓名人，從美國、英國到日本和中國，也把一個流傳很廣、但其實**查不到證據**的故事拿出來講清楚：牛頓真的發明了貓門嗎？海明威和他的六趾貓太有名了，我們另外寫在 [海明威故居的六趾貓](/hemingway-home-cats/)，這裡就不重複。
 
-<figure class="illust wide"><img src="/img/ill-famous-cat-lovers-1.svg" alt="橘貓趴在書桌筆記本旁" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/1280px-2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg" alt="站在書桌上、盯著筆電鍵盤的虎斑貓" loading="lazy"><figcaption>站在書桌上、盯著筆電鍵盤的虎斑貓。照片：Famartin／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 馬克吐溫：出門旅行還要「租貓」
 

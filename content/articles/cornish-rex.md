@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的柯尼斯捲毛貓篇。
 
-<figure class="illust wide"><img src="/img/ill-cornish-rex-1.svg" alt="背部拱起的捲毛柯尼斯捲毛貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Gatos_Cornish_Rex_01.jpg/1280px-Gatos_Cornish_Rex_01.jpg" alt="柯尼斯捲毛貓，細長的身體和拱起來的背" loading="lazy"><figcaption>柯尼斯捲毛貓，細長的身體和拱起來的背。照片：Alexandre Gonçalves／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Gatos_Cornish_Rex_01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 柯尼斯捲毛貓是怎麼來的？
 
@@ -77,7 +77,7 @@ CFA 的文章說很多飼主叫牠「魔鬼氈貓」，因為牠總是黏著人�
 
 柯尼斯在台灣不算常見，但品種貓被棄養的情況還是有，可以先問問收容所和中途。如果你喜歡的是牠愛玩、愛黏人的個性，很多 [米克斯](/mixed-breed-cats/) 也一樣熱情。真的要買的話，請找願意說明父母貓健康狀況、驗過血型的合法繁殖者。
 
-<figure class="illust"><img src="/img/ill-cornish-rex-2.svg" alt="大耳朵捲毛貓裹著毯子取暖" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20170604_kot_wystawa_Krak%C3%B3w_8006.jpg/1280px-20170604_kot_wystawa_Krak%C3%B3w_8006.jpg" alt="貓展上的柯尼斯捲毛貓（波蘭克拉科夫）" loading="lazy"><figcaption>貓展上的柯尼斯捲毛貓（波蘭克拉科夫）。照片：Jakub Hałun／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:20170604_kot_wystawa_Krak%C3%B3w_8006.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

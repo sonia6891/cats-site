@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的美國捲耳貓篇。
 
-<figure class="illust wide"><img src="/img/ill-american-curl-1.svg" alt="捲耳貓側臉，耳朵往後捲" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%91%D1%80%D0%BB_ShiningCurl_Lepel_ZBS_%28American_curl_ShiningCurl_Lepel_ZBS-%29_%282261124998%29.jpg/1280px-%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%91%D1%80%D0%BB_ShiningCurl_Lepel_ZBS_%28American_curl_ShiningCurl_Lepel_ZBS-%29_%282261124998%29.jpg" alt="美國捲耳貓，耳朵往後捲" loading="lazy"><figcaption>美國捲耳貓，耳朵往後捲。照片：Nickolas Titkov／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D1%91%D1%80%D0%BB_ShiningCurl_Lepel_ZBS_%28American_curl_ShiningCurl_Lepel_ZBS-%29_%282261124998%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 美國捲耳貓是怎麼來的？
 

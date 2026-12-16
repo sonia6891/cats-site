@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のスフィンクス編です。
 
-<figure class="illust wide"><img src="/img/ill-sphynx-cat-1.svg" alt="大きな耳とおでこのしわのスフィンクス" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/1_adult_cat_Sphynx._img_047.jpg/1280px-1_adult_cat_Sphynx._img_047.jpg" alt="大人のスフィンクス" loading="lazy"><figcaption>大人のスフィンクス。写真：Dmitry Makeev／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:1_adult_cat_Sphynx._img_047.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## スフィンクスはどうやって生まれたの？
 

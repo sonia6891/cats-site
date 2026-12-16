@@ -12,7 +12,7 @@ A tiny body, big eyes and big ears, and a coat the color of ivory with a hint of
 
 This is the Singapura post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-singapura-cat-1.svg" alt="Singapura cat with big eyes and ears" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Singapura_cat%2C_crouching.JPG/1280px-Singapura_cat%2C_crouching.JPG" alt="A Singapura with its big eyes and big ears" loading="lazy"><figcaption>A Singapura with its big eyes and big ears. Photo: Wikimedia Commons user / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Singapura_cat%2C_crouching.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Singapura Cat Come From?
 
@@ -76,7 +76,7 @@ Less suited to: people who are often out all day, or homes that are very busy an
 
 Singapuras are very rare in Taiwan, and what many people really want is a cat that's "small, cute and affectionate," which you can also find among the [mixed-breed cats](/en/mixed-breed-cats/) in shelters and foster homes there. If you really do want to buy, please find a legal breeder who's willing to show you the parent cats' PK deficiency and PRA DNA tests and health records.
 
-<figure class="illust"><img src="/img/ill-singapura-cat-2.svg" alt="Singapura looking down from a bookcase" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Singapura_Cats_%28cropped%29.jpg" alt="Two Singapura cats" loading="lazy"><figcaption>Two Singapura cats. Photo: Straits Singapuras / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Singapura_Cats_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

@@ -59,7 +59,7 @@ keywords: 고양이 입양 준비물, 초보 집사, 고양이 키우기 필수�
 
 막 온 고양이는 보통 먼저 숨어요. 아주 정상이에요. 종이상자나 지붕 있는 숨숨집을 준비해서 안심할 수 있게 해 주고, 억지로 끌어내지 마세요.
 
-<figure class="illust"><img src="/img/ill-new-cat-checklist-3.svg" alt="상자에서 얼굴 내민 턱시도 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cat_into_the_box.jpg/1280px-Cat_into_the_box.jpg" alt="상자 속에 쏙 들어간 고양이" loading="lazy"><figcaption>상자 속에 쏙 들어간 고양이. 사진: 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:Cat_into_the_box.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 첫 주에 할 일
 

@@ -12,7 +12,7 @@ draft: true
 
 これがスコットランドの伝説に出てくる Cat Sìth（Cait Sìth、Cat Sidhe とも書き、日本語ではよく「ケット・シー」と呼ばれます）です。[世界の神話と伝説のなかの猫](/ja/cats-in-world-myths/) では短く紹介しましたが、この記事では、この猫の物語と出典、そして1980年代に「本当につかまった」黒猫のことまで、まとめてお話しします。
 
-<figure class="illust wide"><img src="/img/ill-cat-sith-legend-1.svg" alt="高地に座る胸の白い黒猫とミルク" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/A_black_cat_with_dab_of_white_paint_on_chest_%282014%3B_cropped_2025%29.jpg/1280px-A_black_cat_with_dab_of_white_paint_on_chest_%282014%3B_cropped_2025%29.jpg" alt="胸に白い毛がひと房ある黒猫。伝説のキャット・シーのよう" loading="lazy"><figcaption>胸に白い毛がひと房ある黒猫。伝説のキャット・シーのよう。写真：Michael Palmer／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_black_cat_with_dab_of_white_paint_on_chest_%282014%3B_cropped_2025%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ケット・シーとは？
 

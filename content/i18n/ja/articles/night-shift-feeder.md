@@ -44,7 +44,7 @@ keywords: 自動給餌器 猫 おすすめ, 夜勤 猫, 共働き 猫
 
 くわしくは別の記事にまとめました：[猫の給水器、掃除しやすいのはどれ？](/ja/cat-water-fountain/)
 
-<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="夜に給水器で水を飲む猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg/1280px-Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg" alt="ポルトガル・モンサントの泉で水を飲む猫" loading="lazy"><figcaption>ポルトガル・モンサントの泉で水を飲む猫。写真：Jules Verne Times Two／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 機械にまかせきりはNG
 

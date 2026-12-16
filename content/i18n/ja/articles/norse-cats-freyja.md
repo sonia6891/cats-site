@@ -12,7 +12,7 @@ draft: true
 
 ところが、いちばん古い文字の記録をひらいてみると、この二匹の猫についての描写は驚くほど少ないのです。[世界の神話と伝説のなかの猫](/ja/cats-in-world-myths/) ではフレイヤの猫の戦車に軽く触れましたが、この記事ではもう一歩掘り下げます。原典には実際に何行書かれているのか。ヴァイキングのそばに本当に猫はいたのか。ノルウェーの人がいう「森の猫」とは何なのか。
 
-<figure class="illust wide"><img src="/img/ill-norse-cats-freyja-1.svg" alt="雪の中の山小屋のそばの長毛猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Dalaja_Doll-norvegien_ambre-blotched-tabby-blanc-neige2009b.jpg" alt="雪の中のノルウェージャンフォレストキャット" loading="lazy"><figcaption>雪の中のノルウェージャンフォレストキャット。写真：Gangburgondes／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Dalaja_Doll-norvegien_ambre-blotched-tabby-blanc-neige2009b.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 原典のフレイヤと猫：実はたった3か所
 

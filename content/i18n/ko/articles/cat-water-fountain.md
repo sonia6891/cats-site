@@ -31,7 +31,7 @@ keywords: 고양이 정수기 추천, 무선 정수기, 고양이 정수기 세�
 <li><img src="/img/i-water.svg" alt=""><b>수위가 보임</b><span>물이 없으면 바로 알 수 있어요</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="분해한 정수기 부품을 보는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/A_cat_drinking_water.jpg/1280px-A_cat_drinking_water.jpg" alt="흐르는 물을 마시는 고양이" loading="lazy"><figcaption>흐르는 물을 마시는 고양이. 사진: TrainSimFan / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:A_cat_drinking_water.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 고양이 정수기 세척할 때
 

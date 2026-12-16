@@ -12,7 +12,7 @@ A triangular face, lynx-like tufts on the tips of the ears, a fluffy long coat a
 
 This is the Norwegian Forest Cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="Fluffy-chested Norwegian Forest Cat" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Norwegian_Forest_Cat_in_snow.jpg/1280px-Norwegian_Forest_Cat_in_snow.jpg" alt="A Norwegian Forest Cat in the snow" loading="lazy"><figcaption>A Norwegian Forest Cat in the snow. Photo: Durator / Public domain / <a href="https://commons.wikimedia.org/wiki/File:Norwegian_Forest_Cat_in_snow.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Norwegian Forest Cat Come From?
 

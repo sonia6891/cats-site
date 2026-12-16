@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 재패니즈 밥테일 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="앞발을 든 삼색 재패니즈 밥테일" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alicia_the_Bobtail_Cat.jpg/1280px-Alicia_the_Bobtail_Cat.jpg" alt="짧은 꼬리의 재패니즈 밥테일" loading="lazy"><figcaption>짧은 꼬리의 재패니즈 밥테일. 사진: Linrx81 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Alicia_the_Bobtail_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 재패니즈 밥테일은 어떻게 생겨났을까?
 

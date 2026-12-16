@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 버만 고양이 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="파란 눈에 흰 장갑을 낀 버먼" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Tallulah%2C_a_Seal-Point_Birman_cat.jpg/1280px-Tallulah%2C_a_Seal-Point_Birman_cat.jpg" alt="파란 눈과 흰 발의 실포인트 버만" loading="lazy"><figcaption>파란 눈과 흰 발의 실포인트 버만. 사진: Jon McKnight / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Tallulah%2C_a_Seal-Point_Birman_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 버만 고양이는 어떻게 생겨났을까?
 

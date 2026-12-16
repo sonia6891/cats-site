@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的新加坡貓篇。
 
-<figure class="illust wide"><img src="/img/ill-singapura-cat-1.svg" alt="大眼睛大耳朵的新加坡貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Singapura_cat%2C_crouching.JPG/1280px-Singapura_cat%2C_crouching.JPG" alt="新加坡貓的大眼睛和大耳朵" loading="lazy"><figcaption>新加坡貓的大眼睛和大耳朵。照片：Wikimedia Commons 使用者／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Singapura_cat%2C_crouching.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 新加坡貓是怎麼來的？
 
@@ -76,7 +76,7 @@ TICA 在 1979 年給了牠冠軍資格，CFA 是 1988 年。
 
 新加坡貓在台灣很少見，很多人想要的其實是「小隻、可愛、親人」的貓，這在收容所和中途的 [米克斯](/mixed-breed-cats/) 裡也找得到。如果真的要買，請找願意讓你看父母貓 PK 缺乏症、PRA 基因檢測和健康紀錄的合法繁殖者。
 
-<figure class="illust"><img src="/img/ill-singapura-cat-2.svg" alt="坐在書櫃頂端往下看的新加坡貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Singapura_Cats_%28cropped%29.jpg" alt="兩隻新加坡貓" loading="lazy"><figcaption>兩隻新加坡貓。照片：Straits Singapuras／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Singapura_Cats_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

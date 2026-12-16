@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 엑조틱 숏헤어 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-exotic-shorthair-1.svg" alt="납작한 얼굴의 엑조틱 숏헤어" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg/1280px-HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg" alt="홍콩 홍함의 엑조틱 쇼트헤어, 납작한 얼굴" loading="lazy"><figcaption>홍콩 홍함의 엑조틱 쇼트헤어, 납작한 얼굴. 사진: Zoebufigahvex / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 엑조틱 숏헤어는 어떻게 생겨났을까?
 

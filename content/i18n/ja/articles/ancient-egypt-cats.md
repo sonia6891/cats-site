@@ -12,7 +12,7 @@ draft: true
 
 この記事では、好奇心いっぱいの探偵になったつもりで、猫が人間の暮らしに入ってきたところから、猫の女神バステト（Bastet）とその聖地まで順に見ていきます。最後に「伝説」と「証拠」を並べて比べてみましょう。
 
-<figure class="illust"><img src="/img/ill-ancient-egypt-cats-1.svg" alt="博物館の猫のミイラとバステト像" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Cat_mummy_-_Museo_Egizio%2C_Turin_C_2349_01_p06.jpg/1280px-Cat_mummy_-_Museo_Egizio%2C_Turin_C_2349_01_p06.jpg" alt="イタリア・トリノのエジプト博物館の猫のミイラ" loading="lazy"><figcaption>イタリア・トリノのエジプト博物館の猫のミイラ。写真：Marco Chemello／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_mummy_-_Museo_Egizio%2C_Turin_C_2349_01_p06.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 猫の家畜化の起源：猫はいつ人間の暮らしに入ってきた？
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 믿을 만한 기록을 찾을 수 있는 애묘 유명인 몇 명을 골라, 미국과 영국에서 일본과 중국까지 소개할게요. 그리고 널리 퍼졌지만 사실은 **증거를 찾을 수 없는** 이야기 하나도 꺼내서 짚어 볼게요. 뉴턴은 정말 고양이 문을 발명했을까요? 헤밍웨이와 그의 여섯 발가락 고양이는 너무 유명해서 [헤밍웨이 하우스의 여섯 발가락 고양이](/ko/hemingway-home-cats/)에 따로 썼으니, 여기서는 되풀이하지 않을게요.
 
-<figure class="illust wide"><img src="/img/ill-famous-cat-lovers-1.svg" alt="책상 노트 옆에 엎드린 치즈 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg/1280px-2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg" alt="책상 위에서 노트북 키보드를 바라보는 고등어 태비" loading="lazy"><figcaption>책상 위에서 노트북 키보드를 바라보는 고등어 태비. 사진: Famartin / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:2020-12-09_15_43_51_A_tabby_cat_standing_on_a_desk_looking_at_a_laptop_computer_keyboard_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 마크 트웨인 고양이, 여행 가서도 고양이를 '빌렸어요'
 

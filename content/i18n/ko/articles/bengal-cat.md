@@ -12,7 +12,7 @@ draft: true
 
 이 글은 저희 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 벵갈 고양이 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="통나무에 엎드린 표범 무늬 벵갈 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bengal_-_19.jpg/1280px-Bengal_-_19.jpg" alt="벵골 고양이의 표범 같은 점무늬" loading="lazy"><figcaption>벵골 고양이의 표범 같은 점무늬. 사진: Medium69 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Bengal_-_19.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 벵갈 고양이는 어떻게 생겨났을까?
 

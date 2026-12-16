@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のロシアンブルー編です。
 
-<figure class="illust wide"><img src="/img/ill-russian-blue-1.svg" alt="窓辺に座る緑の目のロシアンブルー" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Russian_Blue_Cat_Looking_Up.jpg/1280px-Russian_Blue_Cat_Looking_Up.jpg" alt="上を見上げるロシアンブルー" loading="lazy"><figcaption>上を見上げるロシアンブルー。写真：Buls1585／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_Looking_Up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ロシアンブルーはどうやって生まれたの？
 
@@ -72,7 +72,7 @@ draft: true
 
 ロシアンブルーはどこにでもいる品種ではありませんが、保護施設や預かりボランティアのところで、グレーがかったブルーの品種猫や、ロシアンブルーの血が入った猫に出会えることもあります。[ミックス猫](/ja/mixed-breed-cats/) にも目を向けてみてください。グレーのミックス猫も同じように静かでかわいく、性格もいろいろです。どうしても買う場合は、親猫や健康診断の記録を見せてくれるきちんとしたブリーダーを選び、「純血種」という言葉だけで決めないようにしましょう。
 
-<figure class="illust"><img src="/img/ill-russian-blue-2.svg" alt="窓辺の棚に座る緑の目のロシアンブルー" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Russian_Blue_Cat_American_type.jpg/1280px-Russian_Blue_Cat_American_type.jpg" alt="ロシアンブルー" loading="lazy"><figcaption>ロシアンブルー。写真：Doug Miller／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Russian_Blue_Cat_American_type.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

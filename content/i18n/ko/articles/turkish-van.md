@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 터키시 반 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-turkish-van-1.svg" alt="호숫가에서 물을 만지는 터키시 반" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Red_Turkish_Van_Male_Tom.png" alt="붉은 무늬 수컷 터키시 반, 흰 몸에 머리와 꼬리만 색" loading="lazy"><figcaption>붉은 무늬 수컷 터키시 반, 흰 몸에 머리와 꼬리만 색. 사진: SamD7 / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Red_Turkish_Van_Male_Tom.png">Wikimedia Commons</a></figcaption></figure>
 
 ## 터키시 반은 어떻게 생겨났을까?
 

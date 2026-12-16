@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 히말라얀 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="안락의자에 앉은 파란 눈 히말라얀" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Himalayan_Cat.jpg/1280px-Himalayan_Cat.jpg" alt="파란 눈과 짙은 얼굴의 히말라얀" loading="lazy"><figcaption>파란 눈과 짙은 얼굴의 히말라얀. 사진: Joseph Morris / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Himalayan_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 히말라얀은 어떻게 생겨났을까?
 

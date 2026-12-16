@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 데본렉스 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="큰 귀와 곱슬털의 데본렉스" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Devon_rex_sweet_nose_%282416838046%29.jpg/1280px-Devon_rex_sweet_nose_%282416838046%29.jpg" alt="큰 눈과 큰 귀를 가진 데본렉스" loading="lazy"><figcaption>큰 눈과 큰 귀를 가진 데본렉스. 사진: Nickolas Titkov / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Devon_rex_sweet_nose_%282416838046%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 데본렉스는 어떻게 생겨났을까?
 
@@ -37,7 +37,7 @@ draft: true
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="담요 위 곱슬털 데본 렉스" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Wavy_fur_of_a_Devon_Rex_cat.jpg/1280px-Wavy_fur_of_a_Devon_Rex_cat.jpg" alt="데본렉스의 물결치는 곱슬 털" loading="lazy"><figcaption>데본렉스의 물결치는 곱슬 털. 사진: Sonja Pauen / <a href="https://creativecommons.org/licenses/by/2.0/de/">CC BY 2.0 de</a> / <a href="https://commons.wikimedia.org/wiki/File:Wavy_fur_of_a_Devon_Rex_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 어떻게 돌봐야 할까?
 

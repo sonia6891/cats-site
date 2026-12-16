@@ -12,7 +12,7 @@ In the basement of one of the richest museums in the world lives a group of cats
 
 This is the State Hermitage Museum in St Petersburg, Russia, whose main building is the Winter Palace, where the tsars once lived. In this post we'll go over where the museum cats came from, how they live now, and finally talk a bit about the cats of Russian fairy tales. A heads-up first: a lot of the early stories about the museum cats are "supposedly" stories, and we'll label them clearly.
 
-<figure class="illust wide"><img src="/img/ill-hermitage-museum-cats-1.svg" alt="Cats in the snow by the Winter Palace" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Hermitage_cat.jpeg" alt="One of the Hermitage Museum cats in St Petersburg" loading="lazy"><figcaption>One of the Hermitage Museum cats in St Petersburg. Photo: ewwl / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Hermitage_cat.jpeg">Wikimedia Commons</a></figcaption></figure>
 
 ## It Started With an Empress's Order
 

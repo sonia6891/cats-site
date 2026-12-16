@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のエジプシャンマウ編です。
 
-<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="緑の目と斑点の銀色エジプシャンマウ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Egyptian_Mau_Bronze.jpg/1280px-Egyptian_Mau_Bronze.jpg" alt="ブロンズのエジプシャンマウ。生まれつきの斑点" loading="lazy"><figcaption>ブロンズのエジプシャンマウ。生まれつきの斑点。写真：liz west／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Bronze.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## エジプシャンマウはどうやって生まれたの？
 
@@ -78,7 +78,7 @@ draft: true
 
 台湾ではエジプシャンマウはとても珍しい猫です。でも保護施設には、斑点やトラ柄の [ミックス猫](/ja/mixed-breed-cats/) がたくさんいて、同じように活発で、同じように美しい子たちです。どうしても買う場合は、親猫や健康診断の記録を見せてくれる、きちんとしたブリーダーを選びましょう。ふつうの斑点のミックス猫をエジプシャンマウだといって売る人もいるので、気をつけてください。
 
-<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="猫じゃらしに飛びつくエジプシャンマウ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Egyptian_Mau_Kitten.jpg" alt="エジプシャンマウの子猫" loading="lazy"><figcaption>エジプシャンマウの子猫。写真：Christophermxyoung／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Kitten.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

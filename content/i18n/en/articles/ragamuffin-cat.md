@@ -12,7 +12,7 @@ A big body, soft, fluffy long fur and big round eyes, and when you pick one up i
 
 This is the RagaMuffin post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="Fluffy RagaMuffin with big round eyes" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/What_are_you_up_to%3F_%287750736126%29.jpg/1280px-What_are_you_up_to%3F_%287750736126%29.jpg" alt="A RagaMuffin at a cat café in Shinjuku, Tokyo" loading="lazy"><figcaption>A RagaMuffin at a cat café in Shinjuku, Tokyo. Photo: Takashi Hososhima / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:What_are_you_up_to%3F_%287750736126%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the RagaMuffin Come From?
 

@@ -12,7 +12,7 @@ These days people jokingly call themselves "cat slaves," as if that's something 
 
 In this post we'll stick to texts and research with sources we can trace, and we'll point out the legends separately. The folktale about why there's no cat in the Chinese zodiac is already in [Cats in World Myths and Legends](/en/cats-in-world-myths/), so we won't repeat it here.
 
-<figure class="illust wide"><img src="/img/ill-cats-in-ancient-china-1.svg" alt="Cat napping on old books by a moon window" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg/1280px-Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg" alt="Woman with Cat by Zhou Wenju (Five Dynasties), National Palace Museum, Taipei" loading="lazy"><figcaption>Woman with Cat by Zhou Wenju (Five Dynasties), National Palace Museum, Taipei. Photo: 周文矩 / Public domain / <a href="https://commons.wikimedia.org/wiki/File:Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## First, a Twist — The "Cat" in Old Books Isn't Always a House Cat
 

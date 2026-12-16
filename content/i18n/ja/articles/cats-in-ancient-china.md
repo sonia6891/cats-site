@@ -12,7 +12,7 @@ draft: true
 
 この記事では、出典がたどれる文献と研究だけを使ってお話しし、伝説の部分はそのつど分けて示します。十二支になぜ猫がいないのかという民話は、[世界の神話と伝説のなかの猫](/ja/cats-in-world-myths/) に書いたので、ここでは繰り返しません。
 
-<figure class="illust wide"><img src="/img/ill-cats-in-ancient-china-1.svg" alt="古書の上で眠る猫と丸窓の猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg/1280px-Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg" alt="五代・周文矩の絵。台北・故宮博物院蔵" loading="lazy"><figcaption>五代・周文矩の絵。台北・故宮博物院蔵。写真：周文矩／パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 猫は中国にいつから？古い本の「猫」は家猫とは限らない
 

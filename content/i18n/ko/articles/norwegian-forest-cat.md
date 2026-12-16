@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 노르웨이 숲 고양이 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-norwegian-forest-cat-1.svg" alt="가슴털 풍성한 노르웨이 숲 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Norwegian_Forest_Cat_in_snow.jpg/1280px-Norwegian_Forest_Cat_in_snow.jpg" alt="눈 속의 노르웨이 숲 고양이" loading="lazy"><figcaption>눈 속의 노르웨이 숲 고양이. 사진: Durator / 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:Norwegian_Forest_Cat_in_snow.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 노르웨이 숲 고양이는 어떻게 생겨났을까?
 

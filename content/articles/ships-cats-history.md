@@ -12,7 +12,7 @@ draft: true
 
 牠的工作是抓老鼠，保護船上的糧食、繩索和貨物；下了班，牠是水手們在漫長航程裡少數能抱一抱的溫暖。這篇我們來看看貓怎麼跟著人類出海、水手們對貓有哪些說法，還有幾隻真實存在、被寫進歷史的船貓。
 
-<figure class="illust wide"><img src="/img/ill-ships-cats-history-1.svg" alt="趴在漁港碼頭上的橘白貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg/1280px-%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg" alt="英國皇家海軍勝利號航空母艦的船貓 Tiddles（1942 年）" loading="lazy"><figcaption>英國皇家海軍勝利號航空母艦的船貓 Tiddles（1942 年）。照片：Royal Navy official photographer／公有領域／<a href="https://commons.wikimedia.org/wiki/File:%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 船上為什麼要養貓？
 

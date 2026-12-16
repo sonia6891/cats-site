@@ -12,7 +12,7 @@ draft: true
 
 [世界の猫スポットまとめ](/ja/world-cat-destinations/) でも少しだけ紹介しましたが、この記事ではその物語を最後までお話しします。ひとりの女性、1本の木、何艘かの船、そして今もどうやって続いているのか。
 
-<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="運河のボートでくつろぐ猫たち" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg/1280px-Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg" alt="オランダ国立公文書館の古い写真。アムステルダムの猫ボートでケージを開ける世話人たち" loading="lazy"><figcaption>オランダ国立公文書館の古い写真。アムステルダムの猫ボートでケージを開ける世話人たち。写真：Roland Gerrits / Anefo／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## はじまりは木の下の母猫
 

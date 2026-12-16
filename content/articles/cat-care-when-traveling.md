@@ -28,7 +28,7 @@ draft: true
 
 **要問清楚**：一天來幾次、每次多久、會不會傳照片或影片回報、有沒有養貓或照顧貓的經驗。第一次合作，最好請對方先來家裡見個面，看貓跟他合不合。
 
-<figure class="illust"><img src="/img/ill-cat-care-when-traveling-1.svg" alt="黑貓坐在門口地墊上等主人" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Waiting_for_you.jpg/1280px-Waiting_for_you.jpg" alt="在門口等人回家的貓" loading="lazy"><figcaption>在門口等人回家的貓。照片：Chiffkinney1000／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Waiting_for_you.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 寵物旅館
 
@@ -36,7 +36,7 @@ draft: true
 
 **要注意**：貓換環境容易緊張，有的會不吃飯。先去現場看環境、問貓和狗是不是分開住，再帶貓熟悉的毯子或玩具一起去。很多旅館會要求打好疫苗，先問清楚要準備什麼。
 
-<figure class="illust"><img src="/img/ill-cat-care-when-traveling-2.svg" alt="三花貓窩在外出籠裡睡覺" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/2007-01-13_Cat_in_a_carrier_%28square%29.jpg/1280px-2007-01-13_Cat_in_a_carrier_%28square%29.jpg" alt="待在外出籠裡的貓" loading="lazy"><figcaption>待在外出籠裡的貓。照片：Greg Mote／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2007-01-13_Cat_in_a_carrier_%28square%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 只用自動餵食器
 

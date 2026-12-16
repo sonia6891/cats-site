@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 마네키네코(일본어 「招き猫」)의 몇 가지 기원 전설, 많이들 들어 본 '왼손 오른손'과 색깔 이야기, 그리고 일본에서 마네키네코를 보러 갈 만한 곳까지 한 번에 정리했어요. 먼저 말씀드릴게요. **마네키네코의 '발상지'는 한 곳이 아니고, 모두 전설이에요.** 전설과 확인할 수 있는 사료는 나눠서 이야기할게요.
 
-<figure class="illust"><img src="/img/ill-maneki-neko-legend-1.svg" alt="가게 카운터 위 마네키네코와 치즈 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015-10-20_Maneki_neko_in_Gotokuji_01.jpg/1280px-2015-10-20_Maneki_neko_in_Gotokuji_01.jpg" alt="도쿄 고토쿠지에 줄지어 놓인 마네키네코" loading="lazy"><figcaption>도쿄 고토쿠지에 줄지어 놓인 마네키네코. 사진: John Gillespie / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:2015-10-20_Maneki_neko_in_Gotokuji_01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 마네키네코 유래, 발상지가 하나가 아니에요
 

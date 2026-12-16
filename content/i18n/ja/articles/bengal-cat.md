@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のベンガル猫編です。
 
-<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="丸太に寝そべるヒョウ柄のベンガル猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bengal_-_19.jpg/1280px-Bengal_-_19.jpg" alt="ベンガルのヒョウのような斑点" loading="lazy"><figcaption>ベンガルのヒョウのような斑点。写真：Medium69／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Bengal_-_19.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ベンガル猫はどうやって生まれたの？
 

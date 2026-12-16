@@ -12,7 +12,7 @@ draft: true
 
 그런데 가장 오래된 기록을 펼쳐 보면, 이 두 고양이에 대한 묘사는 놀랄 만큼 적어요. [세계 신화와 전설 속 고양이](/ko/cats-in-world-myths/)에서 프레이야의 고양이 전차를 짧게 소개했는데, 이 글에서는 한 겹 더 파고들어 볼게요. 원전에는 정말 몇 줄이 적혀 있을까요? 바이킹 곁에는 정말 고양이가 있었을까요? 노르웨이 사람들이 말하는 '숲고양이'는 또 어떤 이야기일까요?
 
-<figure class="illust wide"><img src="/img/ill-norse-cats-freyja-1.svg" alt="통나무집 옆 눈밭의 장모 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Dalaja_Doll-norvegien_ambre-blotched-tabby-blanc-neige2009b.jpg" alt="눈 속의 노르웨이 숲 고양이" loading="lazy"><figcaption>눈 속의 노르웨이 숲 고양이. 사진: Gangburgondes / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Dalaja_Doll-norvegien_ambre-blotched-tabby-blanc-neige2009b.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 원전 속 프레이야와 고양이, 사실 세 군데뿐이에요
 

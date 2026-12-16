@@ -12,7 +12,7 @@ draft: true
 
 我們在 [歷史上的名貓](/famous-cats-in-history/) 簡單介紹過這群六趾貓。這篇專門留給這棟房子：故事從哪裡來、哪些查得到、哪些要打個問號，還有想去拜訪的話該知道什麼。
 
-<figure class="illust wide"><img src="/img/ill-hemingway-home-cats-1.svg" alt="白屋前展示六趾大腳掌的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ernest_Hemingway_House_cats_2019.jpg/1280px-Ernest_Hemingway_House_cats_2019.jpg" alt="海明威故居的貓（2019 年）" loading="lazy"><figcaption>海明威故居的貓（2019 年）。照片：Cullen328／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Ernest_Hemingway_House_cats_2019.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 這棟房子和海明威
 

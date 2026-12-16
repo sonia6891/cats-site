@@ -40,7 +40,7 @@ draft: true
 
 另外，2018 年幾位來玩的遊客成立了一個叫 Kotor Kitties 的公益團體，替街貓結紮、餵食、看病，2022 年在蒙特內哥羅正式登記。貓多，背後一定有人在照顧，也有人在努力讓數量不要失控。
 
-<figure class="illust wide"><img src="/img/ill-kotor-cats-1.svg" alt="老城台階上的貓和貓擺飾櫥窗" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/A_feral_cat_in_Kotor%2C_Montenegro-3.jpg/1280px-A_feral_cat_in_Kotor%2C_Montenegro-3.jpg" alt="蒙特內哥羅科托爾老城的街貓" loading="lazy"><figcaption>蒙特內哥羅科托爾老城的街貓。照片：Alexey Komarov／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_feral_cat_in_Kotor%2C_Montenegro-3.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 怎麼去、什麼時候去
 

@@ -12,7 +12,7 @@ draft: true
 
 日本有好幾個跟貓有關的地方。這篇先整理三個比較有名的，有的要坐船，有的在東京市區就到得了。
 
-<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="鳥居下的貓和招財貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg/1280px-Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg" alt="日光東照宮的「眠貓」雕刻" loading="lazy"><figcaption>日光東照宮的「眠貓」雕刻。照片：Adam Jones／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 三個地方比一比
 

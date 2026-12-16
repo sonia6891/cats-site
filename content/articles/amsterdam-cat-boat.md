@@ -12,7 +12,7 @@ draft: true
 
 我們在 [全球貓咪夢幻景點總整理](/world-cat-destinations/) 介紹過它一小段。這篇把它的故事講完整：一位女士、一棵樹、幾艘船，還有它到今天怎麼繼續運作。
 
-<figure class="illust wide"><img src="/img/ill-amsterdam-cat-boat-1.svg" alt="運河上的貓船，貓咪在船頂和窗邊" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg/1280px-Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg" alt="早年阿姆斯特丹貓船上的照顧者打開貓籠（荷蘭國家檔案館老照片）" loading="lazy"><figcaption>早年阿姆斯特丹貓船上的照顧者打開貓籠（荷蘭國家檔案館老照片）。照片：Roland Gerrits / Anefo／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Mevrouw_H._van_Weelde_en_enkele_medewerksters_openen_kooien_op_Poezenboot_op_S%2C_Bestanddeelnr_933-5755.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 從一棵樹下的貓媽媽開始
 

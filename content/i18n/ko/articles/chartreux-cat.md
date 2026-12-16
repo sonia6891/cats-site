@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 샤르트뢰 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-chartreux-cat-1.svg" alt="구릿빛 눈의 청회색 샤르트뢰" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Chartreux_JPG01.jpg/1280px-Chartreux_JPG01.jpg" alt="청회색 털과 구릿빛 눈의 샤르트뢰" loading="lazy"><figcaption>청회색 털과 구릿빛 눈의 샤르트뢰. 사진: Jean-Pol GRANDMONT / <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> / <a href="https://commons.wikimedia.org/wiki/File:Chartreux_JPG01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 샤르트뢰는 어떻게 생겨났을까?
 

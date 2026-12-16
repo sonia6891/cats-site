@@ -12,7 +12,7 @@ Lots of people know Tashirojima as "cat island": you step off the boat, and ther
 
 We covered the basics and how to get to Tashirojima in [our guide to cat spots in Japan](/en/japan-cat-spots/). This post takes its time: how the cats came to live on this island, the story behind the cat shrine, and what the island has been through over the past decade or so.
 
-<figure class="illust wide"><img src="/img/ill-tashirojima-cat-island-1.svg" alt="Harbour cats below a hilltop cat shrine" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/%E7%94%B0%E4%BB%A3%E5%B3%B6%E3%81%AE%E7%8C%AB_%EF%BC%88Cats_in_Tashiro_island%EF%BC%892013_001.jpg/1280px-%E7%94%B0%E4%BB%A3%E5%B3%B6%E3%81%AE%E7%8C%AB_%EF%BC%88Cats_in_Tashiro_island%EF%BC%892013_001.jpg" alt="Cats on Tashirojima, Miyagi (2013)" loading="lazy"><figcaption>Cats on Tashirojima, Miyagi (2013). Photo: Kirin7739 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:%E7%94%B0%E4%BB%A3%E5%B3%B6%E3%81%AE%E7%8C%AB_%EF%BC%88Cats_in_Tashiro_island%EF%BC%892013_001.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## A Very Small Island With Very Few People
 

@@ -12,7 +12,7 @@ draft: true
 
 같은 동물이 어떻게 복을 부르는 신이면서 요괴일 수 있을까요? 이 글에서는 일본에서 가장 유명한 고양이 요괴 몇 가지, 네코마타와 바케네코, 그리고 한 번주의 골치를 썩였던 '나베시마 바케네코 소동'까지 이야기해 볼게요. 조금 오싹하긴 하지만, 무섭게 하진 않을게요. 약속해요.
 
-<figure class="illust"><img src="/img/ill-japanese-cat-yokai-1.svg" alt="달밤 지붕 위의 꼬리 둘 네코마타" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Apparition_of_the_monstrous_cat.jpg/1280px-Apparition_of_the_monstrous_cat.jpg" alt="에도 시대 우키요에 속 요괴 고양이" loading="lazy"><figcaption>에도 시대 우키요에 속 요괴 고양이. 사진: 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:Apparition_of_the_monstrous_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 네코마타(猫又／ねこまた), 산속 괴수에서 집 안의 늙은 고양이로
 

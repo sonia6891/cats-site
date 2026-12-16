@@ -12,7 +12,7 @@ draft: true
 
 [역사 속 유명한 고양이들](/ko/famous-cats-in-history/)에서 이 육손이 고양이들을 짧게 소개했어요. 이 글은 이 집만을 위해 따로 썼어요. 이야기가 어디서 시작됐는지, 무엇이 확인되고 무엇에 물음표를 붙여야 하는지, 그리고 직접 가 보고 싶다면 알아 둘 것들까지요.
 
-<figure class="illust wide"><img src="/img/ill-hemingway-home-cats-1.svg" alt="저택 앞 발가락 여섯 개 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Ernest_Hemingway_House_cats_2019.jpg/1280px-Ernest_Hemingway_House_cats_2019.jpg" alt="헤밍웨이 하우스의 고양이들(2019년)" loading="lazy"><figcaption>헤밍웨이 하우스의 고양이들(2019년). 사진: Cullen328 / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Ernest_Hemingway_House_cats_2019.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 이 집과 헤밍웨이
 

@@ -12,7 +12,7 @@ Big ears, big eyes and wrinkly skin: the first time people see a Sphynx, some fi
 
 This is the hairless cat post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-sphynx-cat-1.svg" alt="Big-eared Sphynx with a wrinkled brow" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/1_adult_cat_Sphynx._img_047.jpg/1280px-1_adult_cat_Sphynx._img_047.jpg" alt="An adult Sphynx" loading="lazy"><figcaption>An adult Sphynx. Photo: Dmitry Makeev / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:1_adult_cat_Sphynx._img_047.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Sphynx Cat Come From?
 

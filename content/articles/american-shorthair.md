@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的美短篇。
 
-<figure class="illust wide"><img src="/img/ill-american-shorthair-1.svg" alt="銀色美短身上的漩渦虎斑" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/American_Shorthair.jpg/1280px-American_Shorthair.jpg" alt="美國短毛貓身上的虎斑花紋" loading="lazy"><figcaption>美國短毛貓身上的虎斑花紋。照片：Dustin Warrington／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:American_Shorthair.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 美短是怎麼來的？
 

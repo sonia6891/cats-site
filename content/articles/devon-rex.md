@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的德文捲毛貓篇。
 
-<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="大耳朵大眼睛的捲毛德文捲毛貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Devon_rex_sweet_nose_%282416838046%29.jpg/1280px-Devon_rex_sweet_nose_%282416838046%29.jpg" alt="德文捲毛貓的大眼睛和大耳朵" loading="lazy"><figcaption>德文捲毛貓的大眼睛和大耳朵。照片：Nickolas Titkov／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Devon_rex_sweet_nose_%282416838046%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 德文捲毛貓是怎麼來的？
 
@@ -37,7 +37,7 @@ draft: true
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="大耳朵德文捲毛貓趴在毯子上" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Wavy_fur_of_a_Devon_Rex_cat.jpg/1280px-Wavy_fur_of_a_Devon_Rex_cat.jpg" alt="德文捲毛貓身上波浪狀的捲毛" loading="lazy"><figcaption>德文捲毛貓身上波浪狀的捲毛。照片：Sonja Pauen／<a href="https://creativecommons.org/licenses/by/2.0/de/">CC BY 2.0 de</a>／<a href="https://commons.wikimedia.org/wiki/File:Wavy_fur_of_a_Devon_Rex_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 怎麼照顧？
 

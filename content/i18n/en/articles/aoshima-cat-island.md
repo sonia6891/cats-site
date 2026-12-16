@@ -14,7 +14,7 @@ Ten years on, the island has changed a lot. In 2018, all the cats on the island 
 
 We covered the basics of getting to Aoshima in [our guide to cat spots in Japan](/en/japan-cat-spots/). This post wants to tell the island's story properly: where it came from, how it got famous, and what frame of mind to bring if you go to see the cats now.
 
-<figure class="illust wide"><img src="/img/ill-aoshima-cat-island-1.svg" alt="Cats waiting for food on the Aoshima pier" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Cats_in_aoshima_island_2.JPG/1280px-Cats_in_aoshima_island_2.JPG" alt="Cats gathering together on Aoshima, Ehime" loading="lazy"><figcaption>Cats gathering together on Aoshima, Ehime. Photo: 暇・カキコ / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_2.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## A Sardine Fishing Village
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 시베리안 고양이 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-siberian-cat-1.svg" alt="눈 속 풍성한 꼬리의 시베리안" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Siberian_cat_in_summercoat.JPG/1280px-Siberian_cat_in_summercoat.JPG" alt="여름털의 시베리안" loading="lazy"><figcaption>여름털의 시베리안. 사진: Roswitha Budde / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Siberian_cat_in_summercoat.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 시베리안 고양이는 어떻게 생겨났을까?
 

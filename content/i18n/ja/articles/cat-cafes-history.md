@@ -12,7 +12,7 @@ draft: true
 
 この記事ではそのお店から話を始めて、猫カフェがどうやって日本で大人気になり、さらに欧米や韓国へ広がっていったのかを見ていきます。動物団体が猫カフェに対して抱いている懸念についても正直にお話しして、最後に「猫にやさしい」お店の選び方をまとめました。
 
-<figure class="illust wide"><img src="/img/ill-cat-cafes-history-1.svg" alt="猫カフェの棚やベッドで眠る猫たち" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cat_cafe_vilnius_02.jpg/1280px-Cat_cafe_vilnius_02.jpg" alt="リトアニア・ヴィリニュスの猫カフェの猫" loading="lazy"><figcaption>リトアニア・ヴィリニュスの猫カフェの猫。写真：Sh.aliaksei／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_cafe_vilnius_02.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 猫カフェの発祥：1998年、台北の「小貓花園」
 

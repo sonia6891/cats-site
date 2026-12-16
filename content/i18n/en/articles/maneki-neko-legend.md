@@ -12,7 +12,7 @@ Here in Taiwan, you'll often find a cat with one paw raised sitting on a shop co
 
 In this post we sort it all out in one place: the main origin legends of the maneki neko (招き猫 in Japanese, the "beckoning cat"), the left paw, right paw and color meanings people often hear about, and where in Japan you can go to see them. One thing up front: **the maneki neko has more than one "birthplace," and every one of them is a legend.** We'll keep the legends apart from the records we can actually check.
 
-<figure class="illust"><img src="/img/ill-maneki-neko-legend-1.svg" alt="Beckoning cat and orange cat on counter" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015-10-20_Maneki_neko_in_Gotokuji_01.jpg/1280px-2015-10-20_Maneki_neko_in_Gotokuji_01.jpg" alt="Rows of maneki-neko at Gotokuji Temple, Tokyo" loading="lazy"><figcaption>Rows of maneki-neko at Gotokuji Temple, Tokyo. Photo: John Gillespie / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:2015-10-20_Maneki_neko_in_Gotokuji_01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## The Lucky Cat Origin Legends — More Than One "Birthplace"
 

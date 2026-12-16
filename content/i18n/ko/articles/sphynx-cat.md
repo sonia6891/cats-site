@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 스핑크스 고양이 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-sphynx-cat-1.svg" alt="큰 귀와 이마 주름의 스핑크스" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/1_adult_cat_Sphynx._img_047.jpg/1280px-1_adult_cat_Sphynx._img_047.jpg" alt="성묘 스핑크스" loading="lazy"><figcaption>성묘 스핑크스. 사진: Dmitry Makeev / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:1_adult_cat_Sphynx._img_047.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 스핑크스 고양이는 어떻게 생겨났을까?
 

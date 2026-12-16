@@ -14,7 +14,7 @@ draft: true
 
 [세계 고양이 여행지 총정리](/ko/world-cat-destinations/)에서 짧게 소개했는데, 이 글에서는 전설과 사료, 지금의 모습을 나눠서 제대로 정리해 볼게요.
 
-<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="수도원 회랑 앞에서 햇볕 쬐는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg/1280px-Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg" alt="키프로스 아크로티리의 &#x27;고양이들의 성 니콜라스 수도원&#x27;" loading="lazy"><figcaption>키프로스 아크로티리의 &#x27;고양이들의 성 니콜라스 수도원&#x27;. 사진: Chris06 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 전설, 배 한 척의 고양이 대 섬 하나의 뱀
 

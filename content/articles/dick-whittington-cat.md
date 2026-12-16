@@ -12,7 +12,7 @@ draft: true
 
 聽起來像童話，但主角是真有其人。只是真實的他，和故事裡的他，幾乎是兩個人。這篇我們先講大家熟悉的傳說，再看歷史上的理查・惠廷頓，最後聊聊這隻貓是怎麼「黏」到他身上的。
 
-<figure class="illust wide"><img src="/img/ill-dick-whittington-cat-1.svg" alt="屋頂上望著遠方城市的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dick_Whittington%E2%80%99s_Cat_in_London.jpg/1280px-Dick_Whittington%E2%80%99s_Cat_in_London.jpg" alt="倫敦海格特山腳下，紀念惠廷頓的貓雕像" loading="lazy"><figcaption>倫敦海格特山腳下，紀念惠廷頓的貓雕像。照片：Felipe Tofani／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Dick_Whittington%E2%80%99s_Cat_in_London.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 傳說：一隻貓換來的人生
 

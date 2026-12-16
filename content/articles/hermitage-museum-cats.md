@@ -12,7 +12,7 @@ draft: true
 
 這裡是俄羅斯聖彼得堡的國立艾米塔吉博物館（State Hermitage Museum），主建築就是從前沙皇住的冬宮。這篇我們整理館貓的來歷、現在的生活，最後再聊聊俄羅斯童話裡的貓。先說好：館貓的早期故事，有不少是「據說」，我們會標清楚。
 
-<figure class="illust wide"><img src="/img/ill-hermitage-museum-cats-1.svg" alt="雪地上的貓和冬宮建築" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Hermitage_cat.jpeg" alt="聖彼得堡冬宮（艾米塔吉博物館）的館貓" loading="lazy"><figcaption>聖彼得堡冬宮（艾米塔吉博物館）的館貓。照片：ewwl／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Hermitage_cat.jpeg">Wikimedia Commons</a></figcaption></figure>
 
 ## 從女皇的命令開始
 

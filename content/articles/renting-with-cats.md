@@ -32,7 +32,7 @@ draft: true
 
 貓抓東西是天性，罵也沒用。重點是給牠**更好抓的東西**：直立的、橫放的都可以試試看，看你家貓喜歡哪種。
 
-<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="站起來抓貓抓柱的虎斑貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Homemade_scratching_post.jpg" alt="自己做的貓抓柱" loading="lazy"><figcaption>自己做的貓抓柱。照片：Jess／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Homemade_scratching_post.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ draft: true
 
 有損壞的地方，跟房東討論是自己找人修、還是從押金扣，先講好再處理。
 
-<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="新家紙箱旁睡在窩裡的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cat-sleeping-curled-up.jpg/1280px-Cat-sleeping-curled-up.jpg" alt="蜷成一團睡覺的貓" loading="lazy"><figcaption>蜷成一團睡覺的貓。照片：Sonkiki／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat-sleeping-curled-up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

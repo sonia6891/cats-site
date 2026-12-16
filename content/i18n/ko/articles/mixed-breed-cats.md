@@ -61,7 +61,7 @@ draft: true
 
 온몸이 하얀 고양이는 청력을 특히 신경 써야 해요. 하얀 고양이, 특히 두 눈이 모두 파란 하얀 고양이는 선천적으로 귀가 들리지 않는 비율이 더 높아요. 미국 코넬대학교 고양이 건강 센터가 인용한 바에 따르면, 두 눈이 모두 파란 하얀 고양이는 약 80%가 청력 문제를 보인다고 해요. 하얀 고양이를 입양할 때는 수의사에게 청력 검사를 부탁해 보세요. 듣지 못하는 고양이도 충분히 잘 지낼 수 있어요. 다만 진동이나 손짓으로 더 많이 소통해야 하고, 밖에 내보내기에는 적합하지 않아요.
 
-<figure class="illust"><img src="/img/ill-mixed-breed-cats-2.svg" alt="벤치에 앉은 치즈·삼색·턱시도 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg/1280px-Calico_cat%2C_-_Assisi%2C_Italy.jpg" alt="이탈리아 아시시의 삼색 고양이" loading="lazy"><figcaption>이탈리아 아시시의 삼색 고양이. 사진: Terragio67 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Calico_cat%2C_-_Assisi%2C_Italy.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## '털색이 성격을 정한다'는 말, 사실일까?
 

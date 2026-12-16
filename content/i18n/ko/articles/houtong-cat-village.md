@@ -26,7 +26,7 @@ draft: true
 
 ## 대만 고양이마을에서 볼 것들
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-1.svg" alt="허우퉁 고양이 다리 위의 고양이들" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Interior_of_Houtong_Cat_Bridge_20260427.jpg/1280px-Interior_of_Houtong_Cat_Bridge_20260427.jpg" alt="허우통 고양이 다리 내부, 곳곳에 고양이 장식" loading="lazy"><figcaption>허우통 고양이 다리 내부, 곳곳에 고양이 장식. 사진: 阿道 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Houtong_Cat_Bridge_20260427.jpg">Wikimedia Commons</a></figcaption></figure>
 
 - **고양이 다리**: 역에서 고양이마을로 이어지는 다리인데, 다리 자체가 사진 명소예요.
 - **고양이마을 옛 숙소 골목**: 예전에 광부들이 살던 숙소예요. 지금은 골목이며 계단이며 어디를 봐도 고양이가 있어요.
@@ -34,7 +34,7 @@ draft: true
 - **고양이 카페**: 고양이마을 위쪽 골목에 몇 군데 있어요. 걷다가 지치면 앉아서 쉬어 가기 좋고, 가게 고양이가 있는 곳도 있어요.
 - **허우통 탄광 박물관 단지**: 고양이마을의 옛 모습이 궁금하다면 같이 둘러보세요.
 
-<figure class="illust"><img src="/img/ill-houtong-cat-village-2.svg" alt="오래된 숙소 골목의 삼색 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Black_cat_at_Houtong_Cat_Village_February_2026.jpg/1280px-Black_cat_at_Houtong_Cat_Village_February_2026.jpg" alt="허우통 고양이마을의 검은 고양이(2026년 2월)" loading="lazy"><figcaption>허우통 고양이마을의 검은 고양이(2026년 2월). 사진: 4300streetcar / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Black_cat_at_Houtong_Cat_Village_February_2026.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 고양이 보기 전에 꼭 알아 둘 것
 

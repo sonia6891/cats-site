@@ -12,7 +12,7 @@ draft: true
 
 「たま駅長がひとつの鉄道を救った」という話で貴志駅を知った人も多いのではないでしょうか。たまの一生については [歴史の有名な猫](/ja/famous-cats-in-history/) でも少し書きましたが、この記事ではもう少し先まで追いかけてみます。たまはどうやって選ばれたのか、たまが旅立ったあと駅はどうやってたまを覚えているのか、今ガラスの向こうに座っているのは誰なのか。そして、行ってみたい人が先に知っておきたいこと。
 
-<figure class="illust wide"><img src="/img/ill-kishi-station-tama-1.svg" alt="猫顔の駅舎前の三毛猫駅長" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Kishi_Station_200810_2.jpg/1280px-Kishi_Station_200810_2.jpg" alt="2008年、和歌山・貴志駅で勤務中のたま駅長と助役たち" loading="lazy"><figcaption>2008年、和歌山・貴志駅で勤務中のたま駅長と助役たち。写真：Sakumata／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kishi_Station_200810_2.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## すべては駅のそばの猫たちから始まった
 

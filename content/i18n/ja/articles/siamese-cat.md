@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のシャム猫編です。
 
-<figure class="illust wide"><img src="/img/ill-siamese-cat-1.svg" alt="青い目と濃い顔のシャム猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Siamese_cat%2C_modern-style.jpg/1280px-Siamese_cat%2C_modern-style.jpg" alt="モダンタイプのシャム猫。濃い色の顔と青い目" loading="lazy"><figcaption>モダンタイプのシャム猫。濃い色の顔と青い目。写真：Felinlove／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Siamese_cat%2C_modern-style.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## シャム猫はどうやって生まれたの？
 
@@ -77,7 +77,7 @@ draft: true
 
 シャム猫は人気の品種で、飼育放棄される子も少なくなく、保護施設や預かりボランティアのところには、シャム猫やシャムの血が入った猫がよくいます。ポイントカラーの [ミックス猫](/ja/mixed-breed-cats/) もたくさんいて、同じようにおしゃべり好きで甘えん坊です。どうしても買う場合は、親猫や健康診断の記録を見せてくれるきちんとしたブリーダーを選びましょう。
 
-<figure class="illust"><img src="/img/ill-siamese-cat-2.svg" alt="ソファの人に話しかけるシャム猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Siamese_cat_outside.jpg/1280px-Siamese_cat_outside.jpg" alt="屋外のシャム猫" loading="lazy"><figcaption>屋外のシャム猫。写真：Wiki wolwa／<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Siamese_cat_outside.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## よくある質問
 

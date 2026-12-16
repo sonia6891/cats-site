@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的日本短尾貓篇。
 
-<figure class="illust wide"><img src="/img/ill-japanese-bobtail-1.svg" alt="舉起前腳的三花短尾貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Alicia_the_Bobtail_Cat.jpg/1280px-Alicia_the_Bobtail_Cat.jpg" alt="日本短尾貓，短短的尾巴" loading="lazy"><figcaption>日本短尾貓，短短的尾巴。照片：Linrx81／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Alicia_the_Bobtail_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 日本短尾貓是怎麼來的？
 

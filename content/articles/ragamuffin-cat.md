@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的襤褸貓篇。
 
-<figure class="illust wide"><img src="/img/ill-ragamuffin-cat-1.svg" alt="大圓眼、毛蓬蓬的襤褸貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/What_are_you_up_to%3F_%287750736126%29.jpg/1280px-What_are_you_up_to%3F_%287750736126%29.jpg" alt="東京新宿一間貓咪咖啡廳的襤褸貓" loading="lazy"><figcaption>東京新宿一間貓咪咖啡廳的襤褸貓。照片：Takashi Hososhima／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:What_are_you_up_to%3F_%287750736126%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 襤褸貓是怎麼來的？
 

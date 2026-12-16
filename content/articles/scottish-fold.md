@@ -12,7 +12,7 @@ draft: true
 
 這篇不是要嚇人，也不是要罵已經在養的人，而是把目前知道的事情講清楚：想養的人可以先想想，已經在養的人知道要注意什麼。這篇是 [熱門貓咪品種總整理](/cat-breeds-guide/) 的摺耳貓篇。
 
-<figure class="illust wide"><img src="/img/ill-scottish-fold-1.svg" alt="摺耳貓側臉，耳朵往前摺" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Scottish_Fold_cat_%28blue%29.jpg/1280px-Scottish_Fold_cat_%28blue%29.jpg" alt="藍色的蘇格蘭摺耳貓" loading="lazy"><figcaption>藍色的蘇格蘭摺耳貓。照片：Peter Perepelkin／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Scottish_Fold_cat_%28blue%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 摺耳貓是怎麼來的？
 

@@ -14,7 +14,7 @@ draft: true
 
 クチンという名前が本当に「猫」から来ているのかは、実は説が分かれています。いくつかの説は [世界の猫の神話と伝説](/ja/cats-in-world-myths/) にまとめたので、この記事では猫の像と猫博物館めぐりに集中しますね。
 
-<figure class="illust wide"><img src="/img/ill-kuching-cat-city-1.svg" alt="クチンの猫の像と猫顔の入口" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kuching_Cat_Statue_-_01.JPG/1280px-Kuching_Cat_Statue_-_01.JPG" alt="マレーシア・クチンの街角の猫の像" loading="lazy"><figcaption>マレーシア・クチンの街角の猫の像。写真：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## まずは街歩き：クチンの猫の像
 

@@ -12,7 +12,7 @@ White walls, blue windows, bougainvillea, and a cat sprawled on the steps, squin
 
 We already covered what to see on Santorini and Hydra in our [roundup of dream cat destinations around the world](/en/world-cat-destinations/). This post wants to go a step further: beyond the pretty photos, how do these cats actually get by day to day? Who looks after them? And what can we, as travelers, do that really helps?
 
-<figure class="illust wide"><img src="/img/ill-greek-island-cats-1.svg" alt="Two cats by blue-white houses and sea" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chora_of_Mykonos_cat.jpg/1280px-Chora_of_Mykonos_cat.jpg" alt="A cat in the old town of Mykonos, Greece" loading="lazy"><figcaption>A cat in the old town of Mykonos, Greece. Photo: Radosław Botev / <a href="https://creativecommons.org/licenses/by/3.0/pl/">CC BY 3.0 pl</a> / <a href="https://commons.wikimedia.org/wiki/File:Chora_of_Mykonos_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Why Are There Cats All Over the Greek Islands?
 

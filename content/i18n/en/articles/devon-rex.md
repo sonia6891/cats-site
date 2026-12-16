@@ -12,7 +12,7 @@ Huge ears, big round eyes and a soft, wavy, curly coat: the Devon Rex is often d
 
 This is the Devon Rex post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-devon-rex-1.svg" alt="Big-eared, curly-coated Devon Rex" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Devon_rex_sweet_nose_%282416838046%29.jpg/1280px-Devon_rex_sweet_nose_%282416838046%29.jpg" alt="A Devon Rex with its big eyes and big ears" loading="lazy"><figcaption>A Devon Rex with its big eyes and big ears. Photo: Nickolas Titkov / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Devon_rex_sweet_nose_%282416838046%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Devon Rex Come From?
 
@@ -37,7 +37,7 @@ Because they love people so much, the GCCF points out that Devons don't do well 
 
 <span class="todo">【如果你有遇過德文，寫一句牠最像小精靈或最調皮的瞬間。】</span>
 
-<figure class="illust"><img src="/img/ill-devon-rex-2.svg" alt="Big-eared Devon Rex with wavy coat" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Wavy_fur_of_a_Devon_Rex_cat.jpg/1280px-Wavy_fur_of_a_Devon_Rex_cat.jpg" alt="The wavy coat of a Devon Rex" loading="lazy"><figcaption>The wavy coat of a Devon Rex. Photo: Sonja Pauen / <a href="https://creativecommons.org/licenses/by/2.0/de/">CC BY 2.0 de</a> / <a href="https://commons.wikimedia.org/wiki/File:Wavy_fur_of_a_Devon_Rex_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## How to Care for a Devon Rex
 

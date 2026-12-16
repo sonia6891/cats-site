@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のヒマラヤン編です。
 
-<figure class="illust wide"><img src="/img/ill-himalayan-cat-1.svg" alt="椅子に座る青い目のヒマラヤン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Himalayan_Cat.jpg/1280px-Himalayan_Cat.jpg" alt="青い目と濃い色の顔のヒマラヤン" loading="lazy"><figcaption>青い目と濃い色の顔のヒマラヤン。写真：Joseph Morris／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Himalayan_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ヒマラヤンはどうやって生まれたの？
 

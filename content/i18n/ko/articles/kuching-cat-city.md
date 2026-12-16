@@ -14,7 +14,7 @@ draft: true
 
 쿠칭이라는 이름이 정말 '고양이'에서 왔는지는 사실 의견이 갈려요. 몇 가지 설은 [세계 신화와 전설 속 고양이](/ko/cats-in-world-myths/)에 정리해 두었고, 이 글에서는 고양이 동상과 고양이 박물관 구경에만 집중할게요.
 
-<figure class="illust wide"><img src="/img/ill-kuching-cat-city-1.svg" alt="쿠칭 거리의 고양이 동상과 고양이 얼굴 입구" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kuching_Cat_Statue_-_01.JPG/1280px-Kuching_Cat_Statue_-_01.JPG" alt="말레이시아 쿠칭 거리의 고양이 동상" loading="lazy"><figcaption>말레이시아 쿠칭 거리의 고양이 동상. 사진: JKT-c / <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 먼저 거리 구경, 쿠칭 고양이 동상
 

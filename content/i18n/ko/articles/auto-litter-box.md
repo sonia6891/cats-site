@@ -37,7 +37,7 @@ keywords: 고양이 자동화장실 추천, 자동화장실 단점, 고양이 �
 
 처음 보면 무서워하는 고양이가 많아요. 처음엔 **전원을 켜지 말고** 일반 화장실처럼 며칠 두세요. 원래 쓰던 화장실도 아직 치우지 말고요. 고양이가 들어가기 시작하면 그때 자동 모드를 켜면 돼요.
 
-<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="새 화장실을 살피는 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Japanese_litter_box_in_use.jpg/1280px-Japanese_litter_box_in_use.jpg" alt="일본에서 흔한 형태의 화장실을 쓰는 고양이" loading="lazy"><figcaption>일본에서 흔한 형태의 화장실을 쓰는 고양이. 사진: Ocdp / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Japanese_litter_box_in_use.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 그래도 내가 해야 하는 일
 

@@ -40,7 +40,7 @@ draft: true
 
 這裡也不是一路順利。2012 年，考古主管單位曾要求庇護所搬離遺跡，引起很大的反彈，據報導有超過三萬人連署支持留下。後來雙方妥協，庇護所留了下來。
 
-<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="在羅馬遺跡石柱上睡覺的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg/1280px-Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg" alt="羅馬銀塔廣場遺跡裡的貓" loading="lazy"><figcaption>羅馬銀塔廣場遺跡裡的貓。照片：Andy Rusch／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 怎麼去、什麼時候去
 

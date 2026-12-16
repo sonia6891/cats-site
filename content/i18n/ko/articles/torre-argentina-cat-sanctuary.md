@@ -40,7 +40,7 @@ draft: true
 
 순탄하기만 했던 것도 아니에요. 2012년에는 고고학 당국이 보호소에 유적에서 나가 달라고 요구해서 큰 반발이 있었어요. 보도에 따르면 3만 명 넘는 사람이 보호소를 남겨 달라는 서명에 참여했대요. 결국 양쪽이 타협해서 보호소는 그대로 남게 됐어요.
 
-<figure class="illust wide"><img src="/img/ill-torre-argentina-cat-sanctuary-1.svg" alt="로마 유적 기둥 위에서 자는 고양이들" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg/1280px-Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg" alt="로마 토레 아르젠티나 광장 유적의 고양이" loading="lazy"><figcaption>로마 토레 아르젠티나 광장 유적의 고양이. 사진: Andy Rusch / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Cat_Sanctuary%2C_Cats%2C_Largo_di_Torre_Argentina%2C_Rome_-_398_%2819257774921%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 가는 법과 가기 좋은 때
 

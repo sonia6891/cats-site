@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のエキゾチックショートヘア編です。
 
-<figure class="illust wide"><img src="/img/ill-exotic-shorthair-1.svg" alt="平たい顔と丸い目のエキゾチック" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg/1280px-HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg" alt="香港・紅磡のエキゾチックショートヘア。平たい顔が特徴" loading="lazy"><figcaption>香港・紅磡のエキゾチックショートヘア。平たい顔が特徴。写真：Zoebufigahvex／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:HK_HH_%E7%B4%85%E7%A3%A1_Hung_Hom_%E7%95%B0%E5%9C%8B%E9%95%B7%E7%9F%AD%E6%AF%9B%E8%B2%93_Exotic_Shorthair_bleed_cat_November_2020_SS2_18.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## エキゾチックショートヘアはどうやって生まれたの？
 

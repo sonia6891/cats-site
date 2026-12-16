@@ -12,7 +12,7 @@ The king had died, and a cat in the palace stopped eating and drinking. It kept 
 
 This is the story of King Sukjong, the 19th king of Joseon (reigned 1674–1720), and his cat, and in Korea it's often told to show that "cats have deep feelings too." But how did the story come down to us? Which parts are written in the records, and which were added later? In this post we'll take it apart piece by piece. For how cats were kept in ancient China, you can start with [Cats in Ancient China](/en/cats-in-ancient-china/).
 
-<figure class="illust wide"><img src="/img/ill-king-sukjong-cat-1.svg" alt="Cat on a windowsill, waiting for someone" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg/1280px-A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg" alt="A cat waiting by the door to be let in (Varna, Bulgaria)" loading="lazy"><figcaption>A cat waiting by the door to be let in (Varna, Bulgaria). Photo: Alexey Komarov / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:A_cat_waiting_to_be_let_inside%2C_Varna%2C_December%2C_2018.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## A Cat Found in the Back Garden
 

@@ -12,7 +12,7 @@ draft: true
 
 이 글은 [인기 고양이 품종 총정리](/ko/cat-breeds-guide/)의 이집션 마우 편이에요.
 
-<figure class="illust wide"><img src="/img/ill-egyptian-mau-1.svg" alt="초록 눈의 은색 점박이 이집션 마우" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Egyptian_Mau_Bronze.jpg/1280px-Egyptian_Mau_Bronze.jpg" alt="브론즈 이집션 마우, 타고난 점무늬" loading="lazy"><figcaption>브론즈 이집션 마우, 타고난 점무늬. 사진: liz west / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Bronze.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 이집션 마우는 어떻게 생겨났을까?
 
@@ -78,7 +78,7 @@ draft: true
 
 이집션 마우는 대만에서 아주 드물어요. 사실 보호소에는 점무늬나 태비 무늬의 [믹스묘](/ko/mixed-breed-cats/)가 많고, 똑같이 활발하고 똑같이 예뻐요. 꼭 분양받아야 한다면 부모 고양이와 건강 검진 기록을 보여 주는 합법적인 브리더를 찾고, 평범한 점무늬 믹스묘를 이집션 마우라고 속여 파는 경우도 조심하세요.
 
-<figure class="illust"><img src="/img/ill-egyptian-mau-2.svg" alt="깃털 장난감에 뛰어오르는 이집션 마우" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Egyptian_Mau_Kitten.jpg" alt="이집션 마우 아기 고양이" loading="lazy"><figcaption>이집션 마우 아기 고양이. 사진: Christophermxyoung / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Egyptian_Mau_Kitten.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 자주 묻는 질문
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇我們只用查得到出處的文獻和研究來講，傳說的部分會另外標出來。十二生肖為什麼沒有貓的民間故事，已經寫在 [世界神話與傳說裡的貓](/cats-in-world-myths/)，這裡就不重複了。
 
-<figure class="illust wide"><img src="/img/ill-cats-in-ancient-china-1.svg" alt="睡在書堆上的貓和圓窗邊的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg/1280px-Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg" alt="五代周文矩〈仕女抱貓〉，國立故宮博物院藏" loading="lazy"><figcaption>五代周文矩〈仕女抱貓〉，國立故宮博物院藏。照片：周文矩／公有領域／<a href="https://commons.wikimedia.org/wiki/File:Zhou_Wenjiu._Woman_with_Cat._National_Palace_Museum%2C_Taipei..jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 先說一個反轉：古書裡的「貓」，不一定是家貓
 

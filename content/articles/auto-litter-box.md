@@ -37,7 +37,7 @@ draft: true
 
 很多貓第一次看到會怕。可以先**不要開電源**，當成一般砂盆放幾天，舊的砂盆也先不要收。等貓願意進去了，再開自動模式。
 
-<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="橘貓好奇地探頭看新砂盆" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Japanese_litter_box_in_use.jpg/1280px-Japanese_litter_box_in_use.jpg" alt="在日本常見的貓砂盆裡的貓" loading="lazy"><figcaption>在日本常見的貓砂盆裡的貓。照片：Ocdp／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Japanese_litter_box_in_use.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 還是要自己做的事
 

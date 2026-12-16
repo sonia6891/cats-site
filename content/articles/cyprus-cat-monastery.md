@@ -14,7 +14,7 @@ draft: true
 
 我們在 [全球貓咪夢幻景點總整理](/world-cat-destinations/) 簡單提過這裡，這篇把它的傳說、史料和現況分開講清楚。
 
-<figure class="illust wide"><img src="/img/ill-cyprus-cat-monastery-1.svg" alt="修道院石迴廊前曬太陽的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg/1280px-Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg" alt="賽普勒斯阿克羅蒂里的貓之聖尼古拉斯修道院" loading="lazy"><figcaption>賽普勒斯阿克羅蒂里的貓之聖尼古拉斯修道院。照片：Chris06／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Akrotiri%2C_St_Nicholas_of_the_Cats_%2801%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 傳說：一船的貓，對上一島的蛇
 

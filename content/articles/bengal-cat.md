@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的孟加拉貓篇。
 
-<figure class="illust wide"><img src="/img/ill-bengal-cat-1.svg" alt="趴在樹幹上的豹紋孟加拉貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bengal_-_19.jpg/1280px-Bengal_-_19.jpg" alt="孟加拉貓身上的豹紋斑點" loading="lazy"><figcaption>孟加拉貓身上的豹紋斑點。照片：Medium69／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Bengal_-_19.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 孟加拉貓是怎麼來的？
 

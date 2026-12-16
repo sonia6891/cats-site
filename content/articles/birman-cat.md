@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的伯曼貓篇。
 
-<figure class="illust wide"><img src="/img/ill-birman-cat-1.svg" alt="藍眼睛、戴白手套的伯曼貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Tallulah%2C_a_Seal-Point_Birman_cat.jpg/1280px-Tallulah%2C_a_Seal-Point_Birman_cat.jpg" alt="海豹重點色的伯曼貓，藍眼睛和白腳掌" loading="lazy"><figcaption>海豹重點色的伯曼貓，藍眼睛和白腳掌。照片：Jon McKnight／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tallulah%2C_a_Seal-Point_Birman_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 伯曼貓是怎麼來的？
 

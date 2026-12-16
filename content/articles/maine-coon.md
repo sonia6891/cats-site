@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的緬因貓篇。
 
-<figure class="illust wide"><img src="/img/ill-maine-coon-1.svg" alt="耳尖有簇毛、尾巴蓬蓬的緬因貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Maine_Coon_male_NO_Sigdalskauen_Balder.jpg/1280px-Maine_Coon_male_NO_Sigdalskauen_Balder.jpg" alt="挪威一隻公的緬因貓，耳朵上有簇毛" loading="lazy"><figcaption>挪威一隻公的緬因貓，耳朵上有簇毛。照片：T. Bjornstad／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Maine_Coon_male_NO_Sigdalskauen_Balder.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 緬因貓是怎麼來的？
 

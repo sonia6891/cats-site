@@ -37,7 +37,7 @@ Automatic litter boxes aren't cheap, and it really stings if you buy one and can
 
 A lot of cats get spooked the first time they see one. Try **leaving it switched off** at first and using it as a regular litter box for a few days, and don't put the old box away yet either. Once your cat is happy going in, turn on automatic mode.
 
-<figure class="illust"><img src="/img/ill-auto-litter-box-2.svg" alt="Curious cat sniffing a new litter box" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Japanese_litter_box_in_use.jpg/1280px-Japanese_litter_box_in_use.jpg" alt="A cat using a litter box of a type common in Japan" loading="lazy"><figcaption>A cat using a litter box of a type common in Japan. Photo: Ocdp / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Japanese_litter_box_in_use.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Things You Still Have to Do Yourself
 

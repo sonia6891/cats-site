@@ -32,7 +32,7 @@ keywords: 賃貸 猫, 猫 壁 傷 対策, 猫 臭い 対策, 敷金
 
 爪とぎは猫の本能なので、叱っても意味がありません。大事なのは、**もっとひっかきたくなるもの**を用意してあげること。縦置きタイプも横置きタイプも試してみて、うちの猫がどっちを気に入るか見てみましょう。
 
-<figure class="illust"><img src="/img/ill-renting-with-cats-2.svg" alt="爪とぎポールで爪をとぐ猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Homemade_scratching_post.jpg" alt="手作りの爪とぎポール" loading="lazy"><figcaption>手作りの爪とぎポール。写真：Jess／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Homemade_scratching_post.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放貓抓板、沙發保護套的連結 -->
 
@@ -57,6 +57,6 @@ keywords: 賃貸 猫, 猫 壁 傷 対策, 猫 臭い 対策, 敷金
 
 傷んでいるところがあれば、自分で業者を探して直すのか、敷金から差し引いてもらうのか、大家さんと相談して、話がまとまってから進めましょう。
 
-<figure class="illust wide"><img src="/img/ill-renting-with-cats-3.svg" alt="引っ越し箱のそばでベッドで眠る猫" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cat-sleeping-curled-up.jpg/1280px-Cat-sleeping-curled-up.jpg" alt="丸くなって眠る猫" loading="lazy"><figcaption>丸くなって眠る猫。写真：Sonkiki／<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat-sleeping-curled-up.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <span class="todo">【結尾：你有沒有遇過退租的狀況？有的話寫一段，讀者最想看真實經驗。】</span>

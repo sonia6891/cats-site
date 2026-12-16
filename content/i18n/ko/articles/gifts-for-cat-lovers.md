@@ -34,7 +34,7 @@ keywords: 고양이 집사 선물, 고양이 굿즈 선물
 <li><img src="/img/i-plane.svg" alt=""><b>고양이 명소 여행</b><span>같이 고양이 보러 가기</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-gifts-for-cat-lovers-2.svg" alt="고양이 머그컵, 에코백 등 소품들" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Day8_cat_attack.jpg/1280px-Day8_cat_attack.jpg" alt="장난감에 달려드는 고양이" loading="lazy"><figcaption>장난감에 달려드는 고양이. 사진: Rachel Hofton / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Day8_cat_attack.jpg">Wikimedia Commons</a></figcaption></figure>
 
 <!-- 聯盟連結：審核通過後在這裡放禮物的商品連結 -->
 

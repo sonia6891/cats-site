@@ -12,7 +12,7 @@ draft: true
 
 我們在 [全球貓咪夢幻景點總整理](/world-cat-destinations/) 已經介紹過聖托里尼和伊茲拉的看點。這篇想多走一步：除了美美的照片，這些貓平常怎麼過日子？誰在照顧牠們？我們當旅人的，能怎麼做才是真的幫上忙？
 
-<figure class="illust wide"><img src="/img/ill-greek-island-cats-1.svg" alt="藍白小屋和港口前的兩隻貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chora_of_Mykonos_cat.jpg/1280px-Chora_of_Mykonos_cat.jpg" alt="希臘米克諾斯島老城的貓" loading="lazy"><figcaption>希臘米克諾斯島老城的貓。照片：Radosław Botev／<a href="https://creativecommons.org/licenses/by/3.0/pl/">CC BY 3.0 pl</a>／<a href="https://commons.wikimedia.org/wiki/File:Chora_of_Mykonos_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 為什麼希臘小島到處都是貓？
 

@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的土耳其安哥拉貓篇。
 
-<figure class="illust wide"><img src="/img/ill-turkish-angora-1.svg" alt="異色眼、尾巴蓬鬆的白色安哥拉貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG/1280px-White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG" alt="白色的土耳其安哥拉貓，左右眼睛不同色" loading="lazy"><figcaption>白色的土耳其安哥拉貓，左右眼睛不同色。照片：Ramachrh／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:White_Turkish_Angora_cat_with_%22odd_eyes%22.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 土耳其安哥拉貓是怎麼來的？
 
@@ -74,7 +74,7 @@ draft: true
 
 台灣的純種安哥拉不多，但收容所和中途常常有白色長毛的貓，其中也有異色瞳的 [米克斯](/mixed-breed-cats/)，一樣漂亮、一樣有個性。如果真的要買，請找願意讓你看父母貓、說明聽力和健康檢查的合法繁殖者。
 
-<figure class="illust"><img src="/img/ill-turkish-angora-2.svg" alt="白色安哥拉貓坐在貓跳台頂端" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Turkish_angora_tortie_tabby_white.jpg/1280px-Turkish_angora_tortie_tabby_white.jpg" alt="玳瑁虎斑帶白的土耳其安哥拉貓" loading="lazy"><figcaption>玳瑁虎斑帶白的土耳其安哥拉貓。照片：Vinydeluz／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Turkish_angora_tortie_tabby_white.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

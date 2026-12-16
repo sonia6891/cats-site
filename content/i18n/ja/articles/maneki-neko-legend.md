@@ -12,7 +12,7 @@ draft: true
 
 この記事では、招き猫（台湾では「招財貓」と呼びます）の起源にまつわるいくつかの伝説、よく耳にする「右手・左手」や色の言い伝え、そして日本のどこで招き猫に会えるのかを、まとめて整理します。先にお伝えしておくと、**招き猫の「発祥の地」はひとつではなく、しかもどれも伝説です**。伝説と、たどれる史料とは分けてお話ししますね。
 
-<figure class="illust"><img src="/img/ill-maneki-neko-legend-1.svg" alt="店のカウンターの招き猫と茶トラ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015-10-20_Maneki_neko_in_Gotokuji_01.jpg/1280px-2015-10-20_Maneki_neko_in_Gotokuji_01.jpg" alt="東京・豪徳寺にずらりと並ぶ招き猫" loading="lazy"><figcaption>東京・豪徳寺にずらりと並ぶ招き猫。写真：John Gillespie／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2015-10-20_Maneki_neko_in_Gotokuji_01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 招き猫の由来となった伝説：「発祥の地」はひとつじゃない
 

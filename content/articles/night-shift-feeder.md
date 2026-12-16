@@ -44,7 +44,7 @@ draft: true
 
 細節我們另外寫了一篇：[貓咪飲水機怎麼選才好清洗](/cat-water-fountain/)。
 
-<figure class="illust"><img src="/img/ill-night-shift-feeder-3.svg" alt="夜裡在飲水機喝水的貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg/1280px-Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg" alt="在葡萄牙蒙桑圖村，從噴泉水池喝水的貓" loading="lazy"><figcaption>在葡萄牙蒙桑圖村，從噴泉水池喝水的貓。照片：Jules Verne Times Two／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_drinking_water_from_a_fountain_reservoir%2C_Aldeia_de_Monsanto%2C_Portugal_julesvernex2.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 機器不是萬能
 

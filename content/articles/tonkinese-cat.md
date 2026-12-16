@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的東奇尼貓篇。
 
-<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="藍綠眼睛的東奇尼貓探頭" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tonkinese_Cat_-_Leo.jpg/1280px-Tonkinese_Cat_-_Leo.jpg" alt="東奇尼貓 Leo" loading="lazy"><figcaption>東奇尼貓 Leo。照片：Luigi Leahy／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tonkinese_Cat_-_Leo.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 東奇尼貓是怎麼來的？
 
@@ -78,7 +78,7 @@ draft: true
 
 東奇尼在台灣很少見，但收容所和中途常常有帶著暹羅血統的貓，有的也有很漂亮的淺色漸層毛。[米克斯](/mixed-breed-cats/) 裡活潑愛人的也很多。如果真的要買，請找願意讓你看父母貓基因檢測和健康紀錄的合法繁殖者。
 
-<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="貂色、重點色、單色三隻東奇尼" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tonkinese_cats_asleep.jpg/1280px-Tonkinese_cats_asleep.jpg" alt="睡在一起的兩隻東奇尼貓" loading="lazy"><figcaption>睡在一起的兩隻東奇尼貓。照片：Angela Thomas／<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tonkinese_cats_asleep.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 常見問題
 

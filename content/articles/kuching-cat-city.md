@@ -14,7 +14,7 @@ draft: true
 
 古晉這個名字到底是不是真的從「貓」來的，其實說法不一，我們在 [世界神話與傳說裡的貓](/cats-in-world-myths/) 整理過幾種說法；這篇專心帶你逛貓雕像和貓博物館。
 
-<figure class="illust wide"><img src="/img/ill-kuching-cat-city-1.svg" alt="古晉街頭的白貓雕像和貓臉大門" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kuching_Cat_Statue_-_01.JPG/1280px-Kuching_Cat_Statue_-_01.JPG" alt="馬來西亞古晉街頭的貓雕像" loading="lazy"><figcaption>馬來西亞古晉街頭的貓雕像。照片：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## 先逛街：古晉的貓雕像
 

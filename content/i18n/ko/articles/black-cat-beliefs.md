@@ -12,7 +12,7 @@ draft: true
 
 사실 답은 어디서 자랐느냐에 따라 달라요. 똑같이 온몸이 까만 털인데, 어떤 곳에서는 마녀의 동반자로 여겨지고, 또 어떤 곳에서는 선원과 상인들이 서로 탐내는 행운의 부적이에요. 이 글에서는 지구를 한 바퀴 돌며 검은 고양이가 곳곳에서 어떤 평판을 받는지 보고, 마지막으로 현실에서 검은 고양이들이 처한 상황도 이야기해 볼게요. 먼저 말해 둘게요. 아래 내용은 모두 **각 지역에 전해지는 이야기**이지 과학적 사실이 아니에요. 검은 고양이는 그냥 고양이예요. 운 같은 건 신경 안 쓰고, 쓰다듬어 달라는 것만 신경 써요.
 
-<figure class="illust"><img src="/img/ill-black-cat-beliefs-1.svg" alt="달밤에 방석 위에 앉은 검은 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Yellow-eyed_Black_Cat.jpg/1280px-Yellow-eyed_Black_Cat.jpg" alt="노란 눈의 검은 고양이" loading="lazy"><figcaption>노란 눈의 검은 고양이. 사진: Mcheer372 / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Yellow-eyed_Black_Cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 유럽: 검은 고양이는 어쩌다 마녀와 엮였을까요?
 

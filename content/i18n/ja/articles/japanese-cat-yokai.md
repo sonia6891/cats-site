@@ -12,7 +12,7 @@ draft: true
 
 同じ動物が、どうして福の神にも妖怪にもなるのでしょう？この記事では、日本でいちばん有名な猫の妖怪たち、猫又と化け猫、そしてひとりの藩主を悩ませた「鍋島の化け猫騒動」についてお話しします。ちょっとぞくっとする話ですが、怖がらせたりはしないので安心してくださいね。
 
-<figure class="illust"><img src="/img/ill-japanese-cat-yokai-1.svg" alt="月夜の屋根にいる二股の猫又" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Apparition_of_the_monstrous_cat.jpg/1280px-Apparition_of_the_monstrous_cat.jpg" alt="江戸時代の浮世絵に描かれた化け猫" loading="lazy"><figcaption>江戸時代の浮世絵に描かれた化け猫。写真：パブリックドメイン／<a href="https://commons.wikimedia.org/wiki/File:Apparition_of_the_monstrous_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 猫又（ねこまた）：山の怪物から、家の年老いた猫へ
 

@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のシャルトリュー編です。
 
-<figure class="illust wide"><img src="/img/ill-chartreux-cat-1.svg" alt="銅色の目をした青灰色のシャルトリュー" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Chartreux_JPG01.jpg/1280px-Chartreux_JPG01.jpg" alt="ブルーグレーの毛と銅色の目のシャルトリュー" loading="lazy"><figcaption>ブルーグレーの毛と銅色の目のシャルトリュー。写真：Jean-Pol GRANDMONT／<a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>／<a href="https://commons.wikimedia.org/wiki/File:Chartreux_JPG01.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## シャルトリューはどうやって生まれたの？
 

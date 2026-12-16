@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のブリティッシュショートヘア編です。
 
-<figure class="illust wide"><img src="/img/ill-british-shorthair-1.svg" alt="クッションに座る丸顔のブリティッシュ" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/British_Shorthair_Blue_on_August_23%2C_2022.jpg/1280px-British_Shorthair_Blue_on_August_23%2C_2022.jpg" alt="丸い顔のブルーのブリティッシュショートヘア" loading="lazy"><figcaption>丸い顔のブルーのブリティッシュショートヘア。写真：George E. Koronaios／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:British_Shorthair_Blue_on_August_23%2C_2022.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## ブリティッシュショートヘアはどうやって生まれたの？
 

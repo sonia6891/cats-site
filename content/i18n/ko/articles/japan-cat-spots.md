@@ -12,7 +12,7 @@ draft: true
 
 일본에는 고양이와 관련된 곳이 여러 군데 있어요. 이번 글에서는 그중 비교적 유명한 세 곳을 먼저 정리했어요. 배를 타야 하는 곳도 있고, 도쿄 시내에서 바로 갈 수 있는 곳도 있어요.
 
-<figure class="illust wide"><img src="/img/ill-japan-cat-spots-1.svg" alt="도리이 아래 고양이와 마네키네코" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg/1280px-Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg" alt="닛코 도쇼구의 &#x27;잠자는 고양이&#x27; 조각" loading="lazy"><figcaption>닛코 도쇼구의 &#x27;잠자는 고양이&#x27; 조각. 사진: Adam Jones / <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Detail_of_Sleeping_Cat_Carving_-_Toshogu_Shrine_-_Nikko_-_Japan_%2848042213661%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 세 곳 한눈에 비교
 

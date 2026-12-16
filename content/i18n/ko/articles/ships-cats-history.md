@@ -12,7 +12,7 @@ draft: true
 
 고양이의 일은 쥐를 잡아서 배에 실린 식량, 밧줄, 화물을 지키는 거였어요. 일이 끝나면, 긴 항해 동안 선원들이 안아 볼 수 있는 몇 안 되는 따뜻한 존재였고요. 이 글에서는 고양이가 어떻게 사람을 따라 바다로 나갔는지, 선원들이 고양이에 대해 어떤 말을 했는지, 그리고 실제로 있었고 역사에 이름을 남긴 배 고양이 몇 마리를 살펴볼게요.
 
-<figure class="illust wide"><img src="/img/ill-ships-cats-history-1.svg" alt="어항 부두에 엎드린 치즈 고양이" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg/1280px-%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg" alt="영국 해군 항공모함 빅토리어스호의 배 고양이 티들스(1942년)" loading="lazy"><figcaption>영국 해군 항공모함 빅토리어스호의 배 고양이 티들스(1942년). 사진: Royal Navy official photographer / 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:%27Tiddles%27%2C_the_ship%27s_cat_of_HMS_VICTORIOUS%2C_at_his_favourite_station_on_the_after_capstan%2C_10_July_1942._A10646.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 배에서는 왜 고양이를 키웠을까요?
 

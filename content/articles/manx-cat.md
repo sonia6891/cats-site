@@ -12,7 +12,7 @@ draft: true
 
 不過「沒有尾巴」不只是外型，它來自一個會影響脊椎發育的基因。這篇會把可愛的部分和要注意的部分都講清楚。這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的曼島貓篇。
 
-<figure class="illust wide"><img src="/img/ill-manx-cat-1.svg" alt="曼島貓圓滾滾的屁股和後腿" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Female_Manx_cat.jpg" alt="沒有尾巴的母曼島貓" loading="lazy"><figcaption>沒有尾巴的母曼島貓。照片：Joachim Jesußek／公有領域／<a href="https://commons.wikimedia.org/wiki/File:Female_Manx_cat.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 曼島貓是怎麼來的？
 

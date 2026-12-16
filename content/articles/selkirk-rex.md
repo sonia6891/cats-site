@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的塞爾凱克捲毛貓篇。
 
-<figure class="illust wide"><img src="/img/ill-selkirk-rex-1.svg" alt="一身蓬鬆捲毛的塞爾凱克捲毛貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg/1280px-Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg" alt="塞爾凱克捲毛貓蓬蓬的捲毛" loading="lazy"><figcaption>塞爾凱克捲毛貓蓬蓬的捲毛。照片：Nickolas Titkov／<a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Selkirk-rex_%E2%80%A2_%D0%A1%D0%B5%D0%BB%D0%BA%D0%B8%D1%80%D0%BA-%D1%80%D0%B5%D0%BA%D1%81_%285297149793%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 塞爾凱克捲毛貓是怎麼來的？
 

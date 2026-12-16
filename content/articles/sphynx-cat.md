@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的無毛貓篇。
 
-<figure class="illust wide"><img src="/img/ill-sphynx-cat-1.svg" alt="大耳朵、額頭皺皺的無毛貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/1_adult_cat_Sphynx._img_047.jpg/1280px-1_adult_cat_Sphynx._img_047.jpg" alt="成年的斯芬克斯無毛貓" loading="lazy"><figcaption>成年的斯芬克斯無毛貓。照片：Dmitry Makeev／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:1_adult_cat_Sphynx._img_047.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 無毛貓是怎麼來的？
 

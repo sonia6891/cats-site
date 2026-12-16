@@ -31,7 +31,7 @@ draft: true
 <li><img src="/img/i-water.svg" alt=""><b>水位看得到</b><span>沒水一眼就知道</span></li>
 </ul>
 
-<figure class="illust"><img src="/img/ill-cat-water-fountain-1.svg" alt="貓看著拆開的飲水機零件" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/A_cat_drinking_water.jpg/1280px-A_cat_drinking_water.jpg" alt="正在喝流動水的貓" loading="lazy"><figcaption>正在喝流動水的貓。照片：TrainSimFan／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_cat_drinking_water.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 洗的時候
 

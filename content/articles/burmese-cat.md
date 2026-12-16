@@ -12,7 +12,7 @@ draft: true
 
 這篇是我們 [熱門貓咪品種總整理](/cat-breeds-guide/) 的緬甸貓篇。
 
-<figure class="illust wide"><img src="/img/ill-burmese-cat-1.svg" alt="金黃眼睛的深咖啡色緬甸貓" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg/1280px-BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg" alt="香檳色的緬甸貓幼貓" loading="lazy"><figcaption>香檳色的緬甸貓幼貓。照片：Sergey Lubov／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 緬甸貓是怎麼來的？
 

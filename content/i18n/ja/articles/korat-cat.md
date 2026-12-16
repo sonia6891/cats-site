@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のコラット編です。
 
-<figure class="illust wide"><img src="/img/ill-korat-cat-1.svg" alt="ハート形の顔に緑の目のコラット" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Korat_cat_wikipedia.jpg" alt="銀青色の毛と緑の目のコラット" loading="lazy"><figcaption>銀青色の毛と緑の目のコラット。写真：Jacques Julien Photo／<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Korat_cat_wikipedia.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## タイの猫、コラットはどうやって生まれたの？
 

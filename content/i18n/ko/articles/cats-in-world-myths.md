@@ -12,7 +12,7 @@ draft: true
 
 이 글에서는 세계를 한 바퀴 돌며 출처를 찾을 수 있는 고양이 전설 몇 가지를 골랐어요. 단락마다 어디까지가 신화나 옛이야기이고, 어디까지가 문헌에 실제로 적혀 있는 내용인지 분명하게 표시할게요. 고대 이집트의 고양이 여신 바스테트는 이야기가 워낙 풍성해서 [고대 이집트 고양이와 바스테트 여신](/ko/ancient-egypt-cats/)에 따로 썼고, 일본의 고양이 요괴는 [일본 고양이 요괴, 네코마타와 바케네코](/ko/japanese-cat-yokai/)에 있어요.
 
-<figure class="illust"><img src="/img/ill-cats-in-world-myths-1.svg" alt="별빛 아래 치즈 고양이와 고양이 조각상" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Freyja_and_cats_and_angels_by_Blommer.jpg" alt="스웨덴 화가 블롬메르가 그린 프레이야와 고양이들(1852년)" loading="lazy"><figcaption>스웨덴 화가 블롬메르가 그린 프레이야와 고양이들(1852년). 사진: Nils Blommér / 퍼블릭 도메인 / <a href="https://commons.wikimedia.org/wiki/File:Freyja_and_cats_and_angels_by_Blommer.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## 북유럽: 프레이야 고양이가 끄는 수레
 

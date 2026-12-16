@@ -12,7 +12,7 @@ If the Siamese feels too loud and too skinny, and the Burmese too stocky, the To
 
 This is the Tonkinese post from our [guide to popular cat breeds](/en/cat-breeds-guide/).
 
-<figure class="illust wide"><img src="/img/ill-tonkinese-cat-1.svg" alt="Tonkinese peeking with aqua eyes" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tonkinese_Cat_-_Leo.jpg/1280px-Tonkinese_Cat_-_Leo.jpg" alt="Leo, a Tonkinese" loading="lazy"><figcaption>Leo, a Tonkinese. Photo: Luigi Leahy / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Tonkinese_Cat_-_Leo.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## Where Does the Tonkinese Cat Come From?
 
@@ -78,7 +78,7 @@ Less suited to: people who are often out all day, people who want a quiet, indep
 
 Tonkinese are very rare in Taiwan, but shelters and foster homes there often have cats with some Siamese in them, and some have beautiful pale, shaded coats too. There are also plenty of lively, people-loving [mixed-breed cats](/en/mixed-breed-cats/). If you really do want to buy, please find a legal breeder who's willing to show you the parent cats' DNA tests and health records.
 
-<figure class="illust"><img src="/img/ill-tonkinese-cat-2.svg" alt="Mink, point and solid Tonkinese cats" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tonkinese_cats_asleep.jpg/1280px-Tonkinese_cats_asleep.jpg" alt="Two Tonkinese cats asleep" loading="lazy"><figcaption>Two Tonkinese cats asleep. Photo: Angela Thomas / <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://commons.wikimedia.org/wiki/File:Tonkinese_cats_asleep.jpg">Wikimedia Commons</a></figcaption></figure>
 
 ## FAQ
 

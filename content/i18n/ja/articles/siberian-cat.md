@@ -12,7 +12,7 @@ draft: true
 
 この記事は、[猫の種類一覧](/ja/cat-breeds-guide/) のサイベリアン編です。
 
-<figure class="illust wide"><img src="/img/ill-siberian-cat-1.svg" alt="雪の中のふさふさシベリアン" loading="lazy"></figure>
+<figure class="photo-real"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Siberian_cat_in_summercoat.JPG/1280px-Siberian_cat_in_summercoat.JPG" alt="夏毛のサイベリアン" loading="lazy"><figcaption>夏毛のサイベリアン。写真：Roswitha Budde／<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Siberian_cat_in_summercoat.JPG">Wikimedia Commons</a></figcaption></figure>
 
 ## サイベリアンはどうやって生まれたの？
 
