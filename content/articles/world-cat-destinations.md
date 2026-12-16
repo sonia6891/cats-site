@@ -19,6 +19,8 @@ draft: true
 
 ### 1. 台灣・猴硐貓村（新北瑞芳）
 
+<figure class="photo-real"><img src="/img/photo-houtong.jpg" alt="猴硐貓村裡三隻貓在巷子裡休息" loading="lazy"><figcaption>猴硐貓村的日常：貓在巷子裡自在休息。照片：4300streetcar／<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_at_Houtong_Cat_Village_February_2026.jpg">Wikimedia Commons</a></figcaption></figure>
+
 **看點**：以前是煤礦小鎮，礦業沒落後，留下的貓與居民、志工一起生活，慢慢成為台灣最有名的貓村。貓橋、老宿舍區巷弄、貓咪彩繪與階梯，都是慢慢散步看貓的好地方。比起「景點」，它更像一個真的有人住、貓也真的住在這裡的聚落。
 
 **怎麼去（原則）**：搭台鐵到猴硐站最方便，出站往車站後方就是貓村；也可先到瑞芳再轉一站。開車假日停車較難找，建議以火車為主。詳細一日遊排法、順路十分與九份，見我們的專文：[猴硐貓村一日遊](/houtong-cat-village/)。
@@ -29,6 +31,8 @@ draft: true
 
 ### 2. 日本・田代島（宮城縣石卷市）
 
+<figure class="photo-real"><img src="/img/photo-tashirojima.jpg" alt="田代島港口的歡迎門，柱子上有貓的圖案" loading="lazy"><figcaption>田代島港口的歡迎門——下船第一眼，就知道自己來到貓島。照片：ブルーノ・プラス／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Tashiro.island.port.jpg">Wikimedia Commons</a></figcaption></figure>
+
 **看點**：被稱為「貓島」的小島，島民自古把貓視為帶來漁獲豐收的守護者，島中央有貓神社。島不大，適合散步、看海、看貓在港口與巷子裡生活。
 
 **怎麼去（原則）**：先到石卷，再從石卷搭船前往（一般約五十分鐘量級，實際以船公司公告為準）。班次不多，天候會影響開航，務必前一天確認。
@@ -38,6 +42,8 @@ draft: true
 **適合季節**：春末到秋初海象較穩、花草也美；冬天風大、船班變數多。
 
 ### 3. 日本・青島（愛媛縣大洲市）
+
+<figure class="photo-real"><img src="/img/photo-aoshima.jpg" alt="青島餵食時間，幾十隻貓聚集在巷子裡" loading="lazy"><figcaption>青島的餵食時間，島上的貓幾乎全員到齊。照片：暇・カキコ／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_1.JPG">Wikimedia Commons</a></figcaption></figure>
 
 **看點**：瀨戶內海上的小島，以「貓比人多」聞名。沒有熱鬧商店街，魅力就在安靜：港口、坡道、老房子之間，貓群自在地曬太陽。
 
@@ -51,6 +57,8 @@ draft: true
 
 ### 4. 日本・東京豪德寺（東京都世田谷區）
 
+<figure class="photo-real"><img src="/img/photo-gotokuji.jpg" alt="豪德寺裡成排的招財貓" loading="lazy"><figcaption>豪德寺裡信眾奉納的招財貓，排滿了一整面架子。照片：John Gillespie／<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2015-10-20_Maneki_neko_in_Gotokuji_02.jpg">Wikimedia Commons</a></figcaption></figure>
+
 **看點**：傳說中招財貓的發源地之一。寺內奉納區一整排大小招財貓，畫面壯觀又可愛；境內安靜，櫻花與紅葉季各有風情。不用搭船、不用跑遠，排進東京行程最輕鬆。
 
 **怎麼去（原則）**：搭電車到宮之坂或豪德寺一帶車站，再步行數分鐘（原則上十分鐘內）。市區景點，適合與世田谷散步行程一起排。
@@ -60,6 +68,8 @@ draft: true
 **適合季節**：四季皆可，櫻花季與秋楓季最美，但人也最多，建議平日上午前往。
 
 ### 5. 馬來西亞・古晉「貓城」（砂拉越）
+
+<figure class="photo-real"><img src="/img/photo-kuching.jpg" alt="古晉市區的貓家族雕像" loading="lazy"><figcaption>古晉的貓家族雕像——「貓城」最有名的地標。照片：JKT-c／<a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Kuching_Cat_Statue_-_01.JPG">Wikimedia Commons</a></figcaption></figure>
 
 **看點**：古晉在馬來語裡與「貓」有關，整座城市以貓為吉祥物：河濱有貓雕像、市區有貓博物館，收集世界各地的貓文物、藝術與故事。是少數把「貓」做成城市品牌的地方，適合親子與貓迷慢慢逛。
 
@@ -73,6 +83,8 @@ draft: true
 
 ### 6. 土耳其・伊斯坦堡
 
+<figure class="photo-real"><img src="/img/photo-istanbul.jpg" alt="伊斯坦堡的橘貓躺在石台上，背景是清真寺" loading="lazy"><figcaption>伊斯坦堡的橘貓，背景是海峽邊的清真寺。照片：Jakub Hałun／<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_near_Kabata%C5%9F_in_Istanbul,_20260605_1734_1298.jpg">Wikimedia Commons</a></figcaption></figure>
+
 **看點**：整座城市都是貓的家。清真寺庭院、書店、咖啡廳、渡輪碼頭、市場巷子，到處都有被居民照顧的街貓；店家門口常見水碗與飼料，貓睡在商品旁也不會被趕。這裡的貓文化不是某一個景點，而是城市日常。
 
 **怎麼去（原則）**：伊斯坦堡大眾運輸發達，電車、渡輪與地鐵可串起老城與亞洲岸；看貓不用特地找，住在老城或卡德柯伊一帶散步就遇得到。深度介紹見專文：[伊斯坦堡：整座城市都是貓的](/istanbul-cats/)。
@@ -82,6 +94,8 @@ draft: true
 **適合季節**：春秋最舒服，夏天較熱、冬天風大但遊客少。
 
 ### 7. 希臘・聖托里尼（Santorini）
+
+<figure class="photo-real"><img src="/img/photo-santorini.jpg" alt="聖托里尼的白牆屋簷上坐著一隻黑貓" loading="lazy"><figcaption>聖托里尼的黑貓與白牆藍頂。照片：Mstyslav Chernov／<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Santorini_Cat._Background-_view_on_Firostefani._Santorini_island_(Thira),_Greece.jpg">Wikimedia Commons</a></figcaption></figure>
 
 **看點**：藍頂白牆、愛琴海與貓，是聖托里尼最經典的畫面。伊亞與費拉的小巷、階梯與露台邊，常見貓在花盆旁睡覺、在牆頭看海，日落時分尤其浪漫。
 
@@ -103,6 +117,8 @@ draft: true
 
 ### 9. 義大利・羅馬 Torre Argentina 貓庇護所
 
+<figure class="photo-real"><img src="/img/photo-torre-argentina.jpg" alt="羅馬 Torre Argentina 遺跡裡休息的貓" loading="lazy"><figcaption>Torre Argentina 的古代遺跡，是羅馬街貓的庇護所。照片：Andy Rusch／<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Cat_Sanctuary,_Cats,_Largo_di_Torre_Argentina,_Rome_-_393_(19247993342).jpg">Wikimedia Commons</a></figcaption></figure>
+
 **看點**：在羅馬市中心的古羅馬遺跡 Largo di Torre Argentina 旁，有長期照顧街貓的庇護所。貓在千年遺跡之間休息，志工負責餵食、醫療與送養——歷史、考古與動物照護在同一個畫面裡，非常特別。
 
 **怎麼去（原則）**：位在羅馬老城步行可達的範圍，可與萬神殿、納沃納廣場等景點排在同一天；參觀與開放安排以庇護所官方公告為準。
@@ -112,6 +128,8 @@ draft: true
 **適合季節**：春秋最適合在羅馬步行；夏天上午或傍晚前往較不熱。
 
 ### 10. 荷蘭・阿姆斯特丹貓船 De Poezenboot
+
+<figure class="photo-real"><img src="/img/photo-poezenboot.jpg" alt="阿姆斯特丹運河上的貓船 De Poezenboot" loading="lazy"><figcaption>停在運河上的貓船 De Poezenboot，對岸是阿姆斯特丹的運河屋。照片：Ceescamel／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:2023_Poezenboot,_Asd_(2).jpg">Wikimedia Commons</a></figcaption></figure>
 
 **看點**：停在運河上的「貓船」，是水上貓咪庇護所：船艙裡住著等待送養的貓，訪客可以在開放時段上船看看貓、認識送養理念。把庇護所做在船上，本身就是阿姆斯特丹運河文化的一部分。
 
@@ -133,6 +151,8 @@ draft: true
 
 ### 12. 黑山・科托爾（Kotor）
 
+<figure class="photo-real"><img src="/img/photo-kotor.jpg" alt="科托爾老城石板路上休息的黑白貓" loading="lazy"><figcaption>科托爾老城的石板路，是貓的地盤。照片：Alexey Komarov／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:A_feral_cat_in_Kotor,_Montenegro-2.jpg">Wikimedia Commons</a></figcaption></figure>
+
 **看點**：亞得里亞海灣旁的中世紀老城，石板巷、城牆與廣場之間到處是貓，貓甚至成為科托爾的象徵之一，市區有以貓為主題的小博物館與紀念品。老城不大，半天就能邊逛邊遇貓。
 
 **怎麼去（原則）**：多數旅客從克羅埃西亞杜布羅夫尼克或黑山其他城市以巴士／自駕前往科托爾；老城內以步行為主。
@@ -144,6 +164,8 @@ draft: true
 ## 美洲與非洲／中東：六趾貓與古文明的貓
 
 ### 13. 美國・Key West 海明威故居（佛羅里達州）
+
+<figure class="photo-real"><img src="/img/photo-hemingway.jpg" alt="Key West 海明威故居的白色洋房與庭院" loading="lazy"><figcaption>海明威故居——幾十隻六趾貓住的白色洋房。照片：Acroterion／<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>／<a href="https://commons.wikimedia.org/wiki/File:Hemingway_House_Key_West_FL1.jpg">Wikimedia Commons</a></figcaption></figure>
 
 **看點**：作家海明威的故居與花園裡，住著數十隻多趾（六趾）貓，許多是海明威當年養的貓的後代。導覽會介紹故居歷史與貓群，花園綠意與白屋非常好拍，貓迷與文學迷都會喜歡。
 

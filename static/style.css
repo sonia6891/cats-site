@@ -138,3 +138,9 @@ footer a{color:var(--mist-dark)}
   th,td{padding:.45rem .5rem}
 }
 @media (prefers-reduced-motion:reduce){.cards a,.tiles a,.grid li{transition:none} html{scroll-behavior:auto}}
+
+/* Real destination photos (Wikimedia Commons, credited in figcaption) */
+.photo-real { margin:1.5rem 0; }
+.photo-real img { width:100%; border-radius:18px; box-shadow:var(--shadow); }
+.photo-real figcaption { font-size:.82rem; color:var(--soft); margin-top:.5rem; line-height:1.65; }
+.photo-real figcaption a { color:var(--soft); text-decoration:underline; }
