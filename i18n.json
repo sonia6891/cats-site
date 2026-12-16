@@ -105,10 +105,45 @@
     "life": {
      "name": "養貓日常",
      "description": "新手養貓、租屋養貓、上班族養貓會遇到的事。"
+    },
+    "breeds": {
+     "name": "貓咪品種",
+     "description": "布偶貓、英短、摺耳貓到米克斯，每種貓的個性、照顧重點和要注意的健康問題。"
+    },
+    "stories": {
+     "name": "貓咪故事與傳說",
+     "description": "招財貓怎麼來的、古埃及的貓神、日本貓妖怪和歷史上的名貓，跟貓有關的故事。"
     }
    },
    "featWorld": "全球貓景點精選",
-   "featGoods": "世界好物精選"
+   "featGoods": "世界好物精選",
+   "finder": "品種速查",
+   "finderTitle": "貓咪品種速查：找出適合你的貓",
+   "finderIntro": "用體型、毛長、活潑程度和整理毛的頻率篩選，看看哪些品種可能適合你的生活。每隻貓個性都不一樣，品種只是參考，也很推薦考慮領養米克斯。",
+   "fSize": "體型",
+   "fCoat": "毛長",
+   "fEnergy": "活潑程度",
+   "fGrooming": "整理毛",
+   "fKids": "適合有小孩的家",
+   "any": "不限",
+   "small": "小",
+   "medium": "中",
+   "large": "大",
+   "hairless": "無毛",
+   "short": "短毛",
+   "long": "長毛",
+   "low": "低",
+   "mid": "中",
+   "high": "高",
+   "yes": "適合",
+   "origin": "原產地",
+   "weight": "體重",
+   "life": "壽命",
+   "readMore": "看完整介紹",
+   "reset": "清除條件",
+   "shown": "符合的品種",
+   "featBreeds": "貓咪品種",
+   "featStories": "故事與傳說"
   },
   "zh-hans": {
    "name": "这群喵在干嘛?",
@@ -162,10 +197,45 @@
     "life": {
      "name": "养猫日常",
      "description": "新手养猫、租房养猫、上班族养猫会遇到的事。"
+    },
+    "breeds": {
+     "name": "猫咪品种",
+     "description": "布偶猫、英短、折耳猫到米克斯，每种猫的性格、照顾重点和要注意的健康问题。"
+    },
+    "stories": {
+     "name": "猫咪故事与传说",
+     "description": "招财猫怎么来的、古埃及的猫神、日本猫妖怪和历史上的名猫，跟猫有关的故事。"
     }
    },
    "featWorld": "全球猫景点精选",
-   "featGoods": "世界好物精选"
+   "featGoods": "世界好物精选",
+   "finder": "品种速查",
+   "finderTitle": "猫咪品种速查：找出适合你的猫",
+   "finderIntro": "用体型、毛长、活泼程度和打理毛发的频率筛选，看看哪些品种可能适合你的生活。每只猫性格都不一样，品种只是参考，也很推荐考虑领养米克斯。",
+   "fSize": "体型",
+   "fCoat": "毛长",
+   "fEnergy": "活泼程度",
+   "fGrooming": "打理毛发",
+   "fKids": "适合有小孩的家",
+   "any": "不限",
+   "small": "小",
+   "medium": "中",
+   "large": "大",
+   "hairless": "无毛",
+   "short": "短毛",
+   "long": "长毛",
+   "low": "低",
+   "mid": "中",
+   "high": "高",
+   "yes": "适合",
+   "origin": "原产地",
+   "weight": "体重",
+   "life": "寿命",
+   "readMore": "看完整介绍",
+   "reset": "清除条件",
+   "shown": "符合的品种",
+   "featBreeds": "猫咪品种",
+   "featStories": "故事与传说"
   },
   "en": {
    "name": "What Are These Cats Up To?",
@@ -219,10 +289,45 @@
     "life": {
      "name": "Life with Cats",
      "description": "First cats, renting with cats, working long hours with cats."
+    },
+    "breeds": {
+     "name": "Cat Breeds",
+     "description": "From Ragdolls and British Shorthairs to Scottish Folds and mixed-breed cats: personality, care and the health issues to know."
+    },
+    "stories": {
+     "name": "Cat Stories & Legends",
+     "description": "Where the maneki-neko came from, Egypt's cat goddess, Japanese cat yokai and famous cats in history."
     }
    },
    "featWorld": "Cat destinations around the world",
-   "featGoods": "Cat products from around the world"
+   "featGoods": "Cat products from around the world",
+   "finder": "Breed Finder",
+   "finderTitle": "Cat Breed Finder — Which Cat Suits You?",
+   "finderIntro": "Filter by size, coat, energy and grooming to see which breeds might fit your life. Every cat is an individual, so treat breed as a rough guide, and do think about adopting a mixed-breed cat too.",
+   "fSize": "Size",
+   "fCoat": "Coat",
+   "fEnergy": "Energy",
+   "fGrooming": "Grooming",
+   "fKids": "Good with kids",
+   "any": "Any",
+   "small": "Small",
+   "medium": "Medium",
+   "large": "Large",
+   "hairless": "Hairless",
+   "short": "Short",
+   "long": "Long",
+   "low": "Low",
+   "mid": "Medium",
+   "high": "High",
+   "yes": "Yes",
+   "origin": "Origin",
+   "weight": "Weight",
+   "life": "Lifespan",
+   "readMore": "Read the full guide",
+   "reset": "Clear filters",
+   "shown": "breeds match",
+   "featBreeds": "Cat breeds",
+   "featStories": "Stories & legends"
   },
   "ja": {
    "name": "この猫たち、なにしてる？",
@@ -276,10 +381,45 @@
     "life": {
      "name": "猫との暮らし",
      "description": "初めての猫、賃貸で猫、仕事しながら猫と暮らすこと。"
+    },
+    "breeds": {
+     "name": "猫の種類",
+     "description": "ラグドール、ブリティッシュショートヘア、スコティッシュフォールドからミックス猫まで。性格、お世話のポイント、知っておきたい病気。"
+    },
+    "stories": {
+     "name": "猫の物語と伝説",
+     "description": "招き猫の由来、古代エジプトの猫の女神、日本の猫の妖怪、歴史に残る有名な猫たち。"
     }
    },
    "featWorld": "世界の猫スポット",
-   "featGoods": "世界の猫グッズ"
+   "featGoods": "世界の猫グッズ",
+   "finder": "猫種かんたん検索",
+   "finderTitle": "猫の種類かんたん検索｜あなたに合う猫は？",
+   "finderIntro": "体の大きさ、毛の長さ、活発さ、ブラッシングの手間で絞り込んで、暮らしに合いそうな猫種を見てみましょう。猫の性格は一匹ずつ違うので、猫種はあくまで目安です。ミックス猫の里親になることもぜひ考えてみてください。",
+   "fSize": "大きさ",
+   "fCoat": "毛の長さ",
+   "fEnergy": "活発さ",
+   "fGrooming": "お手入れ",
+   "fKids": "子どもがいる家庭向き",
+   "any": "指定なし",
+   "small": "小",
+   "medium": "中",
+   "large": "大",
+   "hairless": "無毛",
+   "short": "短毛",
+   "long": "長毛",
+   "low": "低",
+   "mid": "中",
+   "high": "高",
+   "yes": "向いている",
+   "origin": "原産国",
+   "weight": "体重",
+   "life": "寿命",
+   "readMore": "くわしく読む",
+   "reset": "条件をクリア",
+   "shown": "件の猫種",
+   "featBreeds": "猫の種類",
+   "featStories": "物語と伝説"
   },
   "ko": {
    "name": "이 냥이들 뭐 하니?",
@@ -333,10 +473,45 @@
     "life": {
      "name": "집사 일상",
      "description": "첫 고양이, 셋집에서 고양이, 일하면서 고양이 키우기."
+    },
+    "breeds": {
+     "name": "고양이 품종",
+     "description": "랙돌, 브리티시 숏헤어, 스코티시 폴드부터 믹스묘까지. 성격, 돌보는 법, 알아 둘 건강 문제."
+    },
+    "stories": {
+     "name": "고양이 이야기와 전설",
+     "description": "마네키네코의 유래, 이집트의 고양이 여신, 일본 고양이 요괴, 역사 속 유명한 고양이 이야기."
     }
    },
    "featWorld": "세계 고양이 여행지",
-   "featGoods": "세계의 고양이 용품"
+   "featGoods": "세계의 고양이 용품",
+   "finder": "품종 찾기",
+   "finderTitle": "고양이 품종 찾기 — 나에게 맞는 고양이는?",
+   "finderIntro": "크기, 털 길이, 활동량, 털 관리로 걸러서 내 생활에 맞을 것 같은 품종을 찾아보세요. 고양이마다 성격이 다르니 품종은 참고만 하고, 믹스묘 입양도 꼭 생각해 보세요.",
+   "fSize": "크기",
+   "fCoat": "털 길이",
+   "fEnergy": "활동량",
+   "fGrooming": "털 관리",
+   "fKids": "아이 있는 집",
+   "any": "전체",
+   "small": "소형",
+   "medium": "중형",
+   "large": "대형",
+   "hairless": "무모",
+   "short": "단모",
+   "long": "장모",
+   "low": "낮음",
+   "mid": "보통",
+   "high": "높음",
+   "yes": "잘 맞음",
+   "origin": "원산지",
+   "weight": "체중",
+   "life": "수명",
+   "readMore": "자세히 보기",
+   "reset": "조건 지우기",
+   "shown": "개 품종",
+   "featBreeds": "고양이 품종",
+   "featStories": "이야기와 전설"
   }
  }
 }

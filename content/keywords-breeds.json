@@ -1,0 +1,222 @@
+{
+ "cat-breeds-guide": {
+  "zh-hant": [
+   "貓咪品種",
+   "貓品種推薦",
+   "熱門貓咪品種",
+   "新手適合養什麼貓",
+   "貓咪品種個性"
+  ],
+  "zh-hans": [
+   "猫咪品种大全",
+   "猫的品种",
+   "新手适合养什么猫",
+   "猫咪品种性格",
+   "猫品种排名"
+  ],
+  "en": [
+   "cat breeds",
+   "popular cat breeds",
+   "best cat breeds for first-time owners",
+   "cat breed personality",
+   "cat breed comparison"
+  ],
+  "ja": [
+   "猫 種類",
+   "猫 種類 一覧",
+   "猫 人気 ランキング",
+   "猫 種類 性格",
+   "飼いやすい猫"
+  ],
+  "ko": [
+   "고양이 품종",
+   "고양이 종류",
+   "고양이 품종 성격",
+   "초보 집사 고양이 추천",
+   "인기 고양이 품종"
+  ]
+ },
+ "ragdoll-cat": {
+  "zh-hant": [
+   "布偶貓",
+   "布偶貓個性",
+   "布偶貓缺點",
+   "布偶貓掉毛",
+   "布偶貓壽命"
+  ],
+  "zh-hans": [
+   "布偶猫",
+   "布偶猫性格",
+   "布偶猫优缺点",
+   "布偶猫怎么养",
+   "布偶猫掉毛"
+  ],
+  "en": [
+   "ragdoll cat",
+   "ragdoll cat personality",
+   "ragdoll cat size",
+   "ragdoll cat lifespan",
+   "ragdoll cat care"
+  ],
+  "ja": [
+   "ラグドール",
+   "ラグドール 性格",
+   "ラグドール 大きさ",
+   "ラグドール 寿命",
+   "ラグドール 飼いやすい"
+  ],
+  "ko": [
+   "랙돌",
+   "랙돌 성격",
+   "랙돌 특징",
+   "랙돌 털빠짐",
+   "랙돌 수명"
+  ]
+ },
+ "british-shorthair": {
+  "zh-hant": [
+   "英國短毛貓",
+   "英短",
+   "英短藍貓",
+   "英短個性",
+   "英國短毛貓壽命"
+  ],
+  "zh-hans": [
+   "英国短毛猫",
+   "英短",
+   "英短蓝猫",
+   "英短性格",
+   "英短怎么养"
+  ],
+  "en": [
+   "british shorthair",
+   "british shorthair personality",
+   "british blue cat",
+   "british shorthair care",
+   "british shorthair lifespan"
+  ],
+  "ja": [
+   "ブリティッシュショートヘア",
+   "ブリティッシュショートヘア 性格",
+   "ブリティッシュショートヘア ブルー",
+   "ブリティッシュショートヘア 寿命"
+  ],
+  "ko": [
+   "브리티시 숏헤어",
+   "브숏",
+   "브리티시 숏헤어 성격",
+   "브리티시 숏헤어 특징",
+   "브리티시 숏헤어 수명"
+  ]
+ },
+ "scottish-fold": {
+  "zh-hant": [
+   "蘇格蘭摺耳貓",
+   "摺耳貓",
+   "摺耳貓遺傳疾病",
+   "摺耳貓骨軟骨發育不良",
+   "摺耳貓能養嗎"
+  ],
+  "zh-hans": [
+   "苏格兰折耳猫",
+   "折耳猫",
+   "折耳猫遗传病",
+   "折耳猫骨软骨发育不良",
+   "折耳猫能养吗"
+  ],
+  "en": [
+   "scottish fold",
+   "scottish fold health problems",
+   "scottish fold osteochondrodysplasia",
+   "scottish fold ban",
+   "scottish fold arthritis"
+  ],
+  "ja": [
+   "スコティッシュフォールド",
+   "スコティッシュフォールド 骨軟骨異形成症",
+   "スコティッシュフォールド 遺伝病",
+   "スコティッシュフォールド 性格"
+  ],
+  "ko": [
+   "스코티시 폴드",
+   "스코티시 폴드 유전병",
+   "골연골이형성증",
+   "스코티시 폴드 성격",
+   "스코티시 폴드 관절"
+  ]
+ },
+ "munchkin-cat": {
+  "zh-hant": [
+   "曼赤肯",
+   "短腿貓",
+   "曼赤肯健康問題",
+   "曼赤肯個性",
+   "曼赤肯好養嗎"
+  ],
+  "zh-hans": [
+   "曼基康猫",
+   "矮脚猫",
+   "曼基康猫健康问题",
+   "曼基康性格",
+   "矮脚猫能养吗"
+  ],
+  "en": [
+   "munchkin cat",
+   "munchkin cat health problems",
+   "short legged cat",
+   "munchkin cat personality",
+   "munchkin cat lifespan"
+  ],
+  "ja": [
+   "マンチカン",
+   "マンチカン 短足",
+   "マンチカン 性格",
+   "マンチカン 病気",
+   "マンチカン 健康"
+  ],
+  "ko": [
+   "먼치킨",
+   "먼치킨 고양이",
+   "숏다리 고양이",
+   "먼치킨 성격",
+   "먼치킨 건강"
+  ]
+ },
+ "mixed-breed-cats": {
+  "zh-hant": [
+   "米克斯",
+   "米克斯貓",
+   "三花貓",
+   "橘貓",
+   "領養貓"
+  ],
+  "zh-hans": [
+   "田园猫",
+   "中华田园猫",
+   "三花猫",
+   "橘猫",
+   "领养猫"
+  ],
+  "en": [
+   "mixed breed cat",
+   "calico cat male",
+   "orange cat male",
+   "tabby cat patterns",
+   "adopt a cat"
+  ],
+  "ja": [
+   "雑種猫",
+   "ミックス猫",
+   "三毛猫 オス",
+   "茶トラ オス",
+   "保護猫 譲渡"
+  ],
+  "ko": [
+   "코리안 숏헤어",
+   "코숏",
+   "삼색이 수컷",
+   "치즈냥이",
+   "고양이 입양"
+  ]
+ }
+}

@@ -102,3 +102,19 @@
     }
   }
 })();
+
+// breed finder
+(() => {
+  const f = document.getElementById("finder"); if (!f) return;
+  const cards = [...document.querySelectorAll(".breed")], out = document.querySelector(".finder-count b");
+  const run = () => {
+    const d = new FormData(f); let n = 0;
+    cards.forEach((c) => {
+      const ok = ["size", "coat", "energy", "grooming"].every((k) => !d.get(k) || c.dataset[k] === d.get(k)) && (!d.get("kids") || c.dataset.kids === "1");
+      c.hidden = !ok; if (ok) n++;
+    });
+    if (out) out.textContent = n;
+  };
+  f.addEventListener("change", run);
+  f.addEventListener("reset", () => setTimeout(run, 0));
+})();

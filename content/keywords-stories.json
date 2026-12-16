@@ -1,0 +1,213 @@
+{
+ "_note": "各語言想對準的搜尋字。來源：2026-12-16 用網路搜尋看各語言結果的標題與常見說法（搜尋服務以美國地區為主，日韓中文結果較少），再依各語言常用寫法整理。沒有搜尋量數字，要看量得用 Google Search Console 或關鍵字工具。zh-hant 那組同步寫在各篇文章的 keywords。",
+ "maneki-neko-legend": {
+  "zh-hant": [
+   "招財貓由來",
+   "招財貓左手右手",
+   "招財貓顏色意思",
+   "豪德寺招財貓",
+   "今戶神社"
+  ],
+  "zh-hans": [
+   "招财猫的由来",
+   "招财猫左手右手",
+   "招财猫颜色寓意",
+   "豪德寺招财猫"
+  ],
+  "en": [
+   "maneki neko meaning",
+   "lucky cat origin",
+   "maneki neko left paw right paw",
+   "Gotokuji temple lucky cat"
+  ],
+  "ja": [
+   "招き猫 由来",
+   "招き猫 右手 左手 意味",
+   "招き猫 色 意味",
+   "豪徳寺 招き猫",
+   "招き猫 発祥"
+  ],
+  "ko": [
+   "마네키네코 유래",
+   "마네키네코 왼손 오른손 의미",
+   "마네키네코 색깔 의미",
+   "고토쿠지 마네키네코"
+  ]
+ },
+ "ancient-egypt-cats": {
+  "zh-hant": [
+   "古埃及貓",
+   "貓神芭絲特",
+   "貓木乃伊",
+   "貓的馴化",
+   "古埃及人崇拜貓"
+  ],
+  "zh-hans": [
+   "古埃及猫",
+   "猫神贝斯特",
+   "猫木乃伊",
+   "古埃及人为什么崇拜猫"
+  ],
+  "en": [
+   "cats in ancient Egypt",
+   "Bastet cat goddess",
+   "Egyptian cat mummies",
+   "when were cats domesticated"
+  ],
+  "ja": [
+   "古代エジプト 猫",
+   "バステト 猫",
+   "猫のミイラ",
+   "猫 家畜化 起源"
+  ],
+  "ko": [
+   "고대 이집트 고양이",
+   "바스테트 고양이 여신",
+   "고양이 미라",
+   "고양이 가축화 기원"
+  ]
+ },
+ "japanese-cat-yokai": {
+  "zh-hant": [
+   "貓又",
+   "化貓",
+   "日本貓妖怪",
+   "鍋島化貓騷動",
+   "雙尾貓"
+  ],
+  "zh-hans": [
+   "猫又",
+   "化猫",
+   "日本猫妖怪",
+   "锅岛猫骚动",
+   "双尾猫"
+  ],
+  "en": [
+   "nekomata",
+   "bakeneko",
+   "Japanese cat yokai",
+   "Nabeshima cat legend",
+   "two-tailed cat Japan"
+  ],
+  "ja": [
+   "猫又",
+   "化け猫",
+   "猫又 化け猫 違い",
+   "鍋島の化け猫騒動",
+   "猫 妖怪"
+  ],
+  "ko": [
+   "네코마타",
+   "바케네코",
+   "일본 고양이 요괴",
+   "꼬리 두 개 고양이"
+  ]
+ },
+ "famous-cats-in-history": {
+  "zh-hant": [
+   "歷史名貓",
+   "小玉站長",
+   "海明威六趾貓",
+   "首席捕鼠官賴瑞",
+   "史上最長壽的貓"
+  ],
+  "zh-hans": [
+   "历史上的名猫",
+   "小玉站长",
+   "海明威六趾猫",
+   "首席捕鼠官拉里",
+   "史上最长寿的猫"
+  ],
+  "en": [
+   "famous cats in history",
+   "Tama station master cat",
+   "Hemingway six-toed cats",
+   "Larry the cat Downing Street",
+   "oldest cat ever Creme Puff"
+  ],
+  "ja": [
+   "たま駅長",
+   "ヘミングウェイ 猫 6本指",
+   "ラリー 首相官邸 ネズミ捕獲長",
+   "世界一長生きの猫",
+   "歴史 有名な猫"
+  ],
+  "ko": [
+   "역사 속 유명한 고양이",
+   "타마 역장 고양이",
+   "헤밍웨이 육손이 고양이",
+   "래리 수석 쥐잡이",
+   "세계에서 가장 오래 산 고양이"
+  ]
+ },
+ "black-cat-beliefs": {
+  "zh-hant": [
+   "黑貓迷信",
+   "黑貓好運",
+   "黑貓象徵",
+   "黑貓日",
+   "黑貓領養"
+  ],
+  "zh-hans": [
+   "黑猫迷信",
+   "黑猫好运还是厄运",
+   "黑猫象征",
+   "黑猫日",
+   "黑猫领养"
+  ],
+  "en": [
+   "black cat superstition",
+   "are black cats good luck",
+   "black cat meaning",
+   "National Black Cat Day",
+   "black cat adoption"
+  ],
+  "ja": [
+   "黒猫 縁起",
+   "黒猫 迷信",
+   "黒猫 意味",
+   "黒猫の日",
+   "黒猫 幸運"
+  ],
+  "ko": [
+   "검은 고양이 미신",
+   "검은 고양이 행운",
+   "검은 고양이 의미",
+   "검은 고양이의 날"
+  ]
+ },
+ "cats-in-world-myths": {
+  "zh-hant": [
+   "貓的神話",
+   "貓的傳說",
+   "十二生肖為什麼沒有貓",
+   "越南貓年",
+   "北歐神話芙蕾雅的貓"
+  ],
+  "zh-hans": [
+   "猫的神话传说",
+   "十二生肖为什么没有猫",
+   "越南猫年",
+   "北欧神话芙蕾雅的猫"
+  ],
+  "en": [
+   "cats in mythology",
+   "why is there no cat in the Chinese zodiac",
+   "Vietnamese zodiac cat",
+   "Freyja cats chariot",
+   "cat sith"
+  ],
+  "ja": [
+   "猫 神話",
+   "十二支 猫 いない 理由",
+   "ベトナム 干支 猫",
+   "フレイヤ 猫"
+  ],
+  "ko": [
+   "고양이 신화",
+   "십이지 고양이 없는 이유",
+   "베트남 고양이띠",
+   "프레이야 고양이"
+  ]
+ }
+}

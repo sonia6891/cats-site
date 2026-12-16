@@ -1,0 +1,629 @@
+[
+ {
+  "id": "ragdoll",
+  "article": "ragdoll-cat",
+  "size": "large",
+  "coat": "long",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "布偶貓",
+   "zh-hans": "布偶猫",
+   "en": "Ragdoll",
+   "ja": "ラグドール",
+   "ko": "랙돌"
+  },
+  "note": {
+   "zh-hant": "溫和親人，喜歡跟著主人走",
+   "zh-hans": "温和亲人，喜欢跟着主人走",
+   "en": "Gentle and people-oriented; likes to follow you around",
+   "ja": "穏やかで人なつこく、飼い主の後をついて歩く",
+   "ko": "온순하고 사람을 잘 따르며 주인을 졸졸 따라다님"
+  },
+  "weight": "3.6–9 kg",
+  "life": "12–17 年"
+ },
+ {
+  "id": "british-shorthair",
+  "article": "british-shorthair",
+  "size": "medium",
+  "coat": "short",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "英國",
+   "zh-hans": "英国",
+   "en": "United Kingdom",
+   "ja": "イギリス",
+   "ko": "영국"
+  },
+  "name": {
+   "zh-hant": "英國短毛貓",
+   "zh-hans": "英国短毛猫",
+   "en": "British Shorthair",
+   "ja": "ブリティッシュショートヘア",
+   "ko": "브리티시 숏헤어"
+  },
+  "note": {
+   "zh-hant": "穩定安靜，喜歡陪在旁邊但不愛久抱",
+   "zh-hans": "稳定安静，喜欢陪在旁边但不爱久抱",
+   "en": "Calm and steady; stays close but not a lap cat",
+   "ja": "落ち着いていて、そばにいるが抱っこは苦手",
+   "ko": "차분하고 곁에 있지만 오래 안기는 건 싫어함"
+  },
+  "weight": "3–8 kg",
+  "life": "12–17 年"
+ },
+ {
+  "id": "american-shorthair",
+  "article": null,
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "美國短毛貓",
+   "zh-hans": "美国短毛猫",
+   "en": "American Shorthair",
+   "ja": "アメリカンショートヘア",
+   "ko": "아메리칸 숏헤어"
+  },
+  "note": {
+   "zh-hant": "隨和、適應力好，個性偏獨立",
+   "zh-hans": "随和、适应力好，个性偏独立",
+   "en": "Easygoing and adaptable, fairly independent",
+   "ja": "おおらかで適応力が高く、やや自立的",
+   "ko": "느긋하고 적응력이 좋으며 독립적인 편"
+  },
+  "weight": "3.5–7 kg",
+  "life": "15–20 年"
+ },
+ {
+  "id": "scottish-fold",
+  "article": "scottish-fold",
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "英國（蘇格蘭）",
+   "zh-hans": "英国（苏格兰）",
+   "en": "United Kingdom (Scotland)",
+   "ja": "イギリス（スコットランド）",
+   "ko": "영국(스코틀랜드)"
+  },
+  "name": {
+   "zh-hant": "蘇格蘭摺耳貓",
+   "zh-hans": "苏格兰折耳猫",
+   "en": "Scottish Fold",
+   "ja": "スコティッシュフォールド",
+   "ko": "스코티시 폴드"
+  },
+  "note": {
+   "zh-hant": "親人安靜；摺耳基因伴隨骨骼疾病",
+   "zh-hans": "亲人安静；折耳基因伴随骨骼疾病",
+   "en": "Affectionate and quiet; the fold gene causes bone disease",
+   "ja": "人なつこく穏やか。折れ耳の遺伝子は骨の病気を伴う",
+   "ko": "다정하고 조용함. 접힌 귀 유전자는 뼈 질환을 동반"
+  },
+  "weight": "2.7–6 kg",
+  "life": "11–15 年"
+ },
+ {
+  "id": "munchkin",
+  "article": "munchkin-cat",
+  "size": "small",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "曼赤肯",
+   "zh-hans": "曼基康猫",
+   "en": "Munchkin",
+   "ja": "マンチカン",
+   "ko": "먼치킨"
+  },
+  "note": {
+   "zh-hant": "好奇愛玩；短腿的健康影響仍有爭議",
+   "zh-hans": "好奇爱玩；短腿的健康影响仍有争议",
+   "en": "Curious and playful; health effects of short legs debated",
+   "ja": "好奇心旺盛で遊び好き。短足の健康影響は議論中",
+   "ko": "호기심 많고 장난기 많음. 짧은 다리의 건강 영향은 논란 중"
+  },
+  "weight": "1.8–4 kg",
+  "life": "12–15 年"
+ },
+ {
+  "id": "persian",
+  "article": null,
+  "size": "medium",
+  "coat": "long",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 3,
+  "kids": false,
+  "origin": {
+   "zh-hant": "波斯（今伊朗一帶）",
+   "zh-hans": "波斯（今伊朗一带）",
+   "en": "Persia (today's Iran region)",
+   "ja": "ペルシャ（現在のイラン周辺）",
+   "ko": "페르시아(현재 이란 일대)"
+  },
+  "name": {
+   "zh-hant": "波斯貓",
+   "zh-hans": "波斯猫",
+   "en": "Persian",
+   "ja": "ペルシャ",
+   "ko": "페르시안"
+  },
+  "note": {
+   "zh-hant": "安靜慢步調，喜歡穩定的環境",
+   "zh-hans": "安静慢节奏，喜欢稳定的环境",
+   "en": "Quiet and laid-back; prefers a calm home",
+   "ja": "静かでマイペース、落ち着いた環境を好む",
+   "ko": "조용하고 느긋하며 안정된 환경을 좋아함"
+  },
+  "weight": "3–6.5 kg",
+  "life": "15–20 年"
+ },
+ {
+  "id": "exotic-shorthair",
+  "article": null,
+  "size": "medium",
+  "coat": "short",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "異國短毛貓",
+   "zh-hans": "异国短毛猫",
+   "en": "Exotic Shorthair",
+   "ja": "エキゾチックショートヘア",
+   "ko": "엑조틱 숏헤어"
+  },
+  "note": {
+   "zh-hant": "溫和愛撒嬌，像短毛版的波斯貓",
+   "zh-hans": "温和爱撒娇，像短毛版的波斯猫",
+   "en": "Sweet and gentle, like a short-haired Persian",
+   "ja": "穏やかで甘えん坊、短毛のペルシャのよう",
+   "ko": "온순하고 애교 많은 단모 페르시안 같은 고양이"
+  },
+  "weight": "3–6.5 kg",
+  "life": "15 年以上"
+ },
+ {
+  "id": "maine-coon",
+  "article": null,
+  "size": "large",
+  "coat": "long",
+  "energy": 2,
+  "vocal": 2,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "緬因貓",
+   "zh-hans": "缅因猫",
+   "en": "Maine Coon",
+   "ja": "メインクーン",
+   "ko": "메인쿤"
+  },
+  "note": {
+   "zh-hant": "友善溫柔的大型貓，被稱為溫柔巨人",
+   "zh-hans": "友善温柔的大型猫，被称为温柔巨人",
+   "en": "Friendly and gentle — the \"gentle giant\"",
+   "ja": "友好的で優しい大型猫、「穏やかな巨人」",
+   "ko": "친근하고 다정한 대형묘, '온순한 거인'"
+  },
+  "weight": "4–10 kg",
+  "life": "10–13 年"
+ },
+ {
+  "id": "russian-blue",
+  "article": null,
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": false,
+  "origin": {
+   "zh-hant": "俄羅斯",
+   "zh-hans": "俄罗斯",
+   "en": "Russia",
+   "ja": "ロシア",
+   "ko": "러시아"
+  },
+  "name": {
+   "zh-hant": "俄羅斯藍貓",
+   "zh-hans": "俄罗斯蓝猫",
+   "en": "Russian Blue",
+   "ja": "ロシアンブルー",
+   "ko": "러시안 블루"
+  },
+  "note": {
+   "zh-hant": "對家人親，對陌生人比較害羞",
+   "zh-hans": "对家人亲，对陌生人比较害羞",
+   "en": "Devoted to family, shy with strangers",
+   "ja": "家族には甘えるが、見知らぬ人には控えめ",
+   "ko": "가족에게는 다정하고 낯선 사람에게는 수줍음"
+  },
+  "weight": "3.5–7 kg",
+  "life": "10–15 年"
+ },
+ {
+  "id": "siamese",
+  "article": null,
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 3,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "泰國",
+   "zh-hans": "泰国",
+   "en": "Thailand",
+   "ja": "タイ",
+   "ko": "태국"
+  },
+  "name": {
+   "zh-hant": "暹羅貓",
+   "zh-hans": "暹罗猫",
+   "en": "Siamese",
+   "ja": "シャム",
+   "ko": "샴"
+  },
+  "note": {
+   "zh-hant": "非常愛講話、黏人，需要很多互動",
+   "zh-hans": "非常爱说话、黏人，需要很多互动",
+   "en": "Very talkative and social; needs lots of interaction",
+   "ja": "とてもおしゃべりで甘えん坊、たくさんの交流が必要",
+   "ko": "수다스럽고 사교적이라 많은 교감이 필요함"
+  },
+  "weight": "3.5–7 kg",
+  "life": "11–15 年"
+ },
+ {
+  "id": "bengal",
+  "article": null,
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "孟加拉貓",
+   "zh-hans": "孟加拉猫",
+   "en": "Bengal",
+   "ja": "ベンガル",
+   "ko": "벵갈"
+  },
+  "note": {
+   "zh-hant": "精力旺盛、聰明好奇，需要大量遊戲",
+   "zh-hans": "精力旺盛、聪明好奇，需要大量游戏",
+   "en": "High-energy, curious and smart; needs lots of play",
+   "ja": "活発で賢く好奇心旺盛、たっぷり遊びが必要",
+   "ko": "에너지가 넘치고 영리해 놀이가 많이 필요함"
+  },
+  "weight": "3–8 kg",
+  "life": "12–16 年"
+ },
+ {
+  "id": "abyssinian",
+  "article": null,
+  "size": "medium",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "說法不一（名稱來自衣索比亞）",
+   "zh-hans": "说法不一（名称来自埃塞俄比亚）",
+   "en": "Disputed (named after Ethiopia)",
+   "ja": "諸説あり（名前はエチオピアに由来）",
+   "ko": "여러 설(이름은 에티오피아에서 유래)"
+  },
+  "name": {
+   "zh-hant": "阿比西尼亞貓",
+   "zh-hans": "阿比西尼亚猫",
+   "en": "Abyssinian",
+   "ja": "アビシニアン",
+   "ko": "아비시니안"
+  },
+  "note": {
+   "zh-hant": "活潑好奇，幾乎停不下來",
+   "zh-hans": "活泼好奇，几乎停不下来",
+   "en": "Lively and curious, always on the move",
+   "ja": "活発で好奇心旺盛、いつも動き回る",
+   "ko": "활발하고 호기심 많아 늘 움직임"
+  },
+  "weight": "2.7–4.5 kg",
+  "life": "9–15 年"
+ },
+ {
+  "id": "norwegian-forest",
+  "article": null,
+  "size": "large",
+  "coat": "long",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "挪威",
+   "zh-hans": "挪威",
+   "en": "Norway",
+   "ja": "ノルウェー",
+   "ko": "노르웨이"
+  },
+  "name": {
+   "zh-hant": "挪威森林貓",
+   "zh-hans": "挪威森林猫",
+   "en": "Norwegian Forest Cat",
+   "ja": "ノルウェージャンフォレストキャット",
+   "ko": "노르웨이 숲 고양이"
+  },
+  "note": {
+   "zh-hant": "獨立穩重，不需要隨時被關注",
+   "zh-hans": "独立稳重，不需要随时被关注",
+   "en": "Relaxed and self-reliant; doesn't need constant attention",
+   "ja": "自立していて落ち着きがあり、構われすぎなくて平気",
+   "ko": "독립적이고 차분해 늘 관심받지 않아도 괜찮음"
+  },
+  "weight": "3.5–7 kg",
+  "life": "14–16 年"
+ },
+ {
+  "id": "sphynx",
+  "article": null,
+  "size": "medium",
+  "coat": "hairless",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "加拿大",
+   "zh-hans": "加拿大",
+   "en": "Canada",
+   "ja": "カナダ",
+   "ko": "캐나다"
+  },
+  "name": {
+   "zh-hant": "斯芬克斯無毛貓",
+   "zh-hans": "斯芬克斯无毛猫",
+   "en": "Sphynx",
+   "ja": "スフィンクス",
+   "ko": "스핑크스"
+  },
+  "note": {
+   "zh-hant": "熱情好奇，喜歡當大家的焦點",
+   "zh-hans": "热情好奇，喜欢当大家的焦点",
+   "en": "Lively and affectionate; loves being the center of attention",
+   "ja": "陽気で好奇心旺盛、注目の的になるのが好き",
+   "ko": "활발하고 다정하며 관심의 중심이 되길 좋아함"
+  },
+  "weight": "2.7–5.5 kg",
+  "life": "8–15 年"
+ },
+ {
+  "id": "american-curl",
+  "article": null,
+  "size": "small",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "美國",
+   "zh-hans": "美国",
+   "en": "United States",
+   "ja": "アメリカ",
+   "ko": "미국"
+  },
+  "name": {
+   "zh-hant": "美國捲耳貓",
+   "zh-hans": "美国卷耳猫",
+   "en": "American Curl",
+   "ja": "アメリカンカール",
+   "ko": "아메리칸 컬"
+  },
+  "note": {
+   "zh-hant": "友善親人，跟其他寵物和小孩處得來",
+   "zh-hans": "友善亲人，跟其他宠物和小孩处得来",
+   "en": "Friendly and people-oriented; good with pets and kids",
+   "ja": "人なつこく、他のペットや子どもとも仲良し",
+   "ko": "사람을 좋아하고 다른 동물·아이와도 잘 지냄"
+  },
+  "weight": "2.3–4.5 kg",
+  "life": "13 年以上"
+ },
+ {
+  "id": "siberian",
+  "article": null,
+  "size": "large",
+  "coat": "long",
+  "energy": 2,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "俄羅斯",
+   "zh-hans": "俄罗斯",
+   "en": "Russia",
+   "ja": "ロシア",
+   "ko": "러시아"
+  },
+  "name": {
+   "zh-hant": "西伯利亞貓",
+   "zh-hans": "西伯利亚猫",
+   "en": "Siberian",
+   "ja": "サイベリアン",
+   "ko": "시베리안"
+  },
+  "note": {
+   "zh-hant": "親人愛玩，活動量不小",
+   "zh-hans": "亲人爱玩，活动量不小",
+   "en": "Affectionate, playful and active",
+   "ja": "人なつこく遊び好きで活発",
+   "ko": "다정하고 장난기 많으며 활동적"
+  },
+  "weight": "3.5–7.5 kg",
+  "life": "11–15 年"
+ },
+ {
+  "id": "devon-rex",
+  "article": null,
+  "size": "small",
+  "coat": "short",
+  "energy": 3,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "英國",
+   "zh-hans": "英国",
+   "en": "United Kingdom",
+   "ja": "イギリス",
+   "ko": "영국"
+  },
+  "name": {
+   "zh-hant": "德文捲毛貓",
+   "zh-hans": "德文卷毛猫",
+   "en": "Devon Rex",
+   "ja": "デボンレックス",
+   "ko": "데본 렉스"
+  },
+  "note": {
+   "zh-hant": "非常愛跟人互動，一身捲捲的毛",
+   "zh-hans": "非常爱跟人互动，一身卷卷的毛",
+   "en": "Extremely social, with a soft curly coat",
+   "ja": "とても社交的で、くるくるの巻き毛が特徴",
+   "ko": "매우 사교적이며 곱슬곱슬한 털이 특징"
+  },
+  "weight": "2.3–4.5 kg",
+  "life": "9–15 年"
+ },
+ {
+  "id": "birman",
+  "article": null,
+  "size": "medium",
+  "coat": "long",
+  "energy": 1,
+  "vocal": 1,
+  "grooming": 2,
+  "kids": true,
+  "origin": {
+   "zh-hant": "緬甸（傳說）",
+   "zh-hans": "缅甸（传说）",
+   "en": "Myanmar (by legend)",
+   "ja": "ミャンマー（伝説）",
+   "ko": "미얀마(전설)"
+  },
+  "name": {
+   "zh-hant": "伯曼貓",
+   "zh-hans": "伯曼猫",
+   "en": "Birman",
+   "ja": "バーマン",
+   "ko": "버만"
+  },
+  "note": {
+   "zh-hant": "溫柔安靜，對小孩和其他寵物有耐心",
+   "zh-hans": "温柔安静，对小孩和其他宠物有耐心",
+   "en": "Sweet and quiet; patient with kids and other pets",
+   "ja": "優しく物静かで、子どもや他のペットにも寛容",
+   "ko": "온화하고 조용하며 아이와 다른 동물에게 너그러움"
+  },
+  "weight": "2.7–7 kg",
+  "life": "15 年以上"
+ },
+ {
+  "id": "mixed",
+  "article": "mixed-breed-cats",
+  "size": "medium",
+  "coat": "short",
+  "energy": 2,
+  "vocal": 2,
+  "grooming": 1,
+  "kids": true,
+  "origin": {
+   "zh-hant": "世界各地",
+   "zh-hans": "世界各地",
+   "en": "Worldwide",
+   "ja": "世界各地",
+   "ko": "세계 각지"
+  },
+  "name": {
+   "zh-hant": "米克斯",
+   "zh-hans": "混种猫",
+   "en": "Mixed-breed cat",
+   "ja": "ミックス（雑種）",
+   "ko": "믹스묘(코숏)"
+  },
+  "note": {
+   "zh-hant": "個性因貓而異，先多相處再決定",
+   "zh-hans": "个性因猫而异，先多相处再决定",
+   "en": "Personality varies — meet the cat before deciding",
+   "ja": "性格は猫それぞれ、会って決めるのがいちばん",
+   "ko": "성격은 고양이마다 달라 만나 보고 결정하세요"
+  },
+  "weight": "因貓而異",
+  "life": "因貓而異"
+ }
+]
