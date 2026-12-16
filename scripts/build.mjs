@@ -102,8 +102,10 @@ ${a.html}
 const card = (a) => `<li><a href="/${a.slug}/">${a.cover ? `<img src="${a.cover}" alt="" loading="lazy">` : ""}<div><small>${esc(catName(a.category))}</small><strong>${esc(a.title)}</strong></div></a></li>`;
 
 // 首頁
-const home = `<section class="hero"><img src="/img/hero.svg" alt="三隻貓在窗邊"><div><h1>${esc(site.name)}</h1><p>${esc(site.tagline)}</p></div></section>
+const home = `<section class="hero"><img src="/img/hero-world.webp" alt="三隻戴絲巾的貓坐在行李箱上，背景是霧藍與鼠尾草綠的世界地圖"><div><h1>${esc(site.name)}</h1><p>${esc(site.tagline)}</p></div></section>
 <nav class="tiles">${site.categories.map((c) => `<a href="/category/${c.slug}/"><img src="/img/icon-${c.slug}.svg" alt=""><span>${esc(c.name)}</span></a>`).join("")}</nav>
+<section class="wide feature-pick"><h2>🌍 全球貓景點精選</h2><ul class="cards">${articles.filter((a)=>["world-cat-destinations","istanbul-cats","japan-cat-spots","houtong-cat-village"].includes(a.slug)).map(card).join("")}</ul></section>
+<section class="wide feature-pick"><h2>🧺 世界好物精選</h2><ul class="cards">${articles.filter((a)=>["global-cat-goods","cat-litter-types"].includes(a.slug)).map(card).join("")}</ul></section>
 <section class="wide"><h2>最新文章</h2><ul class="cards">${articles.map(card).join("")}</ul></section>`;
 write("/", layout({ path: "/", body: home }));
 
