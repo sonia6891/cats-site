@@ -19,6 +19,11 @@ const i18n = readJSON("i18n.json");
 const keywords = readJSON("content/keywords.json");
 const breeds = readJSON("content/breeds.json");
 const worldMap = readJSON("content/map.json");
+const photos = readJSON("content/photos.json");
+const capts = readJSON("content/photo-captions.json");
+const PH = { "zh-hant": ["照片", "封面照片", "公有領域", "：", "／", ""], "zh-hans": ["照片", "封面照片", "公有领域", "：", "／", ""], en: ["Photo", "Cover photo", "Public domain", ": ", " / ", " "], ja: ["写真", "カバー写真", "パブリックドメイン", "：", "／", ""], ko: ["사진", "표지 사진", "퍼블릭 도메인", ": ", " / ", " "] };
+const credit = (lang, p, cover = false) => { const [ph, cv, pd, c, s] = PH[lang.code]; return `${cover ? cv : ph}${c}${p.artist.replace(/[&<>"]/g, (x) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[x])}${s}<a href="${p.lic_url}">${p.lic === "PD" ? pd : p.lic}</a>${s}<a href="${p.page}">Wikimedia Commons</a>`; };
+const ICON = { home: photos.icons.home.sm, supplies: photos.covers["cat-scratcher-guide"].sm, places: photos.covers["houtong-cat-village"].sm, life: photos.inline["taiwan-cat-summer-winter-2"].sm, breeds: photos.covers["ragdoll-cat"].sm, stories: photos.covers["maneki-neko-legend"].sm, map: photos.covers["greek-island-cats"].sm, age: photos.icons.age.sm };
 const hansMeta = existsSync(join(root, "content/i18n/zh-hans/meta.json")) ? readJSON("content/i18n/zh-hans/meta.json") : {};
 const outDir = process.env.OUT || "docs";
 const dist = join(root, outDir);
@@ -102,7 +107,18 @@ for (const lang of LANGS) {
         toc.push({ id, text: strip(inner) });
         return `<h2 id="${id}">${inner}</h2>`;
       });
-      return { ...s.meta, slug, html, toc, minutes: readMinutes(lang, html) };
+      const fix = html
+        .replace(/<img src="\/img\/i-[a-z-]+\.svg" alt="">/g, "")
+        .replace(/<figure class="illust( wide)?"><img src="\/img\/ill-([a-z0-9-]+)\.svg" alt="([^"]*)"[^>]*><\/figure>/g, (m, w, key, alt) => {
+          const p = photos.inline[key];
+          if (!p) throw new Error(`${slug}: 插圖 ${key} 沒有對應照片`);
+          let cap = (capts[key] || {})[lang.code === "zh-hans" ? "zh-hant" : lang.code] || alt;
+          if (lang.code === "zh-hans") cap = toHans(cap);
+          return `<figure class="photo-real"><img src="${p.img}" alt="${esc(cap)}" loading="lazy" decoding="async"><figcaption>${esc(cap)}${PH[lang.code][5]}${credit(lang, p)}</figcaption></figure>`;
+        });
+      if (/\/img\/(ill|i)-[a-z0-9-]+\.svg/.test(fix)) throw new Error(`${lang.code}/${slug} 還有插畫`);
+      const pc = photos.covers[slug];
+      return { ...s.meta, slug, html: fix, toc, minutes: readMinutes(lang, fix), coverPhoto: pc, cover: pc ? pc.mid : s.meta.cover };
     })
     .filter((a) => a && (a.draft !== "true" || site.showDrafts))
     .sort((a, b) => (b.date || "").localeCompare(a.date || "") || a.slug.localeCompare(b.slug));
@@ -155,7 +171,7 @@ ${alternates}
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="${type}">
 <meta property="og:url" content="${abs(lang, path)}">
-<meta property="og:image" content="${site.url}${ogImage}">
+<meta property="og:image" content="${ogImage.startsWith("http") ? ogImage : site.url + ogImage}">
 <meta property="og:locale" content="${lang.og}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#234b8a">
@@ -196,6 +212,8 @@ ${body}
 function write(path, html) {
   const dir = join(dist, path);
   mkdirSync(dir, { recursive: true });
+  html = html.replace(/\/img\/icon-([a-z]+)\.svg/g, (m, k) => ICON[k] || m).replace('class="age-cat" src="/img/favicon.svg"', `class="age-cat" src="${ICON.age}"`);
+  if (/\/img\/(icon|ill|i)-[a-z0-9-]+\.svg/.test(html)) throw new Error(`${path} 還有插畫圖示`);
   writeFileSync(join(dir, "index.html"), html);
 }
 
@@ -225,7 +243,7 @@ for (const lang of LANGS) {
   <p class="lede">${esc(a.description || "")}</p>
   <p class="meta"><time datetime="${esc(a.date || "")}">${esc(fmtDate(lang, a.date))}</time> · ${a.minutes} ${esc(t.minRead)}${a.draft === "true" ? ` · <b class="draft">${esc(t.draft)}</b>` : ""}</p>
 </header>
-${a.cover ? `<figure class="cover"><img src="${a.cover}" alt="${esc(a.title)}" fetchpriority="high"></figure>` : ""}
+${a.coverPhoto ? `<figure class="cover photo-cover"><img src="${a.coverPhoto.img}" alt="${esc(a.title)}" fetchpriority="high"><figcaption>${credit(lang, a.coverPhoto, true)}</figcaption></figure>` : a.cover ? `<figure class="cover"><img src="${a.cover}" alt="${esc(a.title)}" fetchpriority="high"></figure>` : ""}
 <p class="notice">${esc(t.disclosureShort)}</p>
 ${a.toc.length > 1 ? `<details class="toc patch" open><summary>${esc(t.toc)}</summary><ol>${a.toc.map((x) => `<li><a href="#${x.id}">${esc(x.text)}</a></li>`).join("")}</ol></details>` : ""}
 <div class="prose">
@@ -240,9 +258,9 @@ ${kws.length ? `<div class="chips post-tags">${kws.map((k) => chip(lang, k, "", 
 </div>
 </article>
 ${related.length ? `<section class="related"><h2 class="sec-title">${esc(t.related)}</h2><ul class="cards">${related.map((r) => card(lang, r)).join("")}</ul></section>` : ""}`;
-    const og = `/img/og-${catImg[a.category]}.jpg`;
+    const og = a.coverPhoto ? a.coverPhoto.img : `/img/og-${catImg[a.category]}.jpg`;
     const jsonld = [
-      { "@context": "https://schema.org", "@type": "BlogPosting", headline: a.title, description: a.description, inLanguage: lang.html, datePublished: a.date, dateModified: a.date, image: `${site.url}${og}`, keywords: kws.join(", "), mainEntityOfPage: abs(lang, path), author: orgLd(lang), publisher: orgLd(lang) },
+      { "@context": "https://schema.org", "@type": "BlogPosting", headline: a.title, description: a.description, inLanguage: lang.html, datePublished: a.date, dateModified: a.date, image: og.startsWith("http") ? og : `${site.url}${og}`, keywords: kws.join(", "), mainEntityOfPage: abs(lang, path), author: orgLd(lang), publisher: orgLd(lang) },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: t.home, item: abs(lang, "/") },
         { "@type": "ListItem", position: 2, name: t.cat[a.category].name, item: abs(lang, `/category/${a.category}/`) },
@@ -353,6 +371,7 @@ ${art ? `<a class="more" href="${url(lang, `/${art.slug}/`)}">${esc(t.readMore)}
 {
   const msgs = LANGS.map((l) => `<p lang="${l.html}"><b>${esc(T(l).notFound)}</b> · <a href="${url(l, "/")}">${esc(T(l).goHome)}</a></p>`).join("");
   writeFileSync(join(dist, "404.html"), layout(LANGS[0], { title: "404", path: "/", canonical: false, body: `<section class="patch nf">${pic("liya-moon", "Liya", "", true)}<div><h1 class="glow-dark">404</h1>${msgs}</div></section>` }));
+  { const f = join(dist, "404.html"); writeFileSync(f, readFileSync(f, "utf8").replace(/\/img\/icon-([a-z]+)\.svg/g, (m, k) => ICON[k] || m)); }
 }
 
 // sitemap（每頁附上各語言版本）與 robots
