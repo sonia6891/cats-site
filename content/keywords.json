@@ -2842,5 +2842,123 @@
       "고양이 던지기 축제",
       "이에퍼르 고양이 퍼레이드"
     ]
+  },
+  "cat-scratcher-guide": {
+    "zh-hant": [
+      "貓抓板推薦",
+      "貓抓板材質",
+      "劍麻貓抓板",
+      "貓抓沙發"
+    ],
+    "zh-hans": [
+      "猫抓板推荐",
+      "猫抓板材质",
+      "剑麻猫抓板",
+      "猫抓沙发"
+    ],
+    "en": [
+      "best cat scratcher",
+      "cat scratching post",
+      "sisal scratching post",
+      "stop cat scratching couch"
+    ],
+    "ja": [
+      "爪とぎ おすすめ",
+      "猫 爪とぎ 段ボール",
+      "麻 爪とぎ"
+    ],
+    "ko": [
+      "고양이 스크래쳐 추천",
+      "스크래쳐 재질",
+      "삼줄 스크래쳐"
+    ]
+  },
+  "small-space-cat-tree": {
+    "zh-hant": [
+      "貓跳台推薦",
+      "小坪數貓跳台",
+      "頂天立地貓跳台",
+      "租屋養貓"
+    ],
+    "zh-hans": [
+      "猫爬架推荐",
+      "小户型猫爬架",
+      "顶天立地猫爬架",
+      "租房养猫"
+    ],
+    "en": [
+      "cat tree for small apartment",
+      "floor to ceiling cat tree",
+      "best cat tree",
+      "cat tree for renters"
+    ],
+    "ja": [
+      "キャットタワー おすすめ",
+      "キャットタワー 突っ張り",
+      "一人暮らし キャットタワー"
+    ],
+    "ko": [
+      "캣타워 추천",
+      "원룸 캣타워",
+      "천장형 캣타워"
+    ]
+  },
+  "pet-camera-guide": {
+    "zh-hant": [
+      "寵物攝影機推薦",
+      "寵物監視器",
+      "貓咪監視器",
+      "上班看貓"
+    ],
+    "zh-hans": [
+      "宠物摄像头推荐",
+      "宠物监控",
+      "猫咪监控",
+      "上班看猫"
+    ],
+    "en": [
+      "best pet camera for cats",
+      "cat camera",
+      "pet camera"
+    ],
+    "ja": [
+      "ペットカメラ おすすめ",
+      "ペットカメラ 猫",
+      "見守りカメラ 猫"
+    ],
+    "ko": [
+      "펫캠 추천",
+      "고양이 홈캠",
+      "반려동물 카메라"
+    ]
+  },
+  "taiwan-cat-summer-winter": {
+    "zh-hant": [
+      "貓咪中暑",
+      "貓咪降溫",
+      "貓咪保暖",
+      "寒流貓咪"
+    ],
+    "zh-hans": [
+      "猫咪中暑",
+      "猫咪降温",
+      "猫咪保暖",
+      "寒潮猫咪"
+    ],
+    "en": [
+      "cat heatstroke signs",
+      "keep cat cool in summer",
+      "keep cat warm in winter"
+    ],
+    "ja": [
+      "猫 熱中症",
+      "猫 暑さ対策",
+      "猫 寒さ対策"
+    ],
+    "ko": [
+      "고양이 열사병",
+      "고양이 더위",
+      "고양이 겨울 보온"
+    ]
   }
 }
