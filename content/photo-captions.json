@@ -1,25 +1,140 @@
 {
- "auto-litter-box-1": {"zh-hant": "剛換好的乾淨貓砂。", "en": "Freshly changed, clean litter.", "ja": "取り替えたばかりのきれいな猫砂。", "ko": "갓 갈아 준 깨끗한 모래."},
- "cat-days-around-the-world-1": {"zh-hant": "做成貓臉的生日蛋糕。", "en": "A birthday cake shaped like a cat's face.", "ja": "猫の顔の形をした誕生日ケーキ。", "ko": "고양이 얼굴 모양 생일 케이크."},
- "cat-scratcher-guide-1": {"zh-hant": "抓一抓、伸個懶腰，是貓每天的功課。", "en": "Scratching and stretching are part of every cat's day.", "ja": "爪とぎと伸びは、猫の毎日の日課。", "ko": "긁고 기지개 켜기는 고양이의 매일 일과예요."},
- "cat-scratcher-guide-2": {"zh-hant": "趴在沙發上的白貓，沙發角常常是最先被抓的地方。", "en": "A white cat on the sofa. Sofa corners are often the first thing to get scratched.", "ja": "ソファでくつろぐ白猫。ソファの角は真っ先に狙われがち。", "ko": "소파 위의 하얀 고양이. 소파 모서리가 가장 먼저 긁히곤 해요."},
- "cat-water-fountain-2": {"zh-hant": "很多貓特別愛喝流動的水。", "en": "Many cats prefer running water.", "ja": "流れる水が好きな猫は多い。", "ko": "흐르는 물을 좋아하는 고양이가 많아요."},
- "famous-cats-in-history-1": {"zh-hant": "紅墊子上的三花貓。", "en": "A calico on a red cushion.", "ja": "赤いクッションの上の三毛猫。", "ko": "빨간 쿠션 위의 삼색 고양이."},
- "gifts-for-cat-lovers-1": {"zh-hant": "抓到羽毛玩具的貓。", "en": "Got the feather toy!", "ja": "羽のおもちゃを捕まえた猫。", "ko": "깃털 장난감을 잡은 고양이."},
- "gifts-for-cat-lovers-3": {"zh-hant": "倫敦南華克座堂的貓 Hodge 做成的玩偶。", "en": "Plush toys of Hodge, Southwark Cathedral's cat in London.", "ja": "ロンドン・サザーク大聖堂の猫、ホッジのぬいぐるみ。", "ko": "런던 서더크 대성당 고양이 호지 인형."},
- "mixed-breed-cats-1": {"zh-hant": "桑吉巴石頭城街上的三花貓。", "en": "A calico on a street in Stone Town, Zanzibar.", "ja": "ザンジバル・ストーンタウンの路地の三毛猫。", "ko": "잔지바르 스톤타운 거리의 삼색 고양이."},
- "new-cat-checklist-1": {"zh-hant": "待在外出籠裡的貓。", "en": "A cat waiting in its carrier.", "ja": "キャリーの中で待つ猫。", "ko": "이동장 안에서 기다리는 고양이."},
- "new-cat-checklist-2": {"zh-hant": "靠在牆邊的黑白貓。", "en": "A black-and-white cat by a wall.", "ja": "壁ぎわの白黒猫。", "ko": "벽 옆의 턱시도 고양이."},
- "new-cat-checklist-4": {"zh-hant": "坐在落葉上的虎斑貓。", "en": "A tabby sitting among fallen leaves.", "ja": "落ち葉の上に座るキジトラ。", "ko": "낙엽 위에 앉은 고등어 고양이."},
- "night-shift-feeder-1": {"zh-hant": "在門口等著進屋的貓，保加利亞普羅夫迪夫。", "en": "A cat waiting to be let in, Plovdiv, Bulgaria.", "ja": "家に入れてもらうのを待つ猫（ブルガリア・プロヴディフ）。", "ko": "집에 들어가길 기다리는 고양이, 불가리아 플로브디프."},
- "night-shift-feeder-2": {"zh-hant": "正在用自動餵食器吃飯的貓。", "en": "A cat eating from an automatic feeder.", "ja": "自動給餌器でごはんを食べる猫。", "ko": "자동 급식기로 밥을 먹는 고양이."},
- "night-shift-feeder-4": {"zh-hant": "最愛窩著睡覺的貓。", "en": "Curled up and content.", "ja": "まるくなって眠る猫。", "ko": "동그랗게 말고 자는 고양이."},
- "pet-camera-guide-1": {"zh-hant": "曼谷華藍蓬寺裡的貓。", "en": "A cat at Wat Hua Lamphong, Bangkok.", "ja": "バンコク、ワット・フアランポーンの猫。", "ko": "방콕 왓 후아람퐁의 고양이."},
- "pet-camera-guide-2": {"zh-hant": "在長椅上睡午覺的貓，葡萄牙波爾圖科武。", "en": "A cat napping on a bench in Porto Covo, Portugal.", "ja": "ポルトガル・ポルトコーヴォのベンチで昼寝する猫。", "ko": "포르투갈 포르투코부의 벤치에서 낮잠 자는 고양이."},
- "puss-in-boots-story-1": {"zh-hant": "古斯塔夫·多雷為《穿靴子的貓》刻的版畫。", "en": "Gustave Doré's engraving for Puss in Boots.", "ja": "ギュスターヴ・ドレによる『長靴をはいた猫』の版画。", "ko": "귀스타브 도레가 새긴 『장화 신은 고양이』 판화."},
- "renting-with-cats-1": {"zh-hant": "搬家紙箱堆裡的貓。", "en": "A cat among moving boxes.", "ja": "引っ越しの段ボールの中の猫。", "ko": "이삿짐 상자 사이의 고양이."},
- "small-space-cat-tree-1": {"zh-hant": "窗邊是貓最愛的位置。", "en": "The window is a cat's favorite spot.", "ja": "窓辺は猫のお気に入りの場所。", "ko": "창가는 고양이가 가장 좋아하는 자리예요."},
- "small-space-cat-tree-2": {"zh-hant": "貓天生就愛往高處爬。", "en": "Cats are born climbers.", "ja": "猫は生まれつき高いところが好き。", "ko": "고양이는 타고난 등반가예요."},
- "taiwan-cat-summer-winter-1": {"zh-hant": "天氣熱的時候，貓會找涼涼的地板躺。", "en": "On hot days, cats look for a cool floor.", "ja": "暑い日、猫はひんやりした床を探す。", "ko": "더운 날엔 고양이가 시원한 바닥을 찾아요."},
- "taiwan-cat-summer-winter-2": {"zh-hant": "冷的時候，被窩就是貓的天堂。", "en": "When it's cold, a blanket is heaven.", "ja": "寒い日は毛布の中が天国。", "ko": "추운 날엔 이불 속이 천국이에요."}
+ "auto-litter-box-1": {
+  "zh-hant": "剛換好的乾淨貓砂。",
+  "en": "Freshly changed, clean litter.",
+  "ja": "取り替えたばかりのきれいな猫砂。",
+  "ko": "갓 갈아 준 깨끗한 모래."
+ },
+ "cat-days-around-the-world-1": {
+  "zh-hant": "做成貓臉的生日蛋糕。",
+  "en": "A birthday cake shaped like a cat's face.",
+  "ja": "猫の顔の形をした誕生日ケーキ。",
+  "ko": "고양이 얼굴 모양 생일 케이크."
+ },
+ "cat-scratcher-guide-1": {
+  "zh-hant": "抓一抓、伸個懶腰，是貓每天的功課。",
+  "en": "Scratching and stretching are part of every cat's day.",
+  "ja": "爪とぎと伸びは、猫の毎日の日課。",
+  "ko": "긁고 기지개 켜기는 고양이의 매일 일과예요."
+ },
+ "cat-scratcher-guide-2": {
+  "zh-hant": "趴在沙發上的白貓，沙發角常常是最先被抓的地方。",
+  "en": "A white cat on the sofa. Sofa corners are often the first thing to get scratched.",
+  "ja": "ソファでくつろぐ白猫。ソファの角は真っ先に狙われがち。",
+  "ko": "소파 위의 하얀 고양이. 소파 모서리가 가장 먼저 긁히곤 해요."
+ },
+ "cat-water-fountain-2": {
+  "zh-hant": "很多貓特別愛喝流動的水。",
+  "en": "Many cats prefer running water.",
+  "ja": "流れる水が好きな猫は多い。",
+  "ko": "흐르는 물을 좋아하는 고양이가 많아요."
+ },
+ "famous-cats-in-history-1": {
+  "zh-hant": "紅墊子上的三花貓。",
+  "en": "A calico on a red cushion.",
+  "ja": "赤いクッションの上の三毛猫。",
+  "ko": "빨간 쿠션 위의 삼색 고양이."
+ },
+ "gifts-for-cat-lovers-1": {
+  "zh-hant": "抓到羽毛玩具的貓。",
+  "en": "Got the feather toy!",
+  "ja": "羽のおもちゃを捕まえた猫。",
+  "ko": "깃털 장난감을 잡은 고양이."
+ },
+ "gifts-for-cat-lovers-3": {
+  "zh-hant": "倫敦南華克座堂的貓 Hodge 做成的玩偶。",
+  "en": "Plush toys of Hodge, Southwark Cathedral's cat in London.",
+  "ja": "ロンドン・サザーク大聖堂の猫、ホッジのぬいぐるみ。",
+  "ko": "런던 서더크 대성당 고양이 호지 인형."
+ },
+ "mixed-breed-cats-1": {
+  "zh-hant": "桑吉巴石頭城街上的三花貓。",
+  "en": "A calico on a street in Stone Town, Zanzibar.",
+  "ja": "ザンジバル・ストーンタウンの路地の三毛猫。",
+  "ko": "잔지바르 스톤타운 거리의 삼색 고양이."
+ },
+ "new-cat-checklist-1": {
+  "zh-hant": "待在外出籠裡的貓。",
+  "en": "A cat waiting in its carrier.",
+  "ja": "キャリーの中で待つ猫。",
+  "ko": "이동장 안에서 기다리는 고양이."
+ },
+ "new-cat-checklist-2": {
+  "zh-hant": "靠在牆邊的黑白貓。",
+  "en": "A black-and-white cat by a wall.",
+  "ja": "壁ぎわの白黒猫。",
+  "ko": "벽 옆의 턱시도 고양이."
+ },
+ "new-cat-checklist-4": {
+  "zh-hant": "坐在落葉上的虎斑貓。",
+  "en": "A tabby sitting among fallen leaves.",
+  "ja": "落ち葉の上に座るキジトラ。",
+  "ko": "낙엽 위에 앉은 고등어 고양이."
+ },
+ "night-shift-feeder-1": {
+  "zh-hant": "在門口等著進屋的貓，保加利亞普羅夫迪夫。",
+  "en": "A cat waiting to be let in, Plovdiv, Bulgaria.",
+  "ja": "家に入れてもらうのを待つ猫（ブルガリア・プロヴディフ）。",
+  "ko": "집에 들어가길 기다리는 고양이, 불가리아 플로브디프."
+ },
+ "night-shift-feeder-2": {
+  "zh-hant": "正在用自動餵食器吃飯的貓。",
+  "en": "A cat eating from an automatic feeder.",
+  "ja": "自動給餌器でごはんを食べる猫。",
+  "ko": "자동 급식기로 밥을 먹는 고양이."
+ },
+ "night-shift-feeder-4": {
+  "zh-hant": "最愛窩著睡覺的貓。",
+  "en": "Curled up and content.",
+  "ja": "まるくなって眠る猫。",
+  "ko": "동그랗게 말고 자는 고양이."
+ },
+ "pet-camera-guide-1": {
+  "zh-hant": "曼谷華藍蓬寺裡的貓。",
+  "en": "A cat at Wat Hua Lamphong, Bangkok.",
+  "ja": "バンコク、ワット・フアランポーンの猫。",
+  "ko": "방콕 왓 후아람퐁의 고양이."
+ },
+ "pet-camera-guide-2": {
+  "zh-hant": "在長椅上睡午覺的貓，葡萄牙波爾圖科武。",
+  "en": "A cat napping on a bench in Porto Covo, Portugal.",
+  "ja": "ポルトガル・ポルトコーヴォのベンチで昼寝する猫。",
+  "ko": "포르투갈 포르투코부의 벤치에서 낮잠 자는 고양이."
+ },
+ "puss-in-boots-story-1": {
+  "zh-hant": "柏林童話噴泉裡的《穿靴子的貓》石像。",
+  "en": "The Puss in Boots statue at Berlin's Fairy Tale Fountain.",
+  "ja": "ベルリンのメルヒェンブルンネンにある『長靴をはいた猫』の石像。",
+  "ko": "베를린 동화 분수에 있는 『장화 신은 고양이』 석상."
+ },
+ "renting-with-cats-1": {
+  "zh-hant": "搬家紙箱堆裡的貓。",
+  "en": "A cat among moving boxes.",
+  "ja": "引っ越しの段ボールの中の猫。",
+  "ko": "이삿짐 상자 사이의 고양이."
+ },
+ "small-space-cat-tree-1": {
+  "zh-hant": "窗邊是貓最愛的位置。",
+  "en": "The window is a cat's favorite spot.",
+  "ja": "窓辺は猫のお気に入りの場所。",
+  "ko": "창가는 고양이가 가장 좋아하는 자리예요."
+ },
+ "small-space-cat-tree-2": {
+  "zh-hant": "貓天生就愛往高處爬。",
+  "en": "Cats are born climbers.",
+  "ja": "猫は生まれつき高いところが好き。",
+  "ko": "고양이는 타고난 등반가예요."
+ },
+ "taiwan-cat-summer-winter-1": {
+  "zh-hant": "天氣熱的時候，貓會找涼涼的地板躺。",
+  "en": "On hot days, cats look for a cool floor.",
+  "ja": "暑い日、猫はひんやりした床を探す。",
+  "ko": "더운 날엔 고양이가 시원한 바닥을 찾아요."
+ },
+ "taiwan-cat-summer-winter-2": {
+  "zh-hant": "冷的時候，被窩就是貓的天堂。",
+  "en": "When it's cold, a blanket is heaven.",
+  "ja": "寒い日は毛布の中が天国。",
+  "ko": "추운 날엔 이불 속이 천국이에요."
+ }
 }

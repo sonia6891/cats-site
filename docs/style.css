@@ -424,3 +424,75 @@ main section { margin-bottom: 38px; }
 .grid li b { color: var(--denim-3); }
 .photo-cover figcaption { font-size: .74rem; line-height: 1.5; color: var(--ink-2); padding: .5rem 1.1rem .7rem; background: var(--patch); }
 .photo-cover figcaption a { color: inherit; text-decoration: underline; }
+
+/* ===== 12-19 美化：統一照片風格、首頁地圖版面、官網連結 ===== */
+/* 一致的暖色調：所有實拍照片套同一層調色 */
+.card-img img, .photo-cover img, .photo-real img, .topic-ph img, .cat-head > img, .map-card img, .cats a img, .tool img, .cat-icon, .age-cat {
+  filter: saturate(1.08) contrast(1.04) brightness(1.03) sepia(.1);
+}
+/* 文章內照片：白色相框＋縫線，固定 3:2 比例 */
+.photo-real { margin: 1.8rem 0; padding: 10px 10px 4px; background: #fffdf8; border-radius: 22px; box-shadow: 0 10px 26px rgba(24, 54, 106, .14); outline: 2px dashed var(--stitch); outline-offset: -5px; }
+.photo-real img { aspect-ratio: 3 / 2; max-height: none; object-fit: cover; border-radius: 14px; box-shadow: none; background: var(--cream); }
+.photo-real figcaption { padding: .55rem .4rem .5rem; margin: 0; }
+/* 封面：同款相框 */
+.cover.photo-cover { padding: 10px 10px 0; background: #fffdf8; outline-offset: -5px; }
+.cover.photo-cover img { aspect-ratio: 16 / 9; border-radius: 14px; }
+.photo-cover figcaption { background: transparent; padding: .5rem .4rem .7rem; }
+/* 卡片照片圓角一致 */
+.card-img { aspect-ratio: 16 / 10; }
+.card.big .card-img { aspect-ratio: auto; }
+
+/* 頂部官網連結 */
+.studio { display: inline-flex; align-items: center; gap: 7px; margin-right: 10px; padding: 4px 12px 4px 5px; border-radius: 999px; text-decoration: none; color: #fff8e6; font-size: .86rem; font-weight: 800; white-space: nowrap; background: rgba(10, 26, 60, .35); box-shadow: inset 0 0 0 1.5px rgba(245, 184, 46, .65); transition: background .2s, transform .2s; }
+.studio img { width: 26px; height: 26px; border-radius: 50%; }
+.studio i { font-style: normal; color: var(--stitch); }
+.studio:hover { background: rgba(245, 184, 46, .25); transform: translateY(-1px); }
+
+/* 首頁上方：精簡標題帶 */
+.intro { position: relative; display: grid; grid-template-columns: 1fr minmax(0, 460px); grid-template-areas: "text search" "text chips"; gap: 10px 28px; align-items: center; padding: 26px 32px; margin-bottom: 26px; border-radius: var(--radius); color: #fff; overflow: hidden;
+  background: var(--denim-tex), radial-gradient(420px 220px at 12% 10%, rgba(255, 200, 120, .32), transparent 70%), linear-gradient(135deg, var(--denim) 0, var(--denim-3) 100%); box-shadow: var(--shadow); }
+.intro::after { content: ""; position: absolute; inset: 9px; border: 2.5px dashed var(--stitch); border-radius: 20px; pointer-events: none; }
+.intro-text { grid-area: text; position: relative; z-index: 1; }
+.intro .script { margin: 0 0 4px; font-family: "Dancing Script", cursive; font-size: 1.6rem; color: #ffd88a; line-height: 1; }
+.intro h1 { margin: 0 0 6px; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.15; font-weight: 900; }
+.intro .tag { margin: 0; color: #e3ebff; font-size: .98rem; line-height: 1.6; }
+.intro .search { grid-area: search; position: relative; z-index: 1; }
+.intro .chips { grid-area: chips; }
+
+/* 首頁地圖 */
+.home-map { margin-bottom: 30px; }
+.home-map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.home-map-head .sec-title { margin: 0; }
+.home-map .map-tabs { margin: 0; }
+.home-map .map-wrap { margin-bottom: 12px; }
+.map-more { text-align: center; margin: 0; }
+
+/* 分類小卡 */
+.topics { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.topic { aspect-ratio: auto; background: #fffdf8; padding: 8px 8px 10px; border-radius: 20px; outline: 2px dashed var(--stitch); outline-offset: -5px; }
+.topic-ph { display: block; aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden; }
+.topic-ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; display: block; }
+.topic:hover .topic-ph img { transform: scale(1.06); }
+.topic-label { position: static; display: block; padding: 10px 6px 2px; background: none; outline: none; border-radius: 0; }
+.topic-label b { display: block; font-size: 1rem; }
+.topic-label small { font-size: .76rem; margin-top: 2px; }
+
+/* 分類頁大照片 */
+.cat-head > img { box-shadow: 0 8px 20px rgba(24, 54, 106, .18); outline: 2px dashed var(--stitch); outline-offset: -6px; }
+
+/* 地圖標記：《喵的，又要上班了》爪印時鐘 */
+.pin .ring { fill: #fffdf8; stroke: var(--stitch); stroke-width: 1.2; }
+.pin.story .ring { stroke: var(--peach); }
+.pin.on .ring { fill: #ffe3a3; }
+
+@media (max-width: 1100px) { .topics { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .studio { order: 2; padding: 3px 10px 3px 4px; font-size: .8rem; margin-right: 0; }
+  .studio img { width: 22px; height: 22px; }
+  .intro { grid-template-columns: 1fr; grid-template-areas: "text" "search" "chips"; padding: 22px 20px; }
+  .topics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .topic-label small { display: none; }
+  .home-map-head { flex-direction: column; align-items: flex-start; }
+  .cover.photo-cover, .photo-real { padding: 7px 7px 2px; }
+}
+@media (max-width: 480px) { .studio span { display: none; } .studio { padding: 3px 8px 3px 3px; } }
