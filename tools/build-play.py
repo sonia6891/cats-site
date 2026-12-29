@@ -122,7 +122,7 @@ for l in LANGS:
 <div class="eatq"><input type="search" id="q" placeholder="{esc(T['ph'])}" aria-label="{esc(T['h1'])}" autocomplete="off" enterkeyhint="search"><div class="ec" id="ec">{''.join(f'<button type="button" data-c="{k}" aria-pressed="{"true" if not k else "false"}">{esc(v)}</button>' for k, v in T['cats'].items())}</div></div>
 <div class="top6"><b>{esc(T['top'])}</b>{''.join(f'<a href="#{r[0]}">{r[1]} {esc(re.split("[、・,（(]", col(r, 4 + i * 2, l))[0].strip())}</a>' for r in EA.ROWS if r[0] in ('lily', 'onion', 'painkiller', 'chocolate', 'string', 'fleadog'))}</div><ul class="eat">{''.join(item(r) for r in EA.ROWS)}</ul><p class="noi" id="no" hidden role="status">{esc(T['none'])}</p>
 <section class="sos"><h2>{esc(T['sos'])}</h2><ol>{''.join(f'<li>{esc(x)}</li>' for x in T['sost'])}</ol></section>
-{two(up, l, T['l'], T['a'])}<div class="acts"><button class="btn go" id="sh">{esc(U.get('share') or P.T[l]['send'])}</button></div>
+{two(up, l, T['l'], T['a'])}<div class="acts"><button class="btn go" id="sh">{esc(T['send'])}</button></div>
 <section class="why"><h2>{esc(T['how'])}</h2>{''.join(f'<p>{esc(x)}</p>' for x in T['hows'])}<p class="mt">{esc(T['src'])}: {', '.join(f'<a target="_blank" rel="noopener" href="{h}">{esc(n)}</a>' for n, h in EA.SRC)}. {esc(T['chk'])}</p></section>
 {app(l, up)}<h2>{esc(U['more'])}</h2>{games(l, up, 'can-cats-eat/')}'''
     made.append(page(ROOT, 'can-cats-eat/', T['title'], T['desc'], main, l, every('can-cats-eat/'), APP(T, l, 'WebApplication', 'UtilitiesApplication'), og=ogp(f'can-cats-eat-{l}'), typ='website', active=act, play=True, wide=' class="g"', scripts=data({'h1': T['h1'], 'copied': P.T[l]['copied']}) + js(up, 'eat')))
@@ -130,7 +130,7 @@ for l in LANGS:
     main = f'''<h1 id="h1">{esc(T['h1'])}</h1><p class="lead">{esc(T['lead'])}</p><p class="friend" id="vt" hidden>{esc(T['vote'])}</p>
 <div class="nmc"><div class="tagn" id="tg" role="status"></div><p class="why2" id="wy" role="status"></p><div class="cats2" id="ct2"><img src="{up}games/liya.webp" alt="{esc(P.T[l]['liya'])}" width="532" height="662"><img src="{up}games/alisa.webp" alt="{esc(P.T[l]['alisa'])}" width="426" height="662"></div></div>
 <div class="acts tri"><button class="btn go" id="dr">{esc(T['go'])}</button><button class="btn" id="cl">{esc(T['call'])}</button><button class="btn" id="kp">{esc(T['keep'])}</button></div>
-<div class="chips" id="gp"><button type="button" data-g="all" aria-pressed="true">{esc(U.get('all') or T['alln'])}</button>{''.join(f'<button type="button" data-g="{g[0]}" aria-pressed="false">{esc(g[1])}</button>' for g in T['L'])}</div>
+<div class="chips" id="gp"><button type="button" data-g="all" aria-pressed="true">{esc(T['alln'])}</button>{''.join(f'<button type="button" data-g="{g[0]}" aria-pressed="false">{esc(g[1])}</button>' for g in T['L'])}</div>
 <section class="box2" id="fb" hidden><h2>{esc(T['kept'])}</h2><p>{esc(T['keptp'])}</p><ul class="fav" id="fv"></ul><div class="acts"><button class="btn go" id="sd">{esc(T['send'])}</button></div></section>
 {two(up, l, T['l'], T['a'])}
 <section class="why"><h2>{esc(T['alln'])}</h2><p>{esc(T['allp'])}</p>{''.join(f'<h3 id="{g[0]}">{esc(g[1])}</h3><p>{esc(g[2])}</p><div class="nl">{"".join(f"<button type=button>{esc(n)}</button>" for n in dict.fromkeys(g[3]))}</div>' for g in T['L'])}</section>
