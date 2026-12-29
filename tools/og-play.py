@@ -13,7 +13,7 @@ for l in LANGS:
     T=P.T[l]; jobs.append((f'passport-{l}',html(l,T['pass_'],T['h1'],{'zh':'八個問題，阿麗莎幫你蓋章','zh-hans':'八个问题，阿丽莎帮你盖章','en':'Eight questions. One stamp.','ja':'8つの質問で、スタンプひとつ','ko':'질문 여덟 개, 도장 하나'}[l],'img/sukjong.webp','#ffd45e',T['granted'])))
     for k,v in P.CATS.items(): r=T['r'][k]; jobs.append((f'{k}-{l}',html(l,T['pass_']+'・'+r[0],r[1],r[2],f'img/{v[0]}.webp',st=T['granted'])))
     a=GM.PET[l]; jobs.append((f'pet-{l}',html(l,P.T[l]['alisa'],a['h1'],a['rank'][3][1]+'？' if l[:2]=='zh' else a['try_'],'games/alisa.webp','#f7c9b8')))
-    a=GM.AGE[l]; jobs.append((f'cat-age-{l}',html(l,re.split('[:：]',a['title'])[0],a['h1'],a['lead'],'img/tl_sleeve.webp','#8cc5cb')))
+    a=GM.AGE[l]; jobs.append((f'cat-age-{l}',html(l,re.split('[:：]',a['title'])[0],a['h1'],a['lead'],'img/la_age0.webp','#8cc5cb')))
 for l in('en','ja','ko'):
     d=f'/home/claude/cats-site/content/world/{l}'
     for f in os.listdir(d):

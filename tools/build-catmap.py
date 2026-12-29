@@ -30,8 +30,8 @@ for m in re.finditer(r"^\['([\w-]+)',.*?'([\w-]+)','([\w-]+)'\],?$", data, re.M)
     if m.group(3) in META: ART.setdefault(m.group(3), m.group(2)); ONMAP.add(m.group(3))
 for b in BREEDS:
     if b[6]: ART.setdefault(b[6], b[7])
-ART.update({'ragdoll-cat': 'boat', 'cat-litter-types': 'tl_vote', 'cat-days-around-the-world': 'hero', 'night-shift-feeder': 'catcafe', 'renting-with-cats': 'taiwan', 'new-cat-checklist': 'tl_longbox', 'japan-cat-spots': 'gotokuji',
-            'cat-care-when-traveling': 'tl_door', 'maneki-neko-legend': 'asakusa', 'mixed-breed-cats': 'br_street', 'cat-scratcher-guide': 'tl_stretch'})
+ART.update({'ragdoll-cat': 'boat', 'cat-litter-types': 'la_litter', 'cat-days-around-the-world': 'hero', 'night-shift-feeder': 'catcafe', 'renting-with-cats': 'taiwan', 'new-cat-checklist': 'la_box', 'british-shorthair': 'la_british', 'mixed-breed-cats': 'la_street', 'japan-cat-spots': 'gotokuji',
+            'cat-care-when-traveling': 'la_trip', 'maneki-neko-legend': 'asakusa', 'mixed-breed-cats': 'la_street', 'cat-scratcher-guide': 'la_scratch'})
 art = lambda k: ART[k] if has(ART.get(k)) else 'pair'
 esc = lambda s: html.escape(s, quote=True)
 
@@ -79,7 +79,7 @@ def scripts(s, up, l='zh'):   # 文章裡有 data-w 的才載入小互動
     return '<script type="application/json" id="t">' + json.dumps(hans(t) if l == 'zh-hans' else t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>' + ''.join(f'<script src="{up}games/{x}.js?v={shell.V}" defer></script>' for x in ('play', 'w'))
 def also(up):   # 文章底下的遊戲入口
     im = lambda n: f'<img src="{up}{n}" alt="" loading="lazy">'
-    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/hero.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/tl_burger.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/tl_piano.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('passport/', 'img/sukjong.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？')]) + '</ul>'
+    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/hero.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/italy.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/la_choir.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('passport/', 'img/sukjong.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？')]) + '</ul>'
 def alts(k): return {'zh': f'{k}/', **({'zh-hans': f'{k}/'} if k in OPEN else {}), **{l: f'{k}/' for l in ('en', 'ja', 'ko') if os.path.exists(f'{WORLD}/{l}/{k}.html')}}
 def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='article', up='../', active='', play=False, alts=None, scripts=''):
     shell.page(ROOT, path, title, desc, main, 'zh', alts, ld, robots, og, typ, active, play, scripts)
@@ -106,7 +106,7 @@ for k, (title, cat, desc, mins) in META.items():
 <h1>{h1(title)}</h1>
 <p class="lead">{esc(desc)}</p>
 <p class="mt">{mins} 分鐘讀完{f'・{int(OPEN[k][:4])} 年 {int(OPEN[k][5:7])} 月 {int(OPEN[k][8:])} 日查證更新' if ok else ''}</p>
-<div class="hero"><img src="../img/{i}.webp?v=2" alt="{esc('插畫：莉亞和阿麗莎' if not i.startswith('br_') else '插畫：' + title.split('個性')[0])}" width="{W}" height="{H}" fetchpriority="high">{mapb}</div>
+<div class="hero"><img src="../img/{i}.webp?v=2" alt="{esc('插畫：莉亞和阿麗莎' if not i.startswith(('br_', 'la_')) else '插畫：' + re.split('[：？]|個性', title)[0])}" width="{W}" height="{H}" fetchpriority="high">{mapb}</div>
 {tocs}
 <article>
 {s}
