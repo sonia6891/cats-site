@@ -7,7 +7,7 @@
 - 文章：content/articles/*.md（開頭 --- 設定區：title、description、category、date、draft）
 - 固定頁面：content/pages/（about、privacy、disclosure）
 - 網站設定：site.json（名稱、分類、網址 url、noindex）
-- 現在的用途：文章底稿和翻譯，加上 `tools/build-catmap.py`（把文章做成 pocketjoystudio.com/catmap/ 底下一篇一頁）。舊站的建置（`npm run build`）不要再用。
+- 現在的用途：文章底稿和翻譯，加上 `tools/build-catmap.py`（把文章做成 pocketjoystudio.com/catmap/ 底下一篇一頁）。舊站的建置（`npm run build`）不要再用。 寄過的明信片網頁版放在 `content/letters/<期>.html`。
 - 預覽：node scripts/preview.mjs → preview/index.html
 
 上線前要做：
