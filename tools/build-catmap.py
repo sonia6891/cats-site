@@ -7,7 +7,7 @@ from datetime import date
 ROOT = sys.argv[1].rstrip('/'); C = ROOT + '/catmap'; URL = 'https://pocketjoystudio.com/catmap/'; TODAY = date.today().isoformat()
 OPEN = {k: '2026-12-30' for k in ['houtong-cat-village', 'japan-cat-spots', 'tashirojima-cat-island', 'cat-days-around-the-world', 'cat-litter-types',
         'night-shift-feeder', 'renting-with-cats', 'new-cat-checklist', 'ragdoll-cat', 'british-shorthair']}
-V = '20261230'
+V = '2026123002'
 A = json.load(open(C + '/articles.json', encoding='utf-8'))
 ms = open(C + '/articles-meta.js', encoding='utf-8').read(); D = json.JSONDecoder()
 META = D.raw_decode(ms[ms.index('ART_META=') + 9:])[0]; SPOTS = D.raw_decode(ms[ms.index('SPOTS=') + 6:])[0]
