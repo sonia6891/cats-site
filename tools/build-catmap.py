@@ -30,13 +30,15 @@ for m in re.finditer(r"^\['([\w-]+)',.*?'([\w-]+)','([\w-]+)'\],?$", data, re.M)
     if m.group(3) in META: ART.setdefault(m.group(3), m.group(2)); ONMAP.add(m.group(3))
 for b in BREEDS:
     if b[6]: ART.setdefault(b[6], b[7])
-ART.update({'ragdoll-cat': 'liya', 'cat-litter-types': 'liya', 'cat-days-around-the-world': 'hero', 'night-shift-feeder': 'catcafe', 'renting-with-cats': 'taiwan', 'new-cat-checklist': 'boat', 'japan-cat-spots': 'gotokuji',
+ART.update({'ragdoll-cat': 'boat', 'cat-litter-types': 'tl_vote', 'cat-days-around-the-world': 'hero', 'night-shift-feeder': 'catcafe', 'renting-with-cats': 'taiwan', 'new-cat-checklist': 'tl_longbox', 'japan-cat-spots': 'gotokuji',
             'cat-care-when-traveling': 'tl_door', 'maneki-neko-legend': 'asakusa', 'mixed-breed-cats': 'br_street', 'cat-scratcher-guide': 'tl_stretch'})
 art = lambda k: ART[k] if has(ART.get(k)) else 'pair'
 esc = lambda s: html.escape(s, quote=True)
 
 def h1(t):
-    a, m, b = t.partition('：'); return esc(a) + (f'<span class="vh">：</span><small>{esc(b)}</small>' if b else '')
+    m = re.match(r'(.+?)(：|？)(.+)', t)
+    if not m: return esc(t)
+    return esc(m[1]) + ('？' if m[2] == '？' else '<span class="vh">：</span>') + f'<small>{esc(m[3])}</small>'
 
 def size(n):
     from PIL import Image
