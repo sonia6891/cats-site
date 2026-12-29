@@ -7,7 +7,7 @@
 - 文章：content/articles/*.md（開頭 --- 設定區：title、description、category、date、draft）
 - 固定頁面：content/pages/（about、privacy、disclosure）
 - 網站設定：site.json（名稱、分類、網址 url、noindex）
-- 建置：npm install --no-bin-links，然後 npm run build，輸出在 docs/（GitHub Pages 直接讀這個資料夾，改完文章要重新 build 再上傳）
+- 現在的用途：文章底稿和翻譯，加上 `tools/build-catmap.py`（把文章做成 pocketjoystudio.com/catmap/ 底下一篇一頁）。舊站的建置（`npm run build`）不要再用。
 - 預覽：node scripts/preview.mjs → preview/index.html
 
 上線前要做：
