@@ -1,3 +1,7 @@
+> **2026-12-30 舊站已下架。** 新的貓咪網站是 https://pocketjoystudio.com/catmap/（在 pocketjoystudio-site）。
+> `docs/` 現在只有一頁，把舊網址帶到新地圖。**不要再執行 `npm run build` 後上傳，那會把舊站放回去。**
+> 文章和各語言翻譯都還在 `content/`；下架前的完整版本在分支 `backup/full-site-20261230`。
+
 # 這群喵在幹嘛? 推薦網站
 
 - 文章：content/articles/*.md（開頭 --- 設定區：title、description、category、date、draft）
