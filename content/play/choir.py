@@ -18,7 +18,7 @@ T = {
   mine='Write your own', minep='Press Record, then tap the cats above. Up to 80 notes.', rec='Record', stop='Stop', recing='Recording. Go tap a cat!', got='Got it: {n} meows.', nothing='No meows yet.', hear='Play it back', sendt='Send it to a friend', tunetx='I made eight cats sing this:', friendt='A friend sent you a tune. Press Play it back.', copied='Copied',
   how='Where do the meows come from?', hows=['No recordings, and no real cat was woken up for this. Your phone works out every meow on the spot: a voice first, then a mouth that opens from “mee” to “ow”.', 'Bigger cats have lower voices, so Alisa gets the bottom note and the smallest one gets the top.', 'All six tunes are in the public domain. Feel free to use them in your videos and stories.'], quiet='No sound? Check the mute switch on the side of your phone.'),
 'ja': dict(title='猫の合唱団：8匹が歌う、にゃーにゃーバースデーカード', desc='猫を押しているあいだ、その猫が1音を歌います。ハッピーバースデーやきらきら星を合唱させたり、自分の曲をつくって友だちに送ったり。無料、ダウンロードなし。',
-  h1='猫の合唱団', lead='押しているあいだ歌います。はなすと止まります。', hint='指をすべらせると、なが〜い「にゃー」になります。キーボードはAからK。', alisa='アリサ、いちばん低い音', liya='リヤ', cat='{n}番目の猫',
+  h1='猫の合唱団', lead='押しているあいだ歌います。はなすと止まります。', hint='指をすべらせると、なが〜い「にゃー」になります。キーボードはAからK。', alisa='アリサ、いちばん低い音', liya='リア', cat='{n}番目の猫',
   songs={'hbd': 'ハッピーバースデー', 'auld': '蛍の光', 'twinkle': 'きらきら星', 'jingle': 'ジングルベル', 'ode': '歓喜の歌', 'jasmine': '茉莉花（中国民謡）'}, pick='曲を選ぶと、勝手に歌います',
   l='わたし、うしろの列！高い声担当！', a='最後の一音だけ。',
   ch='にゃーカードを送る', cp='名前を書いて送るだけ。友だちがリンクを開くと、8匹が歌ってくれます。', to='{x}へ', you='あなた', ct='だれに', cf='あなたの名前（なくてもOK）', cm='ひとこと（なくてもOK）', cs='どの曲？', send='カードを送る', view='先に見てみる', need='名前を書いてね', fr='{x}より', open='ひらいて歌ってもらう', replay='もう一回聞く', mk='わたしも送る', close='とじる',

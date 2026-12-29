@@ -24,5 +24,5 @@
 - `eat_data.txt` 是健康資訊，改之前先查獸醫來源（來源在 `eat.py` 的 `SRC`）。
 - 其他遊戲文字在 `content/play/`：`passport.py` 貓咪護照、`games.py` 摸貓挑戰和貓齡換算、`widgets.py` 文章裡的小互動。
 - 重做網頁：`python3 tools/build-catmap.py ../pocketjoystudio-site && python3 tools/build-play.py ../pocketjoystudio-site`（順序不能反；要 `pip install opencc-python-reimplemented pillow`）。改了程式或樣式，把 `tools/shell.py` 的 `V` 往上加。
-- 同畫風的其他貓：`tools/paint/`。`cats.py` 用莉亞、阿麗莎的原畫換毛色、花紋、眼睛，`scenes.py` 拼場景和道具（圖檔開頭是 `la_`），`liya.py` 是補好臉頰的莉亞。不要改莉亞和阿麗莎的長相。
+- 同畫風的其他貓：`tools/paint/`。`cats.py` 用莉亞、阿麗莎的原畫換毛色、花紋、眼睛，`scenes.py` 拼場景和道具（圖檔開頭是 `la_`），`liya.py` 是補好臉頰的莉亞。不要改莉亞和阿麗莎的長相。`restyle.py` 把故事貓（`tl_`）和品種貓（`br_`）換成同一套眼睛、腮紅和紙的顆粒。日文名字一律寫「リア」「アリサ」。
 - 分享圖：`tools/og-articles.py`、`tools/og-play.py`，標題改了才要重做。

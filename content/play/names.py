@@ -33,7 +33,7 @@ T = {
   tipsh='Three small tips', tips=[('Keep it short', 'Two syllables carry best. You’ll see why at 3 a.m.'), ('Don’t pick one that sounds like a family member', 'Otherwise you call, and neither of them comes.'), ('Test it for three days', 'If you can shout it out of the window without shame, it’s a keeper.')], jp='In Japan, the most popular name for newly insured kittens in the year to March 2026 was Mugi (“barley” or “wheat”), followed by Latte, Luna, Kinako and Leo, according to the pet insurer Daiichi ipet.', src='Source'),
 'ja': dict(title='猫の名前ジェネレーター：{n}個の名前から、ふり向くひとつを', desc='おいしそうな名前、お金持ちそうな名前、同僚みたいな名前。茶トラ・黒猫・三毛猫用もあります。引いて、呼んでみて、家族に投票してもらおう。',
   h1='猫の名前ジェネレーター', lead='名前をつけるのはあなた。ふり向くかどうかは猫が決めます。', go='ひとつ引く', call='呼んでみる', keep='候補へ', kept='候補リスト', keptp='名前をタップすると外れます。', send='家族に投票してもらう', sendt='うちの猫の名前、どれがいい？', copied='コピーしました', vote='名前選びを手伝ってほしいそうです。好きなものを選んで送り返してね。', alln='ぜんぶの名前', allp='引くより見たい人はこちら。タップすると名札に入ります。',
-  react=['ふり向いた！これだ！', '片耳が動いた。脈あり。', 'こっちを見て、また寝た。', '聞こえないふりをしている。', '部屋を出ていった。つぎ。', 'しっぽで床を一回。「考え直して」の意味。'], l='リヤって呼んで！あ、わたしの名前だった。', a='なんでもいい。どうせ行かないから。',
+  react=['ふり向いた！これだ！', '片耳が動いた。脈あり。', 'こっちを見て、また寝た。', '聞こえないふりをしている。', '部屋を出ていった。つぎ。', 'しっぽで床を一回。「考え直して」の意味。'], l='リアって呼んで！あ、わたしの名前だった。', a='なんでもいい。どうせ行かないから。',
   L=[('food', 'おいしそう', 'おなかがすいているときにつけると、一生その名前。', S('むぎ きなこ もち だいふく あんこ ごま しらたま わらび おはぎ ずんだ みたらし くるみ おこげ つくね だんご あずき まめ おもち きんつば かりん')),
      ('rich', 'ご利益がありそう', '呼んでいるうちに、来るかもしれない。', S('こばん ふく だいきち たから えびす ことぶき ちとせ まつ こがね つる みのり めでたい はちまん さち ごえん くら')),
      ('work', '同僚みたい', 'オンライン会議中に呼ぶと、空気が変わります。', S('田中さん 部長 課長 社長 先輩 佐藤くん 店長 大家さん 先生 鈴木 係長 マネージャー 新人 監督 駅長 山田')),
