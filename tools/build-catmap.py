@@ -91,8 +91,8 @@ def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='
 '''
     d = f'{C}/{path}'; os.makedirs(d, exist_ok=True); open(d + 'index.html', 'w', encoding='utf-8').write(out)
 
-def signup(up, frm):
-    return f'''<section class="post" aria-labelledby="lt"><div class="pt"><h2 id="lt">每週一張貓咪明信片</h2><p>莉亞寫信，阿麗莎蓋章。一個有貓的地方、一個貓故事，一週最多一封。</p>
+def signup(up, frm, h='每週一張貓咪明信片'):
+    return f'''<section class="post" aria-labelledby="lt"><div class="pt"><h2 id="lt">{h}</h2><p>莉亞寫信，阿麗莎蓋章。一個有貓的地方、一個貓故事，一週最多一封。</p>
 <form class="sub" data-from="{frm}" novalidate><label for="em">寄到哪個信箱</label><div><input id="em" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required><button>寄給我</button></div><input name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true"><p class="says" role="status">隨時可以取消。<a href="{up}privacy/">信箱怎麼用</a></p></form></div><div class="stamp"><img src="{up}img/pair.webp?v=2" alt="" width="120" height="83" loading="lazy"><span>貓咪郵局</span></div></section>'''
 
 def card(k, up):
@@ -125,7 +125,7 @@ for k, (title, cat, desc, mins) in META.items():
 
 groups = f'<h2>剛查證更新</h2><ul class="list">{"".join(card(k, "../") for k in OPEN)}</ul>' + ''.join(f'<h2 id="{c}">{n}</h2><ul class="names">{"".join(f"""<li><a href="../{k}/">{esc(META[k][0])}</a></li>""" for k in META if META[k][1] == c)}</ul>' for c, n in CAT.items())
 page('articles/', '貓咪文章總覽：景點、品種、養貓日常和貓故事｜莉亞和阿麗莎的世界地圖', f'{len(META)} 篇貓咪文章：猴硐、日本貓島、貓砂怎麼選、租屋養貓、布偶和英短，還有世界各地的貓故事。', f'<h1>貓咪文章</h1><p class="lead">想出門看貓、想養貓、想聽故事，都在這裡。</p>{groups}{signup("../", "articles")}', typ='website', active='articles')
-page('letter/', '每週一張貓咪明信片｜莉亞和阿麗莎的世界地圖', '一週最多一封信：一個有貓的地方、一個貓故事、一張莉亞和阿麗莎的插畫。', f'<h1 id="h">每週一張貓咪明信片</h1><p class="lead" id="ld">每封信有三樣東西：一個有貓的地方、一個你可能沒聽過的貓故事，還有一張莉亞和阿麗莎的插畫。</p><div id="ask">{signup("../", "letter")}</div><div id="act" hidden><button class="btn go big"></button><p class="says" role="status"></p></div>', typ='website', active='letter')
+page('letter/', '每週一張貓咪明信片｜莉亞和阿麗莎的世界地圖', '一週最多一封信：一個有貓的地方、一個貓故事、一張莉亞和阿麗莎的插畫。', f'<h1 id="h">每週一張貓咪明信片</h1><p class="lead" id="ld">每封信有三樣東西：一個有貓的地方、一個你可能沒聽過的貓故事，還有一張莉亞和阿麗莎的插畫。</p><div id="ask">{signup("../", "letter", "貼好郵票了，就差地址")}</div><div id="act" hidden><button class="btn go big"></button><p class="says" role="status"></p></div>', typ='website', active='letter')
 priv = '''<h1>隱私權</h1><p class="lead">適用於貓咪世界地圖和這裡的文章、測驗、明信片。2026 年 12 月 30 日更新。</p><article>
 <h2>你只是來逛</h2><p>我們只數次數：哪一天、哪一頁、從哪個網站點過來。沒有 cookie，不記你的 IP，也不知道你是誰。</p>
 <h2>收藏和旅行護照</h2><p>只存在你自己的瀏覽器裡，我們看不到。在地圖左邊按「清除收藏和紀錄」就會刪掉。</p>
