@@ -8,13 +8,20 @@ ROOT = sys.argv[1].rstrip('/'); C = ROOT + '/catmap'; URL = 'https://pocketjoyst
 OPEN = {k: '2026-12-30' for k in ['houtong-cat-village', 'japan-cat-spots', 'tashirojima-cat-island', 'cat-days-around-the-world', 'cat-litter-types',
         'night-shift-feeder', 'renting-with-cats', 'new-cat-checklist', 'ragdoll-cat', 'british-shorthair',
         'cat-care-when-traveling', 'maneki-neko-legend', 'mixed-breed-cats', 'cat-scratcher-guide']}
-V = '2026123004'
 LET = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'letters')   # 寄過的明信片網頁版：1.html、2.html…，第一行註解是「地點|標題|文章代號」
 A = json.load(open(C + '/articles.json', encoding='utf-8'))
 ms = open(C + '/articles-meta.js', encoding='utf-8').read(); D = json.JSONDecoder()
 META = D.raw_decode(ms[ms.index('ART_META=') + 9:])[0]; SPOTS = D.raw_decode(ms[ms.index('SPOTS=') + 6:])[0]
 w = open(C + '/world.js', encoding='utf-8').read(); BREEDS = D.raw_decode(w[w.index('BREEDS=') + 7:])[0]
 data = open(C + '/data.js', encoding='utf-8').read()
+# 重寫過的文章在 content/zh/<文章>.html：第一行「標題|說明|分類|分鐘」，L> 是莉亞說話、A> 是阿麗莎說話。先編進 articles.json 和 articles-meta.js，地圖也會一起更新
+ZH = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'zh')
+def bubble(m): a = m.group(1) == 'A'; return f'<div class="sy{" a" if a else ""}"><img src="games/{"alisa" if a else "liya"}-s.webp" alt="{"阿麗莎" if a else "莉亞"}" width="58" height="58" loading="lazy"><p>{m.group(2)}</p></div>'
+for f in sorted(os.listdir(ZH)):
+    t = open(f'{ZH}/{f}', encoding='utf-8').read(); m = re.match(r'<!--\s*(.*?)\|(.*?)\|(\w+)\|(\d+)\s*-->\n', t); k = f[:-5]
+    A[k] = re.sub(r'^([LA])> (.*)$', bubble, t[m.end():].strip(), flags=re.M); META[k] = [m.group(1), m.group(3), m.group(2), int(m.group(4))]
+json.dump(A, open(C + '/articles.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+_i = ms.index('ART_META=') + 9; _n = D.raw_decode(ms[_i:])[1]; open(C + '/articles-meta.js', 'w', encoding='utf-8').write(ms[:_i] + json.dumps(META, ensure_ascii=False, separators=(',', ':')) + ms[_i + _n:])
 CAT = {'places': '貓咪景點', 'supplies': '養貓好物', 'life': '養貓日常', 'breeds': '貓咪品種', 'stories': '故事與傳說'}
 has = lambda n: n and os.path.exists(f'{C}/img/{n}.webp')
 ART, ONMAP = {}, set()
@@ -38,7 +45,8 @@ def size(n):
 def body(k):
     s = A[k]
     s = re.sub(r'<(/?)h4>', r'<\1h3>', s.replace('<h3>', '<h2>').replace('</h3>', '</h2>')) if '<h3>' in s else s
-    s = re.sub(r'<a href="#" data-art="([\w-]+)">', r'<a href="../\1/">', s).replace('src="img/', 'src="../img/')
+    s = re.sub(r'<a href="#" data-art="([\w-]+)">', r'<a href="../\1/">', s).replace('src="img/', 'src="../img/').replace('src="games/', 'src="../games/')
+    s = re.sub(r'href="(pet|cat-age|passport)/"', r'href="../\1/"', s)
     s = re.sub(r'<div><div></div>', '<div>', s)
     s = re.sub(r'<div>\s*(?=<div><h3>)', '<div class="cmp">', s)
     s = re.sub(r'<ul>\s*(?=<li><b>[^<]*</b><span>)', '<ul class="cards">', s)
@@ -55,44 +63,24 @@ def body(k):
     s = re.sub(r'\n{2,}', '\n', s)
     return s, [t for t in toc if not re.match(r'Q\d', t[1]) and t[1] != '資料來源']
 
-def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='article', up='../', active=''):
-    nav = ''.join(f'<a href="{up}{h}"{" aria-current=page" if a == active else ""}>{t}</a>' for a, h, t in [('map', '', '打開地圖'), ('articles', 'articles/', '文章'), ('letter', 'letter/', '貓咪明信片')])
-    out = f'''<!DOCTYPE html>
-<html lang="zh-Hant-TW">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
-{f'<meta name="robots" content="{robots}">' if robots else '<meta name="robots" content="max-image-preview:large">'}
-<link rel="canonical" href="{URL}{path}">
-<link rel="icon" href="{up}../assets/img/favicon.png">
-<meta property="og:type" content="{typ}">
-<meta property="og:site_name" content="莉亞和阿麗莎的世界地圖">
-<meta property="og:title" content="{esc(title.split('｜')[0])}">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{og}">
-<meta property="og:url" content="{URL}{path}">
-<meta property="og:locale" content="zh_TW">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fff3dc">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}p.css?v={V}">
-{chr(10).join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace('<', chr(92) + 'u003c') + '</script>' for x in ld)}
-</head>
-<body>
-<a class="skip" href="#main">跳到內文</a>
-<header class="top"><a class="logo" href="{up}"><img src="{up}img/pair.webp?v=2" alt="" width="58" height="40"><span>莉亞和阿麗莎的世界地圖</span></a><nav aria-label="主選單">{nav}</nav></header>
-<main id="main">
-{main}
-</main>
-<footer><p><a href="{up}">世界地圖</a><a href="{up}articles/">全部文章</a><a href="{up}letter/">貓咪明信片</a><a href="{up}partner/">合作</a><a href="{up}privacy/">隱私權</a><a href="https://pocketjoystudio.com/">Pocket Joy Studio</a></p><p>© 2026 Pocket Joy Studio</p></footer>
-<script src="{up}p.js?v={V}" defer></script>
-</body>
-</html>
-'''
-    d = f'{C}/{path}'; os.makedirs(d, exist_ok=True); open(d + 'index.html', 'w', encoding='utf-8').write(out)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shell
+from shell import hans, PRE, esc, talk
+json.dump(list(OPEN), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'open.json'), 'w'))
+WORLD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'world')
+import widgets, passport as PP, games as GM
+WID = {**widgets.W, 'zh-hans': hans(widgets.W['zh'])}
+def scripts(s, up, l='zh'):   # 文章裡有 data-w 的才載入小互動
+    ks = re.findall(r'data-w="(\w+)"', s)
+    if not ks: return ''
+    t = {'up': up, 'alisa': PP.T['zh']['alisa'], 'w': {k: WID[l][k] for k in ks}}
+    return '<script type="application/json" id="t">' + json.dumps(hans(t) if l == 'zh-hans' else t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>' + ''.join(f'<script src="{up}games/{x}.js?v={shell.V}" defer></script>' for x in ('play', 'w'))
+def also(up):   # 文章底下的遊戲入口
+    im = lambda n: f'<img src="{up}{n}" alt="" loading="lazy">'
+    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('passport/', 'img/sukjong.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？'), ('pet/', 'games/alisa.webp', '摸阿麗莎挑戰', '你能摸多久不被抓？'), ('cat-age/', 'img/tl_sleeve.webp?v=2', '貓咪年齡換算', '牠換成人，幾歲了？')]) + '</ul>'
+def alts(k): return {'zh': f'{k}/', **({'zh-hans': f'{k}/'} if k in OPEN else {}), **{l: f'{k}/' for l in ('en', 'ja', 'ko') if os.path.exists(f'{WORLD}/{l}/{k}.html')}}
+def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='article', up='../', active='', play=False, alts=None, scripts=''):
+    shell.page(ROOT, path, title, desc, main, 'zh', alts, ld, robots, og, typ, active, play, scripts)
 
 def signup(up, frm, h='每週一張貓咪明信片', see=True):
     return f'''<section class="post" aria-labelledby="lt"><div class="pt"><h2 id="lt">{h}</h2><p>莉亞寫信，阿麗莎蓋章。一個有貓的地方、一個貓故事，一週最多一封。{f' <a href="{up}letter/1/">先看第 1 張</a>' if see else ""}</p>
@@ -124,7 +112,12 @@ for k, (title, cat, desc, mins) in META.items():
 <div class="share"><span>傳給也愛貓的人</span><a class="btn" href="https://social-plugins.line.me/lineit/share?url={u}%3Ffrom%3Dline" target="_blank" rel="noopener" data-e="share">LINE</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u={u}%3Ffrom%3Dfacebook" target="_blank" rel="noopener" data-e="share">Facebook</a><a class="btn" href="https://www.threads.com/intent/post?text={esc(title.split('：')[0])}%20{u}%3Ffrom%3Dthreads" target="_blank" rel="noopener" data-e="share">Threads</a><button class="btn" data-copy="{u}">複製連結</button></div>
 {signup('../', k)}
 <h2 class="rl">接著看</h2><ul class="list">{''.join(card(x, '../') for x in rel)}</ul>'''
-    page(f'{k}/', f'{title}｜莉亞和阿麗莎的世界地圖', desc, main, ld, '' if ok else 'noindex', og)
+    main = main.replace('<h2 class="rl">接著看</h2>', also('../') + '<h2 class="rl">接著看</h2>')
+    page(f'{k}/', f'{title}｜莉亞和阿麗莎的世界地圖', desc, main, ld, '' if ok else 'noindex', og, play=True, alts=alts(k) if ok else None, scripts=scripts(s, '../'))
+    if ok:   # 簡體版：同一篇轉字，連到簡體有的頁，其他連回繁體
+        m2 = re.sub(r'<section class="post".*?</section>', '', main, flags=re.S); keep = set(OPEN) | {'passport', 'pet', 'cat-age', 'play'}
+        m2 = re.sub(r'(href|src)="\.\./([^"]*)"', lambda m: m.group(0) if m.group(1) == 'href' and m.group(2).split('/')[0] in keep else f'{m.group(1)}="../../{m.group(2)}"', m2).replace(u, f'{URL}zh-hans/{k}/')
+        shell.page(ROOT, f'{k}/', hans(f'{title}｜莉亞和阿麗莎的世界地圖'), hans(desc), hans(m2), 'zh-hans', alts(k), [{**ld[0], 'headline': hans(title), 'description': hans(desc), 'inLanguage': 'zh-Hans', 'mainEntityOfPage': f'{URL}zh-hans/{k}/'}], '', og, 'article', 'articles', True, scripts(s, '../../', 'zh-hans'))
 
 groups = f'<h2>剛查證更新</h2><ul class="list">{"".join(card(k, "../") for k in OPEN)}</ul>' + ''.join(f'<h2 id="{c}">{n}</h2><ul class="names">{"".join(f"""<li><a href="../{k}/">{esc(META[k][0])}</a></li>""" for k in META if META[k][1] == c)}</ul>' for c, n in CAT.items())
 page('articles/', '貓咪文章總覽：景點、品種、養貓日常和貓故事｜莉亞和阿麗莎的世界地圖', f'{len(META)} 篇貓咪文章：猴硐、日本貓島、貓砂怎麼選、租屋養貓、布偶和英短，還有世界各地的貓故事。', f'<h1>貓咪文章</h1><p class="lead">想出門看貓、想養貓、想聽故事，都在這裡。</p>{groups}{signup("../", "articles")}', typ='website', active='articles')
@@ -152,7 +145,7 @@ page('partner/', '跟莉亞和阿麗莎合作｜莉亞和阿麗莎的世界地�
 <form class="ask" id="partner" novalidate><label>店名或品牌<input name="name" autocomplete="organization" maxlength="80" required></label><label>你的信箱<input name="email" type="email" autocomplete="email" inputmode="email" maxlength="200" required></label><label>網站或粉專（可以不填）<input name="url" maxlength="200" inputmode="url"></label><label>想怎麼合作<textarea name="text" rows="5" maxlength="1500" required></textarea></label><input name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true"><button class="btn go big">送出</button><p class="says" role="status">我們會回信到你填的信箱。</p></form>''', typ='website', og=URL + 'og.jpg?v=2')
 priv = '''<h1>隱私權</h1><p class="lead">適用於貓咪世界地圖和這裡的文章、測驗、明信片。2026 年 12 月 30 日更新。</p><article>
 <h2>你只是來逛</h2><p>我們只數次數：哪一天、哪一頁、從哪個網站點過來。沒有 cookie，不記你的 IP，也不知道你是誰。</p>
-<h2>收藏和旅行護照</h2><p>只存在你自己的瀏覽器裡，我們看不到。在地圖左邊按「清除收藏和紀錄」就會刪掉。</p>
+<h2>收藏和旅行護照</h2><p>只存在你自己的瀏覽器裡，我們看不到。在地圖左邊按「清除收藏和紀錄」就會刪掉。遊戲裡填的名字和最好成績也一樣，只留在你的手機上，分享圖也是在你的手機上畫的。</p>
 <h2>訂貓咪明信片</h2><p>我們會存你的信箱、從哪一頁訂的、什麼時候確認，只用來寄明信片，不賣也不給別人。寄信用 Resend，名單放在 Supabase，兩家的伺服器都在國外。</p><p>每封信最下面都有取消連結，按了就不再寄。想連信箱一起刪掉，回信跟我們說就可以，你也可以要求查看或更正。</p>
 <h2>寫合作信給我們</h2><p>我們會存你填的店名、信箱、網址和內容，只用來回信談合作。不想留了，回信說一聲就刪。</p>
 <h2>連到別的網站</h2><p>文章會連到資料來源、照片出處和社群平台，那些網站有自己的規定。頁面的字型從 Google Fonts 載入，部分照片從 Wikimedia Commons 載入。</p>
