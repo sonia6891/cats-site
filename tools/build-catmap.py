@@ -79,7 +79,7 @@ def scripts(s, up, l='zh'):   # 文章裡有 data-w 的才載入小互動
     return '<script type="application/json" id="t">' + json.dumps(hans(t) if l == 'zh-hans' else t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>' + ''.join(f'<script src="{up}games/{x}.js?v={shell.V}" defer></script>' for x in ('play', 'w'))
 def also(up):   # 文章底下的遊戲入口
     im = lambda n: f'<img src="{up}{n}" alt="" loading="lazy">'
-    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('passport/', 'img/sukjong.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？'), ('pet/', 'games/alisa.webp', '摸阿麗莎挑戰', '你能摸多久不被抓？'), ('cat-age/', 'img/tl_sleeve.webp?v=2', '貓咪年齡換算', '牠換成人，幾歲了？')]) + '</ul>'
+    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/hero.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/tl_burger.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/tl_piano.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('passport/', 'img/sukjong.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？')]) + '</ul>'
 def alts(k): return {'zh': f'{k}/', **({'zh-hans': f'{k}/'} if k in OPEN else {}), **{l: f'{k}/' for l in ('en', 'ja', 'ko') if os.path.exists(f'{WORLD}/{l}/{k}.html')}}
 def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='article', up='../', active='', play=False, alts=None, scripts=''):
     shell.page(ROOT, path, title, desc, main, 'zh', alts, ld, robots, og, typ, active, play, scripts)

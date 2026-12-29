@@ -2,7 +2,7 @@
 import html, json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'play'))
 from games import UI
-URL = 'https://pocketjoystudio.com/catmap/'; V = '2026123014'
+URL = 'https://pocketjoystudio.com/catmap/'; V = '2026123015'
 esc = lambda s: html.escape(s, quote=True)
 from opencc import OpenCC
 _cc = OpenCC('tw2sp')
@@ -40,6 +40,8 @@ def page(root, path, title, desc, main, lang='zh', alts=None, ld=(), robots='', 
 <meta name="robots" content="{robots or 'max-image-preview:large'}">
 <link rel="canonical" href="{URL}{full}">
 {hl}<link rel="icon" href="{up}../assets/img/favicon.png">
+<link rel="manifest" href="{up}games/app-{lang}.webmanifest">
+<link rel="apple-touch-icon" href="{up}games/icon-180.png">
 <meta property="og:type" content="{typ}">
 <meta property="og:site_name" content="{esc(U['site'])}">
 <meta property="og:title" content="{esc(title.split('｜莉亞')[0])}">

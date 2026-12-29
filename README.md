@@ -20,6 +20,8 @@
 
 - 中文文章改 `content/zh/<文章>.html`（第一行「標題|說明|分類|分鐘」；`L>` 莉亞說話，`A>` 阿麗莎說話；`data-w` 是文章裡的小互動）。不要直接改網站的 `articles.json`。
 - 英、日、韓文章在 `content/world/<語言>/`。簡體版從繁體自動轉。
-- 遊戲文字在 `content/play/`：`passport.py` 貓咪護照、`games.py` 摸貓挑戰和貓齡換算、`widgets.py` 文章裡的小互動。
+- 每日謎題、合唱團、能不能吃、名字：`content/play/where.py`＋`where_data.txt`（景點）＋`countries.json`、`choir.py`、`eat.py`＋`eat_data.txt`、`names.py`。每日謎題第 1 題是 2026-12-30，題目順序由 `where.py` 的 `order()` 固定，**上線後不要改已經出過的順序**，新景點加在 `where_data.txt` 最後、順序另外接在後面。分享圖用 `tools/og-new.py`。
+- `eat_data.txt` 是健康資訊，改之前先查獸醫來源（來源在 `eat.py` 的 `SRC`）。
+- 其他遊戲文字在 `content/play/`：`passport.py` 貓咪護照、`games.py` 摸貓挑戰和貓齡換算、`widgets.py` 文章裡的小互動。
 - 重做網頁：`python3 tools/build-catmap.py ../pocketjoystudio-site && python3 tools/build-play.py ../pocketjoystudio-site`（順序不能反；要 `pip install opencc-python-reimplemented pillow`）。改了程式或樣式，把 `tools/shell.py` 的 `V` 往上加。
 - 分享圖：`tools/og-articles.py`、`tools/og-play.py`，標題改了才要重做。

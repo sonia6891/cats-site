@@ -1,0 +1,87 @@
+# 每日謎題的景點：id | 國家（逗號後面的也算對）| 中文名 | 中文 | English | en | 日本語 | ja | 한국어 | ko
+victoria|ZMB,ZWE|維多利亞瀑布|當地人叫它「會打雷的煙」。|Victoria Falls|Its local name means “the smoke that thunders”.|ヴィクトリアの滝|地元の呼び名は「雷鳴のとどろく水煙」。|빅토리아 폭포|현지 이름은 ‘천둥 치는 연기’라는 뜻이에요.
+halong|VNM|下龍灣|名字的意思是「龍降下來的地方」。|Ha Long Bay|The name means “where the dragon came down”.|ハロン湾|名前の意味は「龍が降り立つ場所」。|하롱베이|이름은 ‘용이 내려온 곳’이라는 뜻이에요.
+samarkand|UZB|撒馬爾罕的雷吉斯坦廣場|三座古老的學院圍著同一個廣場。|Registan, Samarkand|Three old schools face the same square.|サマルカンドのレギスタン広場|三つの古い学院がひとつの広場を囲んでいます。|사마르칸트 레기스탄 광장|오래된 학교 세 곳이 한 광장을 둘러싸고 있어요.
+goldengate|USA|金門大橋|顏色叫「國際橘」，在霧裡也看得見。|Golden Gate Bridge|The colour is called International Orange. You can see it in fog.|ゴールデンゲートブリッジ|色の名前は「インターナショナルオレンジ」。霧の中でも見えます。|금문교|색 이름은 ‘인터내셔널 오렌지’. 안개 속에서도 잘 보여요.
+lincoln|USA|林肯紀念堂|外面有 36 根柱子，是林肯過世時的州數。|Lincoln Memorial|Its 36 columns stand for the 36 states when Lincoln died.|リンカーン記念堂|外の柱は36本。リンカーンが亡くなったときの州の数です。|링컨 기념관|바깥 기둥은 36개. 링컨이 세상을 떠났을 때의 주 숫자예요.
+bean|USA|芝加哥的大豆子|真正的名字叫「雲門」，大家還是叫它豆子。|The Bean, Chicago|Its real name is Cloud Gate. Everyone still says the Bean.|シカゴの「ビーン」|本名は「クラウド・ゲート」。でもみんな「豆」と呼びます。|시카고의 콩|진짜 이름은 ‘클라우드 게이트’. 그래도 다들 콩이라고 불러요.
+needle|USA|西雅圖太空針塔|為了 1962 年的世界博覽會蓋的。|Space Needle, Seattle|Built for the 1962 World’s Fair.|シアトルのスペースニードル|1962年の万博のために建てられました。|시애틀 스페이스 니들|1962년 세계 박람회를 위해 세웠어요.
+grandcanyon|USA|大峽谷|科羅拉多河慢慢切出來的，最深大約 1.6 公里。|Grand Canyon|Carved by the Colorado River, up to about 1.6 km deep.|グランドキャニオン|コロラド川が削ってできた谷。深さは最大約1.6km。|그랜드 캐니언|콜로라도강이 깎아 만든 협곡. 깊은 곳은 약 1.6km예요.
+hawaii|USA|威基基海灘|夏威夷話的意思是「噴湧的水」。|Waikiki Beach|In Hawaiian, the name means “spouting waters”.|ワイキキビーチ|ハワイ語で「水が湧き出るところ」という意味。|와이키키 해변|하와이말로 ‘솟아나는 물’이라는 뜻이에요.
+yellowstone|USA|黃石國家公園|1872 年成立，世界上第一座國家公園。|Yellowstone|Founded in 1872, the world’s first national park.|イエローストーン国立公園|1872年にできた、世界で最初の国立公園。|옐로스톤 국립공원|1872년에 생긴 세계 최초의 국립공원이에요.
+towerbridge|GBR|倫敦塔橋|常常被認成倫敦橋。它不介意，但會打開來給船過。|Tower Bridge|Often mistaken for London Bridge. This one opens for ships.|タワーブリッジ|よくロンドン橋とまちがえられます。船が来ると開くのはこっち。|타워 브리지|런던 브리지로 자주 오해받아요. 배가 오면 열리는 건 이쪽.
+stonehenge|GBR|巨石陣|大約四千五百年前排好的。有些石頭是從威爾斯搬來的。|Stonehenge|About 4,500 years old. Some of the stones came all the way from Wales.|ストーンヘンジ|約4,500年前のもの。一部の石はウェールズから運ばれました。|스톤헨지|약 4,500년 전 유적. 일부 돌은 웨일스에서 옮겨 왔어요.
+edinburgh|GBR|愛丁堡城堡|蓋在一座死火山上面。|Edinburgh Castle|It stands on an extinct volcano.|エディンバラ城|死火山の上に建っています。|에든버러성|사화산 위에 서 있어요.
+burj|ARE|哈里發塔|828 公尺高。貓跳台做不到這個高度。|Burj Khalifa|828 metres tall. No cat tree comes close.|ブルジュ・ハリファ|高さ828m。キャットタワーには無理な高さ。|부르즈 할리파|높이 828m. 캣타워로는 어림없는 높이예요.
+cappadocia|TUR|卡帕多奇亞|尖尖的岩石叫「精靈的煙囪」，天亮的時候天上都是熱氣球。|Cappadocia|The pointy rocks are called fairy chimneys. At dawn the sky fills with balloons.|カッパドキア|とがった岩は「妖精の煙突」。夜明けの空は気球でいっぱい。|카파도키아|뾰족한 바위는 ‘요정의 굴뚝’. 새벽이면 하늘이 열기구로 가득해요.
+watarun|THA|鄭王廟|又叫黎明寺，塔上貼滿了瓷器碎片。|Wat Arun, Bangkok|The Temple of Dawn. Its towers are covered in pieces of porcelain.|ワット・アルン|「暁の寺」。塔には陶磁器のかけらがびっしり。|왓 아룬|‘새벽 사원’. 탑이 도자기 조각으로 덮여 있어요.
+longshan|TWN|艋舺龍山寺|1738 年蓋的，到現在每天都有人來拜拜。|Longshan Temple, Taipei|Built in 1738, and still busy with prayers every day.|台北・龍山寺|1738年に建てられ、今も毎日お参りの人が絶えません。|타이베이 룽산사|1738년에 지었고 지금도 날마다 기도하는 사람이 많아요.
+jiufen|TWN|九份老街|傳說以前只有九戶人家，買東西都說「來九份」。|Jiufen, Taiwan|They say only nine families lived here, so every order was for “nine portions”.|九份|昔は九軒しかなく、いつも「九つ分」と注文したという話。|지우펀|옛날엔 아홉 집뿐이라 늘 ‘아홉 몫’을 주문했다고 해요.
+taroko|TWN|太魯閣|立霧溪在大理石上切出來的峽谷。|Taroko Gorge|A gorge the Liwu River cut through marble.|太魯閣峡谷|立霧渓が大理石を削ってつくった峡谷。|타이루거 협곡|리우강이 대리석을 깎아 만든 협곡이에요.
+sunmoonlake|TWN|日月潭|一邊像太陽，一邊像月亮。|Sun Moon Lake|One side looks like the sun, the other like the moon.|日月潭|片側は太陽、もう片側は月の形。|르웨탄|한쪽은 해, 한쪽은 달 모양이에요.
+alishan|TWN|阿里山|坐森林小火車上去，看日出和雲海。|Alishan|Take the little forest train up for sunrise and a sea of clouds.|阿里山|森林鉄道でのぼって、日の出と雲海を見に行く山。|아리산|숲속 꼬마 기차를 타고 올라가 일출과 구름바다를 봐요.
+kenting|TWN|鵝鑾鼻燈塔|台灣最南邊的燈塔，外號「東亞之光」。|Eluanbi Lighthouse|Taiwan’s southern tip. Nicknamed “the Light of East Asia”.|鵝鑾鼻灯台|台湾のいちばん南。「東アジアの光」と呼ばれます。|어롼비 등대|대만 남쪽 끝 등대. 별명은 ‘동아시아의 빛’이에요.
+penghu|TWN|澎湖雙心石滬|其實是抓魚的石頭陷阱。漲潮進來，退潮就出不去了。|Twin Hearts, Penghu|It’s really a stone fish trap. In with the tide, and no way out.|澎湖のツインハート石滬|実は石でできた魚の罠。満ち潮で入り、引き潮で出られません。|펑후 쌍심석호|사실은 돌로 만든 물고기 덫. 밀물에 들어오면 썰물에 못 나가요.
+matterhorn|CHE,ITA|馬特洪峰|4,478 公尺，1865 年才第一次有人爬上去。|Matterhorn|4,478 metres. Nobody reached the top until 1865.|マッターホルン|標高4,478m。初めて登頂されたのは1865年。|마터호른|해발 4,478m. 1865년에야 처음 정상에 올랐어요.
+vasa|SWE|瓦薩號|1628 年第一次出航，走不到一海里就沉了。三百多年後才撈起來。|The Vasa, Stockholm|Sank on its first voyage in 1628, less than a mile out. Raised 333 years later.|ヴァーサ号|1628年、初航海で1海里も進まずに沈没。333年後に引き上げられました。|바사호|1628년 첫 항해에서 1해리도 못 가 가라앉았고, 333년 뒤에 건져 올렸어요.
+sagrada|ESP|聖家堂|1882 年開始蓋的。慢慢來，貓懂。|Sagrada Família|Building began in 1882. No rush. Cats understand.|サグラダ・ファミリア|着工は1882年。ゆっくりでいい。猫にはわかります。|사그라다 파밀리아|1882년에 짓기 시작했어요. 천천히 해도 돼요. 고양이는 이해해요.
+jeju|KOR|濟州島城山日出峰|海裡的火山噴發留下來的，像一個大碗。|Seongsan Ilchulbong, Jeju|A volcano that erupted out of the sea and left a giant bowl.|済州・城山日出峰|海の火山が残した、大きなお椀のような山。|제주 성산일출봉|바닷속 화산이 만든 커다란 그릇 모양 봉우리예요.
+busan|KOR|釜山甘川文化村|山坡上一層一層的彩色小房子。|Gamcheon Village, Busan|Colourful little houses stacked up a hillside.|釜山・甘川文化村|山の斜面に重なる、色とりどりの小さな家。|부산 감천문화마을|산비탈에 층층이 쌓인 알록달록한 집들이에요.
+tablemountain|ZAF|桌山|山頂是平的。雲蓋上來的時候，大家說桌巾鋪好了。|Table Mountain|Flat on top. When the clouds roll over, people say the tablecloth is on.|テーブルマウンテン|頂上はまっ平ら。雲がかかると「テーブルクロス」と言います。|테이블 마운틴|꼭대기가 평평해요. 구름이 덮이면 ‘식탁보를 깔았다’고 해요.
+penguin|ZAF|博爾德斯海灘|1982 年只有兩對企鵝住進來，後來變成一大群。|Boulders Beach|It began with two pairs of penguins in 1982. Now it’s a whole colony.|ボルダーズ・ビーチ|1982年に2組のペンギンが住みつき、今では大きな群れに。|볼더스 비치|1982년 펭귄 두 쌍이 자리 잡더니 큰 무리가 됐어요.
+singapore|SGP|新加坡濱海灣花園|最高的「超級樹」有 50 公尺，晚上會發光。|Gardens by the Bay|The tallest Supertree is 50 metres high. They light up at night.|ガーデンズ・バイ・ザ・ベイ|いちばん高い「スーパーツリー」は50m。夜は光ります。|가든스 바이 더 베이|가장 높은 ‘슈퍼트리’는 50m. 밤이면 빛나요.
+moscow|RUS|聖瓦西里主教座堂|1561 年蓋好，每個洋蔥頂都長得不一樣。|St Basil’s Cathedral|Finished in 1561. No two onion domes are the same.|聖ワシリイ大聖堂|1561年に完成。玉ねぎ屋根はひとつずつ違います。|성 바실리 대성당|1561년 완공. 양파 모양 지붕이 하나하나 달라요.
+lisbon|PRT|里斯本 28 號電車|路很窄，電車幾乎擦著牆走。|Tram 28, Lisbon|The streets are so narrow it almost brushes the walls.|リスボンの28番トラム|道がせまくて、壁すれすれを走ります。|리스본 28번 트램|길이 좁아서 벽에 닿을 듯 지나가요.
+porto|PRT|波多老城|那座兩層的鐵橋，是艾菲爾以前的合夥人設計的。|Porto|The double-decker iron bridge was designed by Eiffel’s former partner.|ポルト|二階建ての鉄橋は、エッフェルの元共同経営者の設計。|포르투|2층짜리 철교는 에펠의 옛 동업자가 설계했어요.
+krakow|POL|克拉科夫瓦維爾城堡|傳說山下住著一條龍。現在門口有一隻會噴火的龍雕像。|Wawel Castle, Kraków|Legend says a dragon lived under the hill. Its statue still breathes fire.|クラクフのヴァヴェル城|丘の下に竜が住んでいたという伝説。今は火を吹く竜の像がいます。|크라쿠프 바벨성|언덕 아래 용이 살았다는 전설이 있어요. 불 뿜는 용 동상도 있답니다.
+chocolate|PHL|巧克力山|一千多座圓圓的小山，乾季的時候變成巧克力色。|Chocolate Hills|More than a thousand round hills that turn brown in the dry season.|チョコレート・ヒルズ|千を超える丸い丘が、乾季になるとチョコレート色に。|초콜릿 힐|천 개가 넘는 둥근 언덕이 건기에 초콜릿색이 돼요.
+fjord|NOR|蓋朗厄爾峽灣|對面有一排瀑布，叫做「七姊妹」。|Geirangerfjord|A row of waterfalls here is called the Seven Sisters.|ガイランゲルフィヨルド|並んで落ちる滝の名前は「七人姉妹」。|게이랑에르 피오르|나란히 떨어지는 폭포 이름이 ‘일곱 자매’예요.
+milford|NZL|米佛峽灣|一年下超過六公尺的雨。貓不會想搬去。|Milford Sound|Over six metres of rain a year. No cat would move here.|ミルフォード・サウンド|年間の雨は6m以上。猫は引っ越したがりません。|밀퍼드 사운드|1년에 비가 6m 넘게 와요. 고양이는 이사 안 갈 곳.
+windmill|NLD|桑斯安斯風車村|這些風車不是擺好看的，會鋸木頭、榨油、磨顏料。|Zaanse Schans|These windmills work: sawing wood, pressing oil, grinding paint.|ザーンセ・スカンス|風車は現役。木を切り、油をしぼり、絵の具をひきます。|잔서스한스|장식이 아니라 일하는 풍차예요. 나무도 켜고 기름도 짜요.
+everest|NPL,CHN|聖母峰|8,849 公尺，世界上最高的地方。|Mount Everest|8,849 metres. The highest place on Earth.|エベレスト|標高8,849m。地球でいちばん高い場所。|에베레스트|해발 8,849m. 지구에서 가장 높은 곳이에요.
+morocco|MAR|舍夫沙萬|整座小城都是藍的，轉角常常坐著一隻貓。|Chefchaouen|A whole town painted blue, often with a cat on the corner.|シャウエン|町じゅうが青い。角を曲がると、よく猫がいます。|셰프샤우엔|온 마을이 파란색. 모퉁이마다 고양이가 자주 앉아 있어요.
+yurt|MNG|戈壁沙漠|蒙古包拆下來就能搬家。1923 年，這裡還找到恐龍蛋化石。|Gobi Desert|Homes here pack up and move. Dinosaur eggs were found here in 1923.|ゴビ砂漠|ゲルはたたんで引っ越せます。1923年には恐竜の卵の化石も。|고비 사막|게르는 접어서 이사할 수 있어요. 1923년엔 공룡알 화석도 나왔죠.
+chichen|MEX|奇琴伊察金字塔|階梯加起來 365 階，春分和秋分會出現一條蛇的影子。|Chichén Itzá|365 steps in all. At the equinox a snake of shadow slides down.|チチェン・イッツァ|階段は全部で365段。春分と秋分に、蛇の影が現れます。|치첸이트사|계단이 모두 365개. 춘분과 추분에 뱀 그림자가 나타나요.
+petronas|MYS|吉隆坡雙子星塔|兩棟中間有一座天橋，在 41 和 42 樓。|Petronas Towers|A skybridge joins the two at floors 41 and 42.|ペトロナスツインタワー|41階と42階で、空中の橋がつないでいます。|페트로나스 트윈 타워|41층과 42층에서 구름다리가 두 건물을 이어요.
+baobab|MDG|猴麵包樹大道|看起來像把樹倒過來種。|Avenue of the Baobabs|The trees look as if they were planted upside down.|バオバブの並木道|逆さまに植えたように見える木。|바오바브 거리|거꾸로 심은 것처럼 생긴 나무예요.
+mara|KEN|馬賽馬拉|每年有上百萬隻牛羚從草原上搬家過來。|Maasai Mara|Over a million wildebeest move through every year.|マサイマラ|毎年100万頭以上のヌーが大移動してきます。|마사이마라|해마다 백만 마리가 넘는 누가 이동해 와요.
+petra|JOR|佩特拉|整座城刻在粉紅色的山壁裡，大約兩千年前就有了。|Petra|A city carved into pink cliffs about two thousand years ago.|ペトラ遺跡|約2,000年前、バラ色の岩壁に彫られた都。|페트라|약 2천 년 전 분홍빛 절벽을 깎아 만든 도시예요.
+florence|ITA|佛羅倫斯的聖母百花大教堂|那顆大圓頂 1436 年完成，到現在還是城裡最顯眼的。|Florence Cathedral|The great dome was finished in 1436 and still rules the skyline.|フィレンツェの大聖堂|大きな丸屋根は1436年に完成。今も街の主役です。|피렌체 대성당|커다란 돔은 1436년에 완성됐고 지금도 도시의 주인공이에요.
+venice|ITA|威尼斯|一百多座小島，四百座左右的橋，沒有車。|Venice|Over a hundred small islands, about 400 bridges, no cars.|ヴェネツィア|100以上の小島と約400の橋。車は走りません。|베네치아|백 개가 넘는 섬과 400개쯤 되는 다리. 차는 없어요.
+pisa|ITA|比薩斜塔|蓋到第三層就開始歪了，還是把它蓋完。|Leaning Tower of Pisa|It began to lean by the third floor. They finished it anyway.|ピサの斜塔|3階まで建てたところで傾きはじめ、それでも完成させました。|피사의 사탑|3층까지 지었을 때 기울기 시작했는데 그래도 끝까지 지었어요.
+borobudur|IDN|婆羅浮屠|世界上最大的佛教寺廟，有五百多尊佛像。|Borobudur|The world’s largest Buddhist temple, with over 500 Buddha statues.|ボロブドゥール|世界最大の仏教寺院。仏像は500体以上。|보로부두르|세계에서 가장 큰 불교 사원. 불상이 500개가 넘어요.
+tanahlot|IDN|峇里島海神廟|漲潮的時候，它會變成一座小島。|Tanah Lot, Bali|At high tide it turns into an island.|バリ島のタナロット寺院|満ち潮になると、島になります。|발리 타나롯 사원|밀물이 들면 섬이 돼요.
+goldentemple|IND|阿姆利則金廟|不管你是誰，都請你吃飯。每天有好幾萬人來吃。|Golden Temple, Amritsar|Everyone is offered a free meal. Tens of thousands eat here every day.|アムリトサルの黄金寺院|だれにでも無料でごはんを出します。毎日、何万人も。|암리차르 황금 사원|누구에게나 공짜로 밥을 줘요. 날마다 수만 명이 먹어요.
+iceland|ISL|冰島間歇泉|英文的 geyser（間歇泉），就是從這裡的名字來的。|Geysir, Iceland|The English word “geyser” comes from this very place.|アイスランドのゲイシール|英語の「geyser（間欠泉）」は、ここの名前から。|아이슬란드 게이시르|영어 ‘geyser(간헐천)’가 여기 이름에서 왔어요.
+budapest|HUN|布達佩斯|河的一邊叫布達，一邊叫佩斯，1873 年才合在一起。|Budapest|Buda on one bank, Pest on the other. They joined in 1873.|ブダペスト|川の片側がブダ、もう片側がペスト。1873年にひとつに。|부다페스트|강 한쪽은 부다, 한쪽은 페스트. 1873년에 하나가 됐어요.
+santorini|GRC|聖托里尼|這座島是大火山爆發以後剩下的邊邊。|Santorini|The island is the rim left behind by a huge eruption.|サントリーニ島|大噴火のあとに残った、火口のふちの島。|산토리니|거대한 화산 폭발 뒤에 남은 가장자리 섬이에요.
+brandenburg|DEU|柏林布蘭登堡門|上面的馬車雕像被拿破崙搬去巴黎過，後來又搬回來。|Brandenburg Gate|Napoleon took the chariot on top to Paris. It came back later.|ブランデンブルク門|上の馬車像は、ナポレオンにパリへ持ち去られ、のちに戻りました。|브란덴부르크 문|위의 마차 조각상은 나폴레옹이 파리로 가져갔다가 돌아왔어요.
+neuschwanstein|DEU|新天鵝堡|國王蓋了很多年，自己只住了大約半年。|Neuschwanstein Castle|The king spent years building it and lived in it for about half a year.|ノイシュヴァンシュタイン城|王様が何年もかけて建て、住んだのは半年ほど。|노이슈반슈타인성|왕이 여러 해 지었는데 정작 산 건 반년쯤이에요.
+louvre|FRA|羅浮宮|玻璃金字塔是貝聿銘設計的，1989 年開放。|The Louvre|The glass pyramid by I. M. Pei opened in 1989.|ルーヴル美術館|ガラスのピラミッドはI・M・ペイの設計。1989年に公開。|루브르 박물관|유리 피라미드는 I. M. 페이가 설계해 1989년에 문을 열었어요.
+montsaintmichel|FRA|聖米歇爾山|海水漲上來，整座山就變成島。|Mont-Saint-Michel|When the tide comes in, the whole hill becomes an island.|モン・サン＝ミシェル|潮が満ちると、山ごと島になります。|몽생미셸|바닷물이 차오르면 산 전체가 섬이 돼요.
+provence|FRA|普羅旺斯薰衣草田|六月底到七月中最紫。|Lavender fields, Provence|At their most purple from late June to mid July.|プロヴァンスのラベンダー畑|いちばん紫になるのは6月末から7月なかば。|프로방스 라벤더밭|6월 말에서 7월 중순에 가장 보랏빛이에요.
+borabora|PYF|波拉波拉島|中間是一座死火山，外面圍著一圈藍綠色的海。|Bora Bora|An extinct volcano in the middle, a turquoise lagoon all around.|ボラボラ島|真ん中は死火山、まわりは青緑の海。|보라보라섬|가운데는 사화산, 둘레는 청록빛 바다예요.
+santa|FIN|聖誕老人村|剛好在北極圈的線上。|Santa Claus Village|It sits right on the Arctic Circle.|サンタクロース村|ちょうど北極圏の線の上にあります。|산타클로스 마을|딱 북극권 선 위에 있어요.
+lalibela|ETH|拉利貝拉岩石教堂|十一座教堂，每一座都是從岩石往下挖出來的。|Lalibela|Eleven churches, each carved downwards out of solid rock.|ラリベラの岩窟教会|11の教会は、どれも岩を下へ掘ってつくられました。|랄리벨라 암굴 교회|교회 열한 곳을 모두 바위를 파 내려가 만들었어요.
+sphinx|EGY|吉薩人面獅身像|身體是獅子，臉是人，鼻子不見很久了。|The Great Sphinx of Giza|Body of a lion, face of a person, nose missing for ages.|ギザの大スフィンクス|体はライオン、顔は人。鼻はずっと行方不明です。|기자의 대스핑크스|몸은 사자, 얼굴은 사람. 코는 오래전에 없어졌어요.
+galapagos|ECU|加拉巴哥群島|這裡的象龜可以活超過一百歲。|Galápagos Islands|The giant tortoises here can live past a hundred.|ガラパゴス諸島|ここのゾウガメは100歳を超えることも。|갈라파고스 제도|이곳 코끼리거북은 백 살을 넘기기도 해요.
+nyhavn|DNK|哥本哈根新港|寫童話的安徒生，在這條街上住過好幾年。|Nyhavn, Copenhagen|Hans Christian Andersen lived on this street for years.|コペンハーゲンのニューハウン|童話作家アンデルセンが長く暮らした通り。|코펜하겐 뉘하운|동화 작가 안데르센이 여러 해 살았던 거리예요.
+prague|CZE|布拉格查理大橋|橋上站了三十座雕像，1357 年開始蓋的。|Charles Bridge, Prague|Begun in 1357, with thirty statues along it.|プラハのカレル橋|1357年に着工。橋の上には30の像が並びます。|프라하 카를교|1357년에 짓기 시작했고 다리 위에 조각상 30개가 서 있어요.
+havana|CUB|哈瓦那|街上到現在還有很多 1950 年代的老車在跑。|Havana|Plenty of 1950s cars still drive its streets.|ハバナ|1950年代の車が、今もたくさん走っています。|아바나|1950년대 자동차가 아직도 많이 다녀요.
+forbidden|CHN|北京故宮|宮裡住著一群貓，晚上關門以後換牠們巡邏。|Forbidden City, Beijing|A band of cats lives here and patrols after closing time.|北京・故宮|猫たちが暮らしていて、閉館後は見回りをします。|베이징 자금성|고양이들이 살고 있고, 문을 닫으면 순찰을 돌아요.
+shanghai|CHN|上海外灘的對岸|那座有兩顆大圓球的塔，468 公尺高。|Shanghai, across from the Bund|The tower with the big pink balls is 468 metres tall.|上海・外灘の対岸|大きな球のついた塔は、高さ468m。|상하이 와이탄 건너편|커다란 공이 달린 탑은 높이 468m예요.
+guilin|CHN|桂林灕江|這片山水印在 20 元人民幣的背面。|Li River, Guilin|This view is printed on the back of the 20-yuan note.|桂林・漓江|この景色は20元札の裏に描かれています。|구이린 리장강|이 풍경이 20위안 지폐 뒷면에 있어요.
+panda|CHN|成都大貓熊基地|貓熊一天可以吃十幾個小時。名字有貓，行程也很貓。|Panda Base, Chengdu|Pandas can eat for more than ten hours a day. Respect.|成都パンダ基地|パンダは1日に10時間以上も食べることがあります。|청두 판다 기지|판다는 하루에 열 시간 넘게 먹기도 해요.
+hongkong|HKG|香港太平山|山頂纜車從 1888 年就開始載人上山了。|Victoria Peak, Hong Kong|The Peak Tram has been climbing since 1888.|香港・ビクトリアピーク|ピークトラムは1888年から走っています。|홍콩 빅토리아 피크|피크 트램은 1888년부터 사람들을 태웠어요.
+moai|CHL|復活節島|將近一千尊石像，大部分背對著海。|Easter Island|Nearly a thousand statues, most with their backs to the sea.|イースター島|およそ千体の石像。ほとんどが海に背を向けています。|이스터섬|천 개 가까운 석상 대부분이 바다를 등지고 있어요.
+niagara|CAN,USA|尼加拉瀑布|其實是三座瀑布，站在兩個國家中間。|Niagara Falls|It’s really three waterfalls, between two countries.|ナイアガラの滝|実は三つの滝。二つの国の間にあります。|나이아가라 폭포|사실은 폭포 세 개. 두 나라 사이에 있어요.
+rom|CAN|多倫多皇家安大略博物館|房子像一顆大水晶長了出來，裡面有恐龍。|Royal Ontario Museum, Toronto|A giant crystal grows out of the building. Dinosaurs inside.|トロントのロイヤル・オンタリオ博物館|建物から巨大な水晶が生えています。中には恐竜。|토론토 왕립 온타리오 박물관|건물에서 커다란 수정이 솟아난 모양. 안에는 공룡이 있어요.
+louise|CAN|露易絲湖|湖水是藍綠色的，因為裡面有冰河磨出來的石粉。|Lake Louise|The water is turquoise because of rock powder from the glacier.|レイク・ルイーズ|氷河が削った岩の粉で、水が青緑に見えます。|레이크 루이스|빙하가 갈아 낸 돌가루 때문에 물이 청록색이에요.
+rio|BRA|里約糖麵包山|上山的纜車從 1912 年就有了。|Sugarloaf Mountain, Rio|The cable car has been running since 1912.|リオのポン・ジ・アスーカル|ロープウェイは1912年から。|리우 팡 지 아수카르|케이블카가 1912년부터 다녔어요.
+uyuni|BOL|烏尤尼鹽沼|下過雨以後，地上會變成一面鏡子。|Salar de Uyuni|After rain, the ground turns into a mirror.|ウユニ塩湖|雨のあと、地面が鏡になります。|우유니 소금 사막|비가 온 뒤엔 땅이 거울이 돼요.
+tigernest|BTN|虎穴寺|傳說有位大師騎著老虎飛上這面懸崖。|Tiger’s Nest, Bhutan|Legend says a master flew up this cliff on the back of a tiger.|ブータンのタクツァン僧院|高僧が虎の背に乗って、この崖へ飛んできたという伝説。|부탄 탁상 사원|한 스승이 호랑이를 타고 이 절벽으로 날아왔다는 전설이 있어요.
+schonbrunn|AUT|維也納美泉宮|裡面有世界上最老的動物園，1752 年就開了。|Schönbrunn Palace, Vienna|Home to the world’s oldest zoo, open since 1752.|ウィーンのシェーンブルン宮殿|敷地には1752年にできた世界最古の動物園。|빈 쇤브룬 궁전|1752년에 문을 연 세계에서 가장 오래된 동물원이 있어요.
+uluru|AUS|烏魯魯|太陽走到哪，它的顏色就變到哪。|Uluru|Its colour changes as the sun moves.|ウルル|太陽の動きにあわせて色が変わります。|울루루|해가 움직이는 대로 색이 바뀌어요.
+reef|AUS|大堡礁|珊瑚礁一路連了兩千多公里。|Great Barrier Reef|Coral reefs stretching more than two thousand kilometres.|グレート・バリア・リーフ|サンゴ礁が2,000km以上も続きます。|그레이트 배리어 리프|산호초가 2천 km 넘게 이어져요.
+caminito|ARG|布宜諾斯艾利斯的卡米尼托街|聽說以前的人用船剩下的油漆刷房子，才這麼多顏色。|Caminito, Buenos Aires|They say people painted the houses with paint left over from ships.|ブエノスアイレスのカミニート|船の残ったペンキで家を塗ったので、この色だとか。|부에노스아이레스 카미니토|배를 칠하고 남은 페인트로 집을 칠해서 이렇게 알록달록하대요.
+patagonia|ARG|佩里托莫雷諾冰河|冰河每天大約往前走兩公尺，走到湖邊就掉下去。|Perito Moreno Glacier|It moves about two metres a day, then falls into the lake.|ペリト・モレノ氷河|1日に約2m進み、湖に着くと崩れ落ちます。|페리토 모레노 빙하|하루에 2m쯤 나아가다 호수에 닿으면 무너져 내려요.
