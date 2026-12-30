@@ -36,7 +36,7 @@ sc = lambda n: 's_' + n if has('s_' + n) else n          # 有畫成場景的地
 _m = open(f'{C}/map.js', encoding='utf-8').read(); _l = ' '.join(sorted(f[2:-5] for f in os.listdir(f'{C}/img') if f.startswith('s_')))   # 地圖也要知道哪些地方有場景
 open(f'{C}/map.js', 'w', encoding='utf-8').write(re.sub(r"const SCN=new Set\('[^']*'", f"const SCN=new Set('{_l}'", _m))
 full = lambda n: ' full' if n.startswith(('s_', 'g_')) else ''
-art = lambda k: sc(ART[k]) if has(ART.get(k)) else 'pair'
+art = lambda k: sc(ART[k]) if has(ART.get(k)) or has('s_' + (ART.get(k) or '')) else 'pair'
 esc = lambda s: html.escape(s, quote=True)
 
 def h1(t):
