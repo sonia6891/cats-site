@@ -6,7 +6,7 @@ IDX = {'zh': 0, 'en': 1, 'ja': 2, 'ko': 3}
 SRC = [('ASPCA', 'https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets'), ('ASPCA plant list', 'https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list'), ('Cornell Feline Health Center', 'https://www.vet.cornell.edu/sites/default/files/CatConLA-FactSheet1.pdf'),
        ('PetMD', 'https://www.petmd.com/cat/nutrition/what-human-foods-can-cats-eat'), ('Merck Veterinary Manual', 'https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-essential-oils-in-animals'), ('dvm360', 'https://www.dvm360.com/view/cvc-highlight-your-toolbox-troublesome-toxicoses-cats')]
 T = {
-'zh': dict(send='傳給也養貓的朋友', top='最危險的，先記起來', title='貓可以吃這個嗎？{n} 種食物、植物和家用品，打字就查得到', desc='香蕉、起司、小魚乾、百合花、普拿疼……輸入名字，馬上知道貓能不能吃、可以吃多少、已經吃了怎麼辦。資料對過獸醫機構。',
+'zh': dict(send='傳給也養貓的朋友', top='最危險的，先記起來', title='貓可以吃這個嗎？{n} 種食物、植物和家用品，打字就查得到', desc='香蕉、起司、小魚乾、百合花、普拿疼……打個名字就能查到貓能不能吃、能吃多少、吃下去了怎麼辦。資料都有跟獸醫機構的資訊核對過。',
   h1='貓可以吃這個嗎？', lead='牠正盯著你的碗。先查一下再決定。', ph='例如：香蕉、百合、起司', cats={'': '全部', 'm': '肉和蛋奶', 'v': '蔬菜水果', 's': '人的零食', 'p': '植物', 'h': '藥和家用品'},
   vd=['馬上問獸醫', '不要給', '一點點可以', '可以'], vp=['馬上問獸醫', '不要放家裡', '偶爾玩可以', '可以放家裡'], none='這個還沒查到。不確定的東西，先不要給。',
   l='那我可以吃什麼！', a='我已經吃了。在你查以前。',

@@ -3,15 +3,15 @@ ORDER = {'zh': ['hbd', 'clem', 'tiger', 'twinkle', 'jingle', 'ode', 'jasmine', '
 # 節日：ny 新年（12/29 到 1/6，農曆年前後也算）、ye 年底（日文 12 月底不能先說新年快樂）、xm 聖誕。s 是預設歌
 def order(l): return ORDER['zh' if l[:2] == 'zh' else '']
 T = {
-'zh': dict(title='貓咪合唱團：八隻貓一起唱，還能寄喵喵唱的生日卡、新年卡', desc='按住一隻貓，牠就唱一個音。讓牠們合唱生日快樂、小星星，或自己編一首，連同名字一起寄給朋友。不用下載，打開就能玩。',
-  h1='貓咪合唱團', lead='按住一隻貓，牠就一直唱。放手才會停。', hint='用手指滑過去，會變成一長串喵。電腦可以按鍵盤 A 到 K。', alisa='阿麗莎，最低音', liya='莉亞', cat='第 {n} 隻貓',
+'zh': dict(title='貓咪合唱團：八隻貓一起唱，還能寄喵喵唱的生日卡、新年卡', desc='按住一隻貓，牠就會唱一個音。可以合唱生日快樂、小星星，也可以自己編一首，填上名字送給朋友。不用下載，打開就能玩。',
+  h1='貓咪合唱團', lead='按住一隻貓，牠就一直唱。放手才會停。', hint='手指滑過一排貓，就會一路喵過去。用電腦也可以按鍵盤 A 到 K。', alisa='阿麗莎，最低音', liya='莉亞', cat='第 {n} 隻貓',
   songs={'hbd': '生日快樂', 'auld': '驪歌', 'clem': '新年好', 'tiger': '兩隻老虎', 'twinkle': '小星星', 'jingle': '聖誕鈴聲', 'ode': '快樂頌', 'jasmine': '茉莉花'}, pick='點一首，牠們自己唱',
   l='我站後面！我唱很高！', a='我只負責最後一個音。',
-  card=('有八隻貓要唱歌給你聽', '有人寫了你的名字。把聲音打開，再點信封。'), cta='寄給朋友聽', seas={'ny': dict(s='clem', h='寄一張新年喵喵卡', p='填上朋友名字傳出去，他一打開，八隻貓就排排站唱新年歌。', l='新年快樂！我練了一整晚！', a='我知道。我整晚沒睡。'), 'xm': dict(s='jingle', h='寄一張聖誕喵喵卡', p='填上朋友名字傳出去，他一打開，八隻貓就排排站唱聖誕鈴聲。', l='聖誕快樂！', a='帽子拿開。')},
+  card=('有八隻貓要唱歌給你聽', '有人在信裡寫了你的名字。先開聲音，再點信封。'), cta='寄給朋友聽', seas={'ny': dict(s='clem', h='寄一張新年喵喵卡', p='填上朋友的名字傳給他，他一打開，八隻貓就會排排站唱新年歌。', l='新年快樂！我練了一整晚！', a='我知道。我整晚沒睡。'), 'xm': dict(s='jingle', h='寄一張聖誕喵喵卡', p='填上朋友的名字傳給他，他一打開，八隻貓就會排排站唱聖誕鈴聲。', l='聖誕快樂！', a='帽子拿開。')},
   ch='寄一張喵喵卡片', cp='填好名字，朋友打開連結，八隻貓就會唱給他聽。', to='給 {x}', you='你', ct='給誰', cf='你是誰（可以不填）', cm='想說的話（可以不填）', cs='唱哪一首', send='把卡片傳出去', view='先看看長怎樣', need='要先寫名字喔', fr='{x} 寄的', open='打開，讓牠們唱', replay='再聽一次', mk='我也要寄一張', close='關掉',
-  msg={'hbd': '生日快樂！今天你最大，明天換貓。', 'auld': '畢業快樂！去哪裡都要記得吃飯。', 'clem': '新年快樂！今年也要吃飽睡飽。', 'tiger': '起床了沒？貓都起床了。', 'twinkle': '晚安，早點睡。', 'jingle': '聖誕快樂！襪子記得收好，貓會咬走。', 'ode': '恭喜你！今天可以多吃一罐。', 'jasmine': '沒什麼事，只是想到你。'}, cardtx='有八隻貓要唱歌給 {x} 聽：', privacy='名字和祝福只寫在連結裡，我們看不到，也不會存。',
-  mine='自己編一首', minep='按「開始錄」，去點上面的貓，最多 80 個音。', rec='開始錄', stop='停', recing='錄音中，去點貓！', got='錄好了，{n} 聲喵。', nothing='還沒有聽到喵。', hear='放來聽', sendt='傳給朋友', tunetx='我讓八隻貓唱了一首歌：', friendt='朋友寄了一首歌給你，按「放來聽」。', copied='複製好了',
-  how='這些聲音是怎麼來的', hows=['沒有錄音，也沒有真的貓被叫起來加班。每一聲喵都是你的手機現場算出來的：先做出聲帶的聲音，再讓嘴型從「咪」張開到「嗷」。', '貓要大隻聲音才會低，所以阿麗莎唱最低音，最小的那隻唱最高音。', '這幾首都是沒有版權問題的老歌，錄影片、放在限時動態都可以。'], quiet='沒有聲音的話，看一下手機側邊的靜音鍵。'),
+  msg={'hbd': '生日快樂！今天你最大，明天換貓。', 'auld': '畢業快樂！去哪裡都要記得吃飯。', 'clem': '新年快樂！今年也要吃飽睡飽。', 'tiger': '起床了沒？貓都起床了。', 'twinkle': '晚安，早點睡。', 'jingle': '聖誕快樂！襪子記得收好，貓會咬走。', 'ode': '恭喜你！今天可以多吃一罐。', 'jasmine': '沒什麼事，只是想到你。'}, cardtx='有八隻貓要唱歌給 {x} 聽：', privacy='名字跟祝福都只放在連結裡，我們看不到，也不會存起來。',
+  mine='自己編一首', minep='按「開始錄」，再點上面的貓，最多可以錄 80 個音。', rec='開始錄', stop='停', recing='錄音中，去點貓！', got='錄好了，{n} 聲喵。', nothing='還沒有聽到喵。', hear='放來聽', sendt='傳給朋友', tunetx='我讓八隻貓唱了一首歌：', friendt='朋友寄了一首歌給你，按「放來聽」。', copied='複製好了',
+  how='這些聲音是怎麼來的', hows=['沒用錄音，也沒有真的貓被挖起來加班。每聲喵都是手機現場算出來的：先模擬聲帶發聲，再模擬嘴巴從「咪」張開到「嗷」。', '貓越大隻，聲音越低。所以阿麗莎唱最低音，最小隻的唱最高音。', '這幾首都是沒有版權問題的老歌，錄影片、放在限時動態都可以。'], quiet='沒有聲音的話，看一下手機側邊的靜音鍵。'),
 'en': dict(title='Cat Choir: Play Eight Singing Cats and Send a Meow Birthday Card', desc='Press and hold a cat and it sings one note. Let the choir meow Happy Birthday or Twinkle Twinkle, or write your own tune and send it to a friend. Free, no download.',
   h1='Cat Choir', lead='Hold a cat and it keeps singing. Let go and it stops.', hint='Slide across the cats for one long meow. On a keyboard, use A to K.', alisa='Alisa, the lowest note', liya='Liya', cat='Cat {n}',
   songs={'hbd': 'Happy Birthday', 'auld': 'Auld Lang Syne', 'clem': 'Oh My Darling, Clementine', 'tiger': 'Are You Sleeping?', 'twinkle': 'Twinkle Twinkle', 'jingle': 'Jingle Bells', 'ode': 'Ode to Joy', 'jasmine': 'Jasmine Flower'}, pick='Pick a song and they’ll do the rest',

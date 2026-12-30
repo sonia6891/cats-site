@@ -30,9 +30,13 @@ for m in re.finditer(r"^\['([\w-]+)',.*?'([\w-]+)','([\w-]+)'\],?$", data, re.M)
     if m.group(3) in META: ART.setdefault(m.group(3), m.group(2)); ONMAP.add(m.group(3))
 for b in BREEDS:
     if b[6]: ART.setdefault(b[6], b[7])
-ART.update({'ragdoll-cat': 'boat', 'cat-litter-types': 'la_litter', 'cat-days-around-the-world': 'hero', 'night-shift-feeder': 'catcafe', 'renting-with-cats': 'taiwan', 'new-cat-checklist': 'la_box', 'british-shorthair': 'la_british', 'mixed-breed-cats': 'la_street', 'japan-cat-spots': 'gotokuji',
+ART.update({'ragdoll-cat': 'boat', 'cat-litter-types': 'la_litter', 'cat-days-around-the-world': 'catday' if has('s_catday') else 'hero', 'night-shift-feeder': 'night' if has('s_night') else 'catcafe', 'renting-with-cats': 'taiwan', 'new-cat-checklist': 'la_box', 'british-shorthair': 'la_british', 'mixed-breed-cats': 'la_street', 'japan-cat-spots': 'gotokuji',
             'cat-care-when-traveling': 'la_trip', 'maneki-neko-legend': 'asakusa', 'mixed-breed-cats': 'la_street', 'cat-scratcher-guide': 'la_scratch'})
-art = lambda k: ART[k] if has(ART.get(k)) else 'pair'
+sc = lambda n: 's_' + n if has('s_' + n) else n          # 有畫成場景的地方就用場景
+_m = open(f'{C}/map.js', encoding='utf-8').read(); _l = ' '.join(sorted(f[2:-5] for f in os.listdir(f'{C}/img') if f.startswith('s_')))   # 地圖也要知道哪些地方有場景
+open(f'{C}/map.js', 'w', encoding='utf-8').write(re.sub(r"const SCN=new Set\('[^']*'", f"const SCN=new Set('{_l}'", _m))
+full = lambda n: ' full' if n.startswith(('s_', 'g_')) else ''
+art = lambda k: sc(ART[k]) if has(ART.get(k)) else 'pair'
 esc = lambda s: html.escape(s, quote=True)
 
 def h1(t):
@@ -106,7 +110,7 @@ for k, (title, cat, desc, mins) in META.items():
 <h1>{h1(title)}</h1>
 <p class="lead">{esc(desc)}</p>
 <p class="mt">{mins} 分鐘讀完{f'・{int(OPEN[k][:4])} 年 {int(OPEN[k][5:7])} 月 {int(OPEN[k][8:])} 日查證更新' if ok else ''}</p>
-<div class="hero"><img src="../img/{i}.webp?v=2" alt="{esc('插畫：莉亞和阿麗莎' if not i.startswith(('br_', 'la_')) else '插畫：' + re.split('[：？]|個性', title)[0])}" width="{W}" height="{H}" fetchpriority="high">{mapb}</div>
+<div class="hero{full(i)}"><img src="../img/{i}.webp?v=2" alt="{esc('插畫：莉亞和阿麗莎' if not i.startswith(('br_', 'la_')) else '插畫：' + re.split('[：？]|個性', title)[0])}" width="{W}" height="{H}" fetchpriority="high">{mapb}</div>
 {tocs}
 <article>
 {s}
@@ -130,14 +134,14 @@ def sheet(n, up):
     w, t, k, _ = letter(n); i = art(k); W, H = size(i)
     return f'<li><a class="pc" href="{up}letter/{n}/"><span class="im"><img src="{up}img/{i}.webp?v=2" alt="" width="{W}" height="{H}" loading="lazy"></span><span class="tx"><small>第 {n} 張・{w}</small><b>{esc(t)}</b><u>翻過來看</u></span></a></li>'
 page('letter/', '每週一張貓咪明信片｜莉亞和阿麗莎的世界地圖', '一週最多一封信：一個有貓的地方、一個貓故事、一張莉亞和阿麗莎的插畫。', f'''<h1 id="h">每週一張貓咪明信片</h1><p class="lead" id="ld">每封信有三樣東西：一個有貓的地方、一個你可能沒聽過的貓故事，還有一張莉亞和阿麗莎的插畫。</p>
-<div id="ask"><div class="hero"><img src="../img/g_mail.webp?v=2" alt="莉亞踮腳把信投進紅色郵筒，阿麗莎抱著一疊信坐在旁邊" width="900" height="619" fetchpriority="high"></div>{signup("../", "letter", "貼好郵票了，就差地址", False)}
+<div id="ask"><div class="hero full"><img src="../img/g_mail.webp?v=2" alt="莉亞踮腳把信投進紅色郵筒，阿麗莎抱著一疊信坐在旁邊" width="900" height="619" fetchpriority="high"></div>{signup("../", "letter", "貼好郵票了，就差地址", False)}
 <h2>明信片長這樣</h2><ul class="pcs">{"".join(sheet(n, "../") for n in LETTERS)}</ul>
 <h2>訂之前想問的</h2><article><h3>會不會一直寄？</h3><p>不會。一週最多一封，沒東西好寫的那週就不寄。</p><h3>會有廣告嗎？</h3><p>現在沒有。以後有店家合作，會在旁邊寫「合作」，一封最多一個。</p><h3>怎麼取消？</h3><p>每封信最下面都有，按兩下就好，不用登入。</p></article></div>
 <div id="act" hidden><button class="btn go big"></button><p class="says" role="status"></p></div>''', typ='website', active='letter')
 for n in LETTERS:
     w, t, k, b = letter(n); i = art(k); W, H = size(i)
     page(f'letter/{n}/', f'{t}｜貓咪明信片第 {n} 張', f'第 {n} 張貓咪明信片，從{w}寄出。', f'''<p class="bc"><a href="../">貓咪明信片</a><span>›</span>第 {n} 張</p><h1>{esc(t)}</h1><p class="mt">從{w}寄出</p>
-<div class="hero"><img src="../../img/{i}.webp?v=2" alt="插畫：莉亞和阿麗莎" width="{W}" height="{H}" fetchpriority="high"></div><article>{b}</article>{signup("../../", f"letter-{n}", "下一張直接寄給你", False)}''', og=f'{URL}og/{k}.jpg', up='../../', active='letter')
+<div class="hero{full(i)}"><img src="../../img/{i}.webp?v=2" alt="插畫：莉亞和阿麗莎" width="{W}" height="{H}" fetchpriority="high"></div><article>{b}</article>{signup("../../", f"letter-{n}", "下一張直接寄給你", False)}''', og=f'{URL}og/{k}.jpg', up='../../', active='letter')
 page('partner/', '跟莉亞和阿麗莎合作｜莉亞和阿麗莎的世界地圖', '有跟貓有關的店、品牌或景點？放上世界地圖、寫進貓咪明信片，或給讀者一組優惠。', f'''<h1>跟莉亞和阿麗莎合作</h1><p class="lead">你有跟貓有關的店、品牌或景點，想讓喜歡貓的人看到，就寫給我們。</p>
 <article><h2>可以怎麼合作</h2>
 <ul class="cards"><li><b>放上地圖</b><span>貓咖啡廳、貓旅宿、貓景點。給我們地址、營業時間和照片。</span></li><li><b>明信片裡的一段</b><span>每週寄給訂閱的人，一封最多放一個合作。</span></li><li><b>文章裡的一段</b><span>貓砂、貓抓板、餵食器、帶貓出門，放在跟你有關的那一篇。</span></li><li><b>給讀者的優惠</b><span>一組優惠碼或專屬連結，有賣出再算。</span></li></ul>

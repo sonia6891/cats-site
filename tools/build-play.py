@@ -15,6 +15,7 @@ col = lambda row, i, l: hans(row[i]) if l == 'zh-hans' else row[i]   # 簡體用
 size = lambda n: Image.open(f'{C}/img/{n}.webp').size
 WORLD = f'{HERE}/../content/world'; have = lambda l, s: os.path.exists(f'{WORLD}/{l}/{s}.html')
 OPEN = json.load(open(HERE + '/open.json')); made = []
+scn = lambda n: 's_' + n if os.path.exists(f'{C}/img/s_{n}.webp') else n
 def pic(up, n, extra=''): W, H = size(n); return f'<img src="{up}img/{n}.webp?v=2" alt="" width="{W}" height="{H}"{extra}>'
 def data(t): return '<script type="application/json" id="t">' + json.dumps(t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
 def js(up, *f): return ''.join(f'<script src="{up}games/{x}.js?v={V}" defer></script>' for x in ('play',) + f)
@@ -151,14 +152,14 @@ ORDER = ['houtong-cat-village', 'tashirojima-cat-island', 'cat-days-around-the-w
 def arts(l): return [s for s in ORDER if s in world(l)]
 def langs_of(s): return {'zh': s + '/', **({'zh-hans': s + '/'} if s in OPEN else {}), **{x: s + '/' for x in ('en', 'ja', 'ko') if have(x, s)}}
 def head(l, s): t = open(f'{WORLD}/{l}/{s}.html', encoding='utf-8').read(); m = re.match(r'<!--\s*(.*?)\|(.*?)\|(.*?)\s*-->\n', t); return m.group(1), m.group(2), m.group(3), t[m.end():]
-def acard(l, x, up): h = head(l, x); return f'<li><a href="{up}{PRE[l]}{x}/"><span class="im">{pic(up, h[2], " loading=lazy")}</span><b>{esc(h[0])}</b></a></li>'
+def acard(l, x, up): h = head(l, x); return f'<li><a href="{up}{PRE[l]}{x}/"><span class="im">{pic(up, scn(h[2]), " loading=lazy")}</span><b>{esc(h[0])}</b></a></li>'
 def talks(s, up, l): return re.sub(r'^([LA])> (.*)$', lambda m: talk(up, m.group(1).lower(), P.T[l]['liya' if m.group(1) == 'L' else 'alisa'], m.group(2)), s, flags=re.M)
 for l in ('en', 'ja', 'ko'):
     for s in arts(l):
-        t, d, im, b = head(l, s); up = '../../'; W, H = size(im); a, _, c = t.replace(': ', '：', 1).partition('：')
+        t, d, im, b = head(l, s); im = scn(im); up = '../../'; W, H = size(im); a, _, c = t.replace(': ', '：', 1).partition('：')
         ld = [{'@context': 'https://schema.org', '@type': 'Article', 'headline': t, 'description': d, 'inLanguage': UI[l]['lang'], 'datePublished': '2026-12-30', 'dateModified': TODAY, 'image': f'{URL}og/{s}.jpg', 'mainEntityOfPage': f'{URL}{PRE[l]}{s}/', 'author': {'@type': 'Organization', 'name': 'Pocket Joy Studio', 'url': 'https://pocketjoystudio.com/'}, 'publisher': {'@type': 'Organization', 'name': 'Pocket Joy Studio', 'url': 'https://pocketjoystudio.com/'}}]
         main = f'''<h1>{esc(a)}{f'<span class="vh">: </span><small>{esc(c)}</small>' if c else ''}</h1><p class="lead">{esc(d)}</p>
-<div class="hero"><img src="{up}img/{im}.webp?v=2" alt="" width="{W}" height="{H}" fetchpriority="high"><a class="btn go" href="{up}{'#@' + s if s in [v[4] for v in P.CATS.values()] else ''}" data-e="to_map">{esc(P.T[l]['onmap'] if s in [v[4] for v in P.CATS.values()] else UI[l]['map'])}</a></div>
+<div class="hero{' full' if im.startswith('s_') else ''}"><img src="{up}img/{im}.webp?v=2" alt="" width="{W}" height="{H}" fetchpriority="high"><a class="btn go" href="{up}{'#@' + s if s in [v[4] for v in P.CATS.values()] else ''}" data-e="to_map">{esc(P.T[l]['onmap'] if s in [v[4] for v in P.CATS.values()] else UI[l]['map'])}</a></div>
 <article>
 {talks(b, up, l)}
 </article>
@@ -173,7 +174,7 @@ for l in ('en', 'ja', 'ko'):
 <h2>{esc(P.T[l]['all'])}</h2><p>{esc(P.T[l]['allp'])}</p><ul class="who">{''.join(f'<li><a href="{up}{PRE[l]}passport/{k}/"><span class="im">{pic(up, P.CATS[k][0], " loading=lazy")}</span><small>{esc(P.T[l]["r"][k][0])}</small><b>{esc(P.T[l]["r"][k][1])}</b></a></li>' for k in P.CATS)}</ul>'''
     made.append(page(ROOT, '', U['title'], U['lead'], main, l, {x: '' for x in ('zh', 'en', 'ja', 'ko')}, og=ogp(f'passport-{l}'), typ='website', active='home', play=True))
 def zcard(l, k, up):
-    h = open(f'{HERE}/../content/zh/{k}.html', encoding='utf-8').readline(); t = re.match(r'<!--\s*(.*?)\|', h).group(1); im = re.search(r'<div class="hero"><img src="\.\./img/([\w-]+)\.webp', open(f'{C}/{k}/index.html', encoding='utf-8').read()).group(1)
+    h = open(f'{HERE}/../content/zh/{k}.html', encoding='utf-8').readline(); t = re.match(r'<!--\s*(.*?)\|', h).group(1); im = re.search(r'<div class="hero[^"]*"><img src="\.\./img/([\w-]+)\.webp', open(f'{C}/{k}/index.html', encoding='utf-8').read()).group(1)
     return f'<li><a href="{up}{PRE[l]}{k}/"><span class="im">{pic(up, im, " loading=lazy")}</span><b>{esc(hans(t) if l == "zh-hans" else t)}</b></a></li>'
 for l in ('zh', 'zh-hans'):
     U, up = UI[l], '../' * (1 + PRE[l].count('/'))
