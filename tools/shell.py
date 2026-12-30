@@ -2,13 +2,13 @@
 import html, json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'play'))
 from games import UI
-URL = 'https://pocketjoystudio.com/catmap/'; V = '2026123101'
+URL = 'https://pocketjoystudio.com/catmap/'; V = '2026123104'
 esc = lambda s: html.escape(s, quote=True)
 from opencc import OpenCC
 _cc = OpenCC('tw2sp')
 FIX = {'莉亚和阿丽莎': '莉亚和阿丽莎', '計算機': '计算机', '信息': '消息'}
 def hans(x):
-    if isinstance(x, str): return _cc.convert(x)
+    if isinstance(x, str): return _cc.convert(x).replace('牠', '它')
     if isinstance(x, dict): return {k: hans(v) for k, v in x.items()}
     if isinstance(x, (list, tuple)): return type(x)(hans(v) for v in x)
     return x
