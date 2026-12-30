@@ -20,7 +20,9 @@ def data(t): return '<script type="application/json" id="t">' + json.dumps(t, en
 def js(up, *f): return ''.join(f'<script src="{up}games/{x}.js?v={V}" defer></script>' for x in ('play',) + f)
 def ogp(k): return f'{URL}og/play/{k}.jpg?v=3' if os.path.exists(f'{C}/og/play/{k}.jpg') else URL + 'og.jpg?v=2'
 def app(l, up): t = GM.AGE[l]['app']; return f'<a class="app" href="https://remindcat.pocketjoystudio.com/?from=catmap" target="_blank" rel="noopener" data-e="app"><img src="{up}../assets/icons/remindcat.webp" alt="" width="54" height="54" loading="lazy"><span>{esc(t)}</span></a>'
-GAMES = [('where/', 'hero', lambda l: WH.T[l]['title']), ('choir/', 'la_choir', lambda l: CH.T[l]['title']), ('passport/', 'sukjong', lambda l: P.T[l]['title']), ('can-cats-eat/', 'italy', lambda l: EA.T[l]['title']), ('pet/', None, lambda l: GM.PET[l]['title']), ('cat-names/', 'kishi', lambda l: NM.T[l]['title']), ('cat-age/', 'la_age0', lambda l: GM.AGE[l]['title'])]
+GAMES = [('where/', 'g_post', lambda l: WH.T[l]['title']), ('choir/', 'la_choir', lambda l: CH.T[l]['title']), ('passport/', 'g_pass', lambda l: P.T[l]['title']), ('can-cats-eat/', 'g_eat', lambda l: EA.T[l]['title']), ('pet/', None, lambda l: GM.PET[l]['title']), ('cat-names/', 'g_name', lambda l: NM.T[l]['title']), ('cat-age/', 'la_age0', lambda l: GM.AGE[l]['title'])]
+# 新年前後才出現的入口（p.js 看日期決定要不要打開）
+def nyb(l, up): W, H = size('g_ny'); return f'<a class="nyb" hidden href="{up}{PRE[l]}choir/"><img src="{up}img/g_ny.webp" alt="" width="{W}" height="{H}"><b>{esc(CH.T[l]["seas"]["ny"]["h"])}</b></a>'
 def games(l, up, skip=''):
     o = ''
     for p, n, t in GAMES:
@@ -165,7 +167,7 @@ for l in ('en', 'ja', 'ko'):
         ks = re.findall(r'data-w="(\w+)"', b); sc = data({'up': up, 'alisa': P.T[l]['alisa'], 'w': {k: WG.W[l][k] for k in ks}}) + js(up, 'w') if ks else ''
         made.append(page(ROOT, s + '/', t, d, main, l, langs_of(s), ld, og=ogp(f'{s}-{l}'), active='read', play=True, scripts=sc))
     U = UI[l]; up = '../'
-    main = f'''<h1>{esc(U['h1'])}</h1><p class="lead">{esc(U['lead'])}</p>{games(l, up)}
+    main = f'''<h1>{esc(U['h1'])}</h1><p class="lead">{esc(U['lead'])}</p>{nyb(l, up)}{games(l, up)}
 <a class="sheetmap" href="../"><img src="../../assets/img/catmap-s.webp?v=2" alt="{esc(U['map'])}" width="720" height="393" loading="lazy"><span class="btn go">{esc(U['map'])}</span></a><p class="mt">{esc(U['mapnote'])}</p>
 <h2 id="read">{esc(U['read'])}</h2><ul class="list">{''.join(acard(l, x, up) for x in arts(l))}</ul>
 <h2>{esc(P.T[l]['all'])}</h2><p>{esc(P.T[l]['allp'])}</p><ul class="who">{''.join(f'<li><a href="{up}{PRE[l]}passport/{k}/"><span class="im">{pic(up, P.CATS[k][0], " loading=lazy")}</span><small>{esc(P.T[l]["r"][k][0])}</small><b>{esc(P.T[l]["r"][k][1])}</b></a></li>' for k in P.CATS)}</ul>'''
@@ -175,7 +177,7 @@ def zcard(l, k, up):
     return f'<li><a href="{up}{PRE[l]}{k}/"><span class="im">{pic(up, im, " loading=lazy")}</span><b>{esc(hans(t) if l == "zh-hans" else t)}</b></a></li>'
 for l in ('zh', 'zh-hans'):
     U, up = UI[l], '../' * (1 + PRE[l].count('/'))
-    made.append(page(ROOT, 'play/', U['title'] + '｜' + U['site'], U['lead'] + P.T[l]['desc'], f'<h1>{esc(U["h1"])}</h1><p class="lead">{esc(U["lead"])}</p>{games(l, up)}<h2 id="read">{esc(hans('文章裡也可以玩')) if l == 'zh-hans' else '文章裡也可以玩'}</h2><ul class="list">{''.join(zcard(l, k, up) for k in ['houtong-cat-village', 'night-shift-feeder', 'maneki-neko-legend', 'cat-days-around-the-world'] + ([k for k in OPEN if k not in ('houtong-cat-village', 'night-shift-feeder', 'maneki-neko-legend', 'cat-days-around-the-world')] if l == 'zh-hans' else []))}</ul>', l, {x: 'play/' for x in ('zh', 'zh-hans')}, og=ogp(f'passport-{l}'), typ='website', active='play', play=True))
+    made.append(page(ROOT, 'play/', U['title'] + '｜' + U['site'], U['lead'] + P.T[l]['desc'], f'<h1>{esc(U["h1"])}</h1><p class="lead">{esc(U["lead"])}</p>{nyb(l, up)}{games(l, up)}<h2 id="read">{esc(hans('文章裡也可以玩')) if l == 'zh-hans' else '文章裡也可以玩'}</h2><ul class="list">{''.join(zcard(l, k, up) for k in ['houtong-cat-village', 'night-shift-feeder', 'maneki-neko-legend', 'cat-days-around-the-world'] + ([k for k in OPEN if k not in ('houtong-cat-village', 'night-shift-feeder', 'maneki-neko-legend', 'cat-days-around-the-world')] if l == 'zh-hans' else []))}</ul>', l, {x: 'play/' for x in ('zh', 'zh-hans')}, og=ogp(f'passport-{l}'), typ='website', active='play', play=True))
 for l in LANGS:   # 加到手機主畫面：打開就是當天的題目
     json.dump({'name': WH.T[l]['h1'], 'short_name': {'zh': '貓在哪裡', 'zh-hans': '猫在哪里', 'en': 'Where Cats', 'ja': 'どこ猫', 'ko': '어디냥'}[l], 'lang': UI[l]['lang'], 'start_url': f'../{PRE[l]}where/?from=home', 'scope': '../', 'display': 'standalone', 'background_color': '#fff3dc', 'theme_color': '#fff3dc', 'icons': [{'src': f'icon-{z}.png', 'sizes': f'{z}x{z}', 'type': 'image/png', 'purpose': 'any maskable'} for z in (192, 512)]}, open(f'{C}/games/app-{l}.webmanifest', 'w', encoding='utf-8'), ensure_ascii=False)
 sm = open(ROOT + '/sitemap.xml', encoding='utf-8').read(); sm = re.sub(r'  <url><loc>https://pocketjoystudio\.com/catmap/(?:(?:en|ja|ko|zh-hans)/|passport/|pet/|cat-age/|play/|where/|choir/|can-cats-eat/|cat-names/).*?</url>\n', '', sm)

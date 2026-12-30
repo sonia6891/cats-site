@@ -79,7 +79,7 @@ def scripts(s, up, l='zh'):   # 文章裡有 data-w 的才載入小互動
     return '<script type="application/json" id="t">' + json.dumps(hans(t) if l == 'zh-hans' else t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>' + ''.join(f'<script src="{up}games/{x}.js?v={shell.V}" defer></script>' for x in ('play', 'w'))
 def also(up):   # 文章底下的遊戲入口
     im = lambda n: f'<img src="{up}{n}" alt="" loading="lazy">'
-    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/hero.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/italy.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/la_choir.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('passport/', 'img/sukjong.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？')]) + '</ul>'
+    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/g_post.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/g_eat.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/la_choir.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('passport/', 'img/g_pass.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？')]) + '</ul>'
 def alts(k): return {'zh': f'{k}/', **({'zh-hans': f'{k}/'} if k in OPEN else {}), **{l: f'{k}/' for l in ('en', 'ja', 'ko') if os.path.exists(f'{WORLD}/{l}/{k}.html')}}
 def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='article', up='../', active='', play=False, alts=None, scripts=''):
     shell.page(ROOT, path, title, desc, main, 'zh', alts, ld, robots, og, typ, active, play, scripts)
@@ -130,7 +130,7 @@ def sheet(n, up):
     w, t, k, _ = letter(n); i = art(k); W, H = size(i)
     return f'<li><a class="pc" href="{up}letter/{n}/"><span class="im"><img src="{up}img/{i}.webp?v=2" alt="" width="{W}" height="{H}" loading="lazy"></span><span class="tx"><small>第 {n} 張・{w}</small><b>{esc(t)}</b><u>翻過來看</u></span></a></li>'
 page('letter/', '每週一張貓咪明信片｜莉亞和阿麗莎的世界地圖', '一週最多一封信：一個有貓的地方、一個貓故事、一張莉亞和阿麗莎的插畫。', f'''<h1 id="h">每週一張貓咪明信片</h1><p class="lead" id="ld">每封信有三樣東西：一個有貓的地方、一個你可能沒聽過的貓故事，還有一張莉亞和阿麗莎的插畫。</p>
-<div id="ask">{signup("../", "letter", "貼好郵票了，就差地址", False)}
+<div id="ask"><div class="hero"><img src="../img/g_mail.webp?v=2" alt="莉亞踮腳把信投進紅色郵筒，阿麗莎抱著一疊信坐在旁邊" width="900" height="619" fetchpriority="high"></div>{signup("../", "letter", "貼好郵票了，就差地址", False)}
 <h2>明信片長這樣</h2><ul class="pcs">{"".join(sheet(n, "../") for n in LETTERS)}</ul>
 <h2>訂之前想問的</h2><article><h3>會不會一直寄？</h3><p>不會。一週最多一封，沒東西好寫的那週就不寄。</p><h3>會有廣告嗎？</h3><p>現在沒有。以後有店家合作，會在旁邊寫「合作」，一封最多一個。</p><h3>怎麼取消？</h3><p>每封信最下面都有，按兩下就好，不用登入。</p></article></div>
 <div id="act" hidden><button class="btn go big"></button><p class="says" role="status"></p></div>''', typ='website', active='letter')
