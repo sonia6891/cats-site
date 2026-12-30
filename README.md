@@ -26,3 +26,14 @@
 - 重做網頁：`python3 tools/build-catmap.py ../pocketjoystudio-site && python3 tools/build-play.py ../pocketjoystudio-site`（順序不能反；要 `pip install opencc-python-reimplemented pillow`）。改了程式或樣式，把 `tools/shell.py` 的 `V` 往上加。
 - 同畫風的其他貓：`tools/paint/`。`cats.py` 用莉亞、阿麗莎的原畫換毛色、花紋、眼睛，`scenes.py` 拼場景和道具（圖檔開頭是 `la_`），`liya.py` 是補好臉頰的莉亞。不要改莉亞和阿麗莎的長相。`restyle.py` 把故事貓（`tl_`）和品種貓（`br_`）換成同一套眼睛、腮紅和紙的顆粒。日文名字一律寫「リア」「アリサ」。
 - 分享圖：`tools/og-articles.py`、`tools/og-play.py`，標題改了才要重做。
+- `content/play/work.py`：「你上班是哪一種貓？」（`work-cat/`），跟護照同一支 `games/passport.js`。圖是 `img/w_*.webp`，結果頁接到班表 App。只重做它的分享圖：`python3 tools/og-play.py work`。
+- 文章裡放 App：`tools/build-catmap.py` 的 `APPS`，一篇最多一個，要真的用得到。
+
+## 開一篇新文章
+
+1. 底稿在 `content/articles/<代號>.md`，還沒開放的在網站上是 `noindex`。先查證：每個數字、日期、價格、交通、健康說法都要找到原始來源（官網、政府、獸醫學會或醫院）。找不到來源的句子就刪掉。
+2. 寫成 `content/zh/<代號>.html`：第一行 `<!-- 標題|說明|分類|分鐘 -->`，`L>` 莉亞說話，`A>` 阿麗莎說話。短句、像在跟朋友講話，看 `night-shift-feeder.html` 的寫法。
+3. 有海外的人會搜的題目，加 `content/world/en/<代號>.html`（第一行 `<!-- 標題|說明|圖檔名 -->`），再看要不要 ja、ko。
+4. `tools/build-catmap.py`：`OPEN.update` 加一行 `'<代號>': '日期'`；`ART.update` 指定圖（沒有自己的圖才加）。大改舊文章也把日期寫進去。
+5. 重做網頁（見上面），再跑 `tools/og-articles.py`、`tools/og-play.py <代號>` 做分享圖，最後再重做一次網頁。
+6. 檢查：網站裡沒有斷掉的連結、360 寬的手機畫面不會超出、沒有程式錯誤，才推上去。

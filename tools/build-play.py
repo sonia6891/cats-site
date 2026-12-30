@@ -5,10 +5,10 @@
 import json, os, re, sys
 from datetime import date
 ROOT = sys.argv[1].rstrip('/'); C = ROOT + '/catmap'; TODAY = date.today().isoformat(); HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE); from shell import *; import passport as P, games as GM, widgets as WG, where as WH, choir as CH, eat as EA, names as NM, trip as TR
+sys.path.insert(0, HERE); from shell import *; import passport as P, games as GM, widgets as WG, where as WH, choir as CH, eat as EA, names as NM, trip as TR, work as WK
 from PIL import Image
 NN = {l: len({x for g in t['L'] for x in g[3]}) for l, t in NM.T.items()}; NN['zh-hans'] = NN['zh']
-for D in (P.T, GM.PET, GM.AGE, WH.T, CH.T, EA.T, NM.T, TR.T, TR.OPT): D['zh-hans'] = hans(D['zh'])
+for D in (P.T, GM.PET, GM.AGE, WH.T, CH.T, EA.T, NM.T, TR.T, TR.OPT, WK.T): D['zh-hans'] = hans(D['zh'])
 for l in NM.T: NM.T[l] = {**NM.T[l], 'title': NM.T[l]['title'].replace('{n}', str(NN[l]))}
 for l in EA.T: EA.T[l] = {**EA.T[l], 'title': EA.T[l]['title'].replace('{n}', str(len(EA.ROWS)))}
 col = lambda row, i, l: hans(row[i]) if l == 'zh-hans' else row[i]   # 簡體用繁體那一欄轉
@@ -21,7 +21,7 @@ def data(t): return '<script type="application/json" id="t">' + json.dumps(t, en
 def js(up, *f): return ''.join(f'<script src="{up}games/{x}.js?v={V}" defer></script>' for x in ('play',) + f)
 def ogp(k): return f'{URL}og/play/{k}.jpg?v=3' if os.path.exists(f'{C}/og/play/{k}.jpg') else URL + 'og.jpg?v=2'
 def app(l, up): t = GM.AGE[l]['app']; return f'<a class="app" href="https://remindcat.pocketjoystudio.com/?from=catmap" target="_blank" rel="noopener" data-e="app"><img src="{up}../assets/icons/remindcat.webp" alt="" width="54" height="54" loading="lazy"><span>{esc(t)}</span></a>'
-GAMES = [('trip/', 'g_trip', lambda l: TR.T[l]['title']), ('where/', 'g_post', lambda l: WH.T[l]['title']), ('choir/', 'la_choir', lambda l: CH.T[l]['title']), ('passport/', 'g_pass', lambda l: P.T[l]['title']), ('can-cats-eat/', 'g_eat', lambda l: EA.T[l]['title']), ('pet/', 's_petme', lambda l: GM.PET[l]['title']), ('cat-names/', 'g_name', lambda l: NM.T[l]['title']), ('cat-age/', 's_age', lambda l: GM.AGE[l]['title'])]
+GAMES = [('trip/', 'g_trip', lambda l: TR.T[l]['title']), ('where/', 'g_post', lambda l: WH.T[l]['title']), ('choir/', 'la_choir', lambda l: CH.T[l]['title']), ('work-cat/', 'g_work', lambda l: WK.T[l]['title']), ('passport/', 'g_pass', lambda l: P.T[l]['title']), ('can-cats-eat/', 'g_eat', lambda l: EA.T[l]['title']), ('pet/', 's_petme', lambda l: GM.PET[l]['title']), ('cat-names/', 'g_name', lambda l: NM.T[l]['title']), ('cat-age/', 's_age', lambda l: GM.AGE[l]['title'])]
 # 新年前後才出現的入口（p.js 看日期決定要不要打開）
 def nyb(l, up): W, H = size('g_ny'); return f'<a class="nyb" hidden href="{up}{PRE[l]}choir/"><img src="{up}img/g_ny.webp" alt="" width="{W}" height="{H}"><b>{esc(CH.T[l]["seas"]["ny"]["h"])}</b></a>'
 def games(l, up, skip=''):
@@ -59,6 +59,32 @@ for l in LANGS:
 <h2>{esc(U['more'])}</h2>{games(l, up3, 'passport/')}'''
         page(ROOT, f'passport/{k}/', T['rtitle'].format(j=j, c=c) + (f'｜{T["h1"]}' if l != 'en' else ''), f'{tag} {d}'[:150], main, l, {x: f'passport/{k}/' for x in LANGS}, og=ogp(f'{k}-{l}'), robots='noindex,follow', active='play' if l[:2] == 'zh' else 'home', play=True, wide=w,
                          scripts=data({**keep, 'cats': cats, 'me': k, 'al': al, 'alisa': T['alisa'], 'up': up3, 'path': PRE[l] + 'passport'}) + js(up3, 'passport'))   # 結果頁給人分享用，不給搜尋引擎收，讓它先收重要的頁
+    # 你上班是哪一種貓？跟護照同一套程式，結果頁接到「喵的，又要上班了」
+    T = WK.T[l]; alts = {x: 'work-cat/' for x in LANGS}; shift = 'https://meowshift.pocketjoystudio.com/' + {'en': 'en/', 'ja': 'ja/', 'ko': 'ko/'}.get(l, '') + '?from=catmap'
+    wc = {k: dict(c=T['r'][k][0], j=T['r'][k][1], t=T['r'][k][2], d=T['r'][k][3], ban=T['r'][k][5], im=v[0], v=v[1], b=WK.BIAS[k], best=v[2], clash=v[3]) for k, v in WK.CATS.items()}
+    keepw = {**{k: T[k] for k in keep}, 'file': 'cat-badge-'}
+    def wcard(k, up2, lab=''): return f'<li><a href="{up2}{PRE[l]}work-cat/{k}/"><span class="im sq">{pic(up2, WK.CATS[k][0], " loading=lazy")}</span><small>{esc(lab or wc[k]["c"])}</small><b>{esc(wc[k]["j"])}</b></a></li>'
+    main = f'''<h1>{esc(T['h1'])}</h1><p class="lead">{esc(T['lead'])}</p>
+<div class="desk" id="desk"><span class="sg" aria-hidden="true">{esc(T['pass_'])}</span><img src="{up}games/alisa.webp" alt="{esc(T['alisa'])}" width="426" height="662"><span class="bub" role="status">{esc(T['says'][1])}</span></div>
+<div class="q" id="card"><div class="in"><p class="friend" id="friend" hidden></p><label>{esc(T['nick'])}<input type="text" id="nick" maxlength="16" autocomplete="off"></label><button class="btn go big" id="start">{esc(T['start'])}</button></div></div>
+<h2>{esc(T['all'])}</h2><p>{esc(T['allp'])}</p><ul class="who">{''.join(wcard(k, up) for k in wc)}</ul>
+<h2>{esc(U['more'])}</h2>{games(l, up, 'work-cat/')}'''
+    ld = [{'@context': 'https://schema.org', '@type': 'Quiz', 'name': T['title'], 'description': T['desc'], 'inLanguage': U['lang'], 'url': f'{URL}{PRE[l]}work-cat/', 'isAccessibleForFree': True}]
+    made.append(page(ROOT, 'work-cat/', T['title'], T['desc'], main, l, alts, ld, og=ogp(f'work-{l}'), typ='website', active='play' if l[:2] == 'zh' else 'home', play=True, wide=w, scripts=data({**keepw, 'cats': wc, 'q': T['q'], 'pts': WK.PTS}) + js(up, 'passport')))
+    for k, (im, v, best, clash) in WK.CATS.items():
+        c, j, tag, d, ok, ban, use, li, al = T['r'][k]
+        main = f'''<h1 class="vh">{esc(T['rtitle'].format(j=j, c=c))}</h1>
+<div class="pp wk"><div class="bar"><span>{esc(T['pass_'])}</span><span aria-hidden="true">🐾</span></div><div class="top2"><div class="ph">{pic(up3, im)}</div><dl><div><dt>{esc(T['name'])}</dt><dd id="nm">{esc(T['anon'])}</dd></div><div><dt>{esc(T['nat'])}</dt><dd>{esc(c)}</dd></div><div><dt>{esc(T['job'])}</dt><dd>{esc(j)}</dd></div></dl></div>
+<p class="tag">{esc(tag)}</p><p class="ds">{esc(d)}</p><dl class="two"><div><dt>{esc(T['ok'])}</dt><dd>{esc(ok)}</dd></div><div><dt>{esc(T['ban'])}</dt><dd>{esc(ban)}</dd></div></dl><div class="st" aria-hidden="true">{esc(T['granted'])}<small>🐾 CAT</small></div></div>
+{talk(up3, 'l', T['liya'], li)}{talk(up3, 'a', T['alisa'], al)}
+<div class="vs" id="vs" hidden><p class="n">{esc(T['fit'])}</p><b></b><p class="x"></p><p class="m"></p></div>
+<div class="acts" id="mineA" hidden><button class="btn go" id="save">{esc(T['save'])}</button><button class="btn" id="send">{esc(T['send'])}</button><a class="btn" href="../">{esc(T['again'])}</a></div>
+<div class="acts" id="youA"><a class="btn go big" href="../?with={k}">{esc(T['you'])}</a></div>
+<a class="app wk" href="{shift}" target="_blank" rel="noopener" data-e="app"><img src="{up3}../assets/icons/meowshift.webp" alt="" width="54" height="54" loading="lazy"><span><small>{esc(T['app'])}</small><b>{esc(use)}</b><small>{esc(T['appb'])}</small><u>{esc(T['appgo'])}</u></span></a>
+<ul class="who two2">{wcard(best, up3, T['best'])}{wcard(clash, up3, T['clash'])}</ul>
+<h2>{esc(U['more'])}</h2>{games(l, up3, 'work-cat/')}'''
+        page(ROOT, f'work-cat/{k}/', T['rtitle'].format(j=j, c=c) + (f'｜{T["h1"]}' if l != 'en' else ''), f'{tag} {d}'[:150], main, l, {x: f'work-cat/{k}/' for x in LANGS}, og=ogp(f'work-{k}-{l}'), robots='noindex,follow', active='play' if l[:2] == 'zh' else 'home', play=True, wide=w,
+                         scripts=data({**keepw, 'cats': wc, 'me': k, 'al': al, 'alisa': T['alisa'], 'up': up3, 'path': PRE[l] + 'work-cat'}) + js(up3, 'passport'))
     T = GM.PET[l]; keepp = {k: T[k] for k in T if k not in ('title', 'desc', 'why', 'whyt', 'src')}
     main = f'''<h1 id="h1">{esc(T['h1'])}</h1><p class="lead" id="ld">{esc(T['lead'])}</p>
 <div class="yard" id="yard"><div class="rug"></div><div class="cat" id="cat" data-m="calm" role="img" aria-label="{esc(P.T[l]['alisa'])}"></div><div class="sec"><span id="sec" aria-live="off">0.0</span><small>{esc(T['sec'])}</small></div><div class="bst" id="bst"></div><div class="tip" id="tip" role="status"></div>
@@ -202,6 +228,6 @@ for l in ('zh', 'zh-hans'):
     made.append(page(ROOT, 'play/', U['title'] + '｜' + U['site'], U['lead'] + P.T[l]['desc'], f'<h1>{esc(U["h1"])}</h1><p class="lead">{esc(U["lead"])}</p>{nyb(l, up)}{games(l, up)}<h2 id="read">{esc(hans('文章裡也可以玩')) if l == 'zh-hans' else '文章裡也可以玩'}</h2><ul class="list">{''.join(zcard(l, k, up) for k in ['houtong-cat-village', 'night-shift-feeder', 'maneki-neko-legend', 'cat-days-around-the-world'] + ([k for k in OPEN if k not in ('houtong-cat-village', 'night-shift-feeder', 'maneki-neko-legend', 'cat-days-around-the-world')] if l == 'zh-hans' else []))}</ul>', l, {x: 'play/' for x in ('zh', 'zh-hans')}, og=ogp(f'passport-{l}'), typ='website', active='play', play=True))
 for l in LANGS:   # 加到手機主畫面：打開就是當天的題目
     json.dump({'name': WH.T[l]['h1'], 'short_name': {'zh': '貓在哪裡', 'zh-hans': '猫在哪里', 'en': 'Where Cats', 'ja': 'どこ猫', 'ko': '어디냥'}[l], 'lang': UI[l]['lang'], 'start_url': f'../{PRE[l]}where/?from=home', 'scope': '../', 'display': 'standalone', 'background_color': '#fff3dc', 'theme_color': '#fff3dc', 'icons': [{'src': f'icon-{z}.png', 'sizes': f'{z}x{z}', 'type': 'image/png', 'purpose': 'any maskable'} for z in (192, 512)]}, open(f'{C}/games/app-{l}.webmanifest', 'w', encoding='utf-8'), ensure_ascii=False)
-sm = open(ROOT + '/sitemap.xml', encoding='utf-8').read(); sm = re.sub(r'  <url><loc>https://pocketjoystudio\.com/catmap/(?:(?:en|ja|ko|zh-hans)/|passport/|pet/|cat-age/|play/|where/|trip/|choir/|can-cats-eat/|cat-names/).*?</url>\n', '', sm)
+sm = open(ROOT + '/sitemap.xml', encoding='utf-8').read(); sm = re.sub(r'  <url><loc>https://pocketjoystudio\.com/catmap/(?:(?:en|ja|ko|zh-hans)/|passport/|work-cat/|pet/|cat-age/|play/|where/|trip/|choir/|can-cats-eat/|cat-names/).*?</url>\n', '', sm)
 made += [f'{URL}zh-hans/{k}/' for k in OPEN if os.path.exists(f'{C}/zh-hans/{k}/index.html')]
 open(ROOT + '/sitemap.xml', 'w', encoding='utf-8').write(sm.replace('</urlset>', ''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in dict.fromkeys(made)) + '</urlset>')); print(len(set(made)), 'pages')

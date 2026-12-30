@@ -8,6 +8,8 @@ ROOT = sys.argv[1].rstrip('/'); C = ROOT + '/catmap'; URL = 'https://pocketjoyst
 OPEN = {k: '2026-12-30' for k in ['houtong-cat-village', 'japan-cat-spots', 'tashirojima-cat-island', 'cat-days-around-the-world', 'cat-litter-types',
         'night-shift-feeder', 'renting-with-cats', 'new-cat-checklist', 'ragdoll-cat', 'british-shorthair',
         'cat-care-when-traveling', 'maneki-neko-legend', 'mixed-breed-cats', 'cat-scratcher-guide']}
+OPEN.update({   # 之後開放或大改的文章，一篇一行：'文章代號': '日期'（日期會寫進網站地圖）
+})
 LET = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'letters')   # 寄過的明信片網頁版：1.html、2.html…，第一行註解是「地點|標題|文章代號」
 A = json.load(open(C + '/articles.json', encoding='utf-8'))
 ms = open(C + '/articles-meta.js', encoding='utf-8').read(); D = json.JSONDecoder()
@@ -83,7 +85,14 @@ def scripts(s, up, l='zh'):   # 文章裡有 data-w 的才載入小互動
     return '<script type="application/json" id="t">' + json.dumps(hans(t) if l == 'zh-hans' else t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>' + ''.join(f'<script src="{up}games/{x}.js?v={shell.V}" defer></script>' for x in ('play', 'w'))
 def also(up):   # 文章底下的遊戲入口
     im = lambda n: f'<img src="{up}{n}" alt="" loading="lazy">'
-    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/g_post.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/g_eat.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/la_choir.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('passport/', 'img/g_pass.webp?v=2', '貓咪護照', '你上輩子是哪一國的貓？')]) + '</ul>'
+    return f'<h2>休息一下，玩一個</h2><ul class="list">' + ''.join(f'<li><a href="{up}{p}"><span class="im">{im(i)}</span><b>{t}</b><small>{d}</small></a></li>' for p, i, t, d in [('where/', 'img/g_post.webp?v=2', '她們今天在哪裡？', '每天一題，看圖猜國家'), ('can-cats-eat/', 'img/g_eat.webp?v=2', '貓可以吃這個嗎？', '打字就查得到'), ('choir/', 'img/la_choir.webp?v=2', '貓咪合唱團', '寄一張喵喵唱的生日卡'), ('work-cat/', 'img/g_work.webp?v=2', '你上班是哪一種貓？', '八題，領一張貓咪員工證')]) + '</ul>'
+APPS = {   # 文章代號: (圖示, 連結, 一句話, 說明)。只放真的用得到的那一個
+    'night-shift-feeder': ('meowshift', 'https://meowshift.pocketjoystudio.com/?from=catmap', '鬧鐘跟著班表走，上大夜那天，早上不會亂叫你。', '「喵的，又要上班了」是我們做的班表 App。前七天完整功能免費體驗，不用先付款。'),
+    'new-cat-checklist': ('remindcat', 'https://remindcat.pocketjoystudio.com/?from=catmap', '打疫苗、驅蟲、買貓砂的日子，讓它提醒你。', '「喵！別忘了！」是我們做的提醒 App。'),
+}
+def appcard(k):
+    if k not in APPS: return ''
+    i, h, b, t = APPS[k]; return f'<a class="app wk" href="{h}" target="_blank" rel="noopener" data-e="app"><img src="../../assets/icons/{i}.webp" alt="" width="54" height="54" loading="lazy"><span><b>{b}</b><small>{t}</small><u>看看這個 App</u></span></a>'
 def alts(k): return {'zh': f'{k}/', **({'zh-hans': f'{k}/'} if k in OPEN else {}), **{l: f'{k}/' for l in ('en', 'ja', 'ko') if os.path.exists(f'{WORLD}/{l}/{k}.html')}}
 def page(path, title, desc, main, ld=(), robots='', og=URL + 'og.jpg?v=2', typ='article', up='../', active='', play=False, alts=None, scripts=''):
     shell.page(ROOT, path, title, desc, main, 'zh', alts, ld, robots, og, typ, active, play, scripts)
@@ -115,13 +124,14 @@ for k, (title, cat, desc, mins) in META.items():
 <article>
 {s}
 </article>
+{appcard(k)}
 <div class="share"><span>傳給也愛貓的人</span><a class="btn" href="https://social-plugins.line.me/lineit/share?url={u}%3Ffrom%3Dline" target="_blank" rel="noopener" data-e="share">LINE</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u={u}%3Ffrom%3Dfacebook" target="_blank" rel="noopener" data-e="share">Facebook</a><a class="btn" href="https://www.threads.com/intent/post?text={esc(title.split('：')[0])}%20{u}%3Ffrom%3Dthreads" target="_blank" rel="noopener" data-e="share">Threads</a><button class="btn" data-copy="{u}">複製連結</button></div>
 {signup('../', k)}
 <h2 class="rl">接著看</h2><ul class="list">{''.join(card(x, '../') for x in rel)}</ul>'''
     main = main.replace('<h2 class="rl">接著看</h2>', also('../') + '<h2 class="rl">接著看</h2>')
     page(f'{k}/', f'{title}｜莉亞和阿麗莎的世界地圖', desc, main, ld, '' if ok else 'noindex', og, play=True, alts=alts(k) if ok else None, scripts=scripts(s, '../'))
     if ok:   # 簡體版：同一篇轉字，連到簡體有的頁，其他連回繁體
-        m2 = re.sub(r'<section class="post".*?</section>', '', main, flags=re.S); keep = set(OPEN) | {'passport', 'pet', 'cat-age', 'play'}
+        m2 = re.sub(r'<section class="post".*?</section>', '', main, flags=re.S); keep = set(OPEN) | {'passport', 'pet', 'cat-age', 'play', 'work-cat', 'where', 'can-cats-eat', 'choir'}
         m2 = re.sub(r'(href|src)="\.\./([^"]*)"', lambda m: m.group(0) if m.group(1) == 'href' and m.group(2).split('/')[0] in keep else f'{m.group(1)}="../../{m.group(2)}"', m2).replace(u, f'{URL}zh-hans/{k}/')
         shell.page(ROOT, f'{k}/', hans(f'{title}｜莉亞和阿麗莎的世界地圖'), hans(desc), hans(m2), 'zh-hans', alts(k), [{**ld[0], 'headline': hans(title), 'description': hans(desc), 'inLanguage': 'zh-Hans', 'mainEntityOfPage': f'{URL}zh-hans/{k}/'}], '', og, 'article', 'articles', True, scripts(s, '../../', 'zh-hans'))
 
