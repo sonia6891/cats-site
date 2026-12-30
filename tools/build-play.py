@@ -57,8 +57,8 @@ for l in LANGS:
 <section class="fact"><h2>{esc(T['real'])}</h2><p>{esc(fact)}</p><a class="btn" href="{up3}#@{art}" data-e="to_map">{esc(T['onmap'])}</a>{f'<a class="btn" href="{st}">{esc(T["story"])}</a>' if st else ''}</section>
 <ul class="who two2">{card(best, up3, T['best'])}{card(clash, up3, T['clash'])}</ul>
 <h2>{esc(U['more'])}</h2>{games(l, up3, 'passport/')}'''
-        made.append(page(ROOT, f'passport/{k}/', T['rtitle'].format(j=j, c=c) + (f'｜{T["h1"]}' if l != 'en' else ''), f'{tag} {d}'[:150], main, l, {x: f'passport/{k}/' for x in LANGS}, og=ogp(f'{k}-{l}'), active='play' if l[:2] == 'zh' else 'home', play=True, wide=w,
-                         scripts=data({**keep, 'cats': cats, 'me': k, 'al': al, 'alisa': T['alisa'], 'up': up3, 'path': PRE[l] + 'passport'}) + js(up3, 'passport')))
+        page(ROOT, f'passport/{k}/', T['rtitle'].format(j=j, c=c) + (f'｜{T["h1"]}' if l != 'en' else ''), f'{tag} {d}'[:150], main, l, {x: f'passport/{k}/' for x in LANGS}, og=ogp(f'{k}-{l}'), robots='noindex,follow', active='play' if l[:2] == 'zh' else 'home', play=True, wide=w,
+                         scripts=data({**keep, 'cats': cats, 'me': k, 'al': al, 'alisa': T['alisa'], 'up': up3, 'path': PRE[l] + 'passport'}) + js(up3, 'passport'))   # 結果頁給人分享用，不給搜尋引擎收，讓它先收重要的頁
     T = GM.PET[l]; keepp = {k: T[k] for k in T if k not in ('title', 'desc', 'why', 'whyt', 'src')}
     main = f'''<h1 id="h1">{esc(T['h1'])}</h1><p class="lead" id="ld">{esc(T['lead'])}</p>
 <div class="yard" id="yard"><div class="rug"></div><div class="cat" id="cat" data-m="calm" role="img" aria-label="{esc(P.T[l]['alisa'])}"></div><div class="sec"><span id="sec" aria-live="off">0.0</span><small>{esc(T['sec'])}</small></div><div class="bst" id="bst"></div><div class="tip" id="tip" role="status"></div>
