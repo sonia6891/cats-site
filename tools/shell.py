@@ -2,7 +2,7 @@
 import html, json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'play'))
 from games import UI
-URL = 'https://pocketjoystudio.com/catmap/'; V = '2026123104'
+URL = 'https://pocketjoystudio.com/catmap/'; V = '2026123105'
 esc = lambda s: html.escape(s, quote=True)
 from opencc import OpenCC
 _cc = OpenCC('tw2sp')
