@@ -18,7 +18,7 @@ OPEN = json.load(open(HERE + '/open.json')); made = []
 def pic(up, n, extra=''): W, H = size(n); return f'<img src="{up}img/{n}.webp?v=2" alt="" width="{W}" height="{H}"{extra}>'
 def data(t): return '<script type="application/json" id="t">' + json.dumps(t, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '</script>'
 def js(up, *f): return ''.join(f'<script src="{up}games/{x}.js?v={V}" defer></script>' for x in ('play',) + f)
-def ogp(k): return f'{URL}og/play/{k}.jpg' if os.path.exists(f'{C}/og/play/{k}.jpg') else URL + 'og.jpg?v=2'
+def ogp(k): return f'{URL}og/play/{k}.jpg?v=3' if os.path.exists(f'{C}/og/play/{k}.jpg') else URL + 'og.jpg?v=2'
 def app(l, up): t = GM.AGE[l]['app']; return f'<a class="app" href="https://remindcat.pocketjoystudio.com/?from=catmap" target="_blank" rel="noopener" data-e="app"><img src="{up}../assets/icons/remindcat.webp" alt="" width="54" height="54" loading="lazy"><span>{esc(t)}</span></a>'
 GAMES = [('where/', 'hero', lambda l: WH.T[l]['title']), ('choir/', 'la_choir', lambda l: CH.T[l]['title']), ('passport/', 'sukjong', lambda l: P.T[l]['title']), ('can-cats-eat/', 'italy', lambda l: EA.T[l]['title']), ('pet/', None, lambda l: GM.PET[l]['title']), ('cat-names/', 'kishi', lambda l: NM.T[l]['title']), ('cat-age/', 'la_age0', lambda l: GM.AGE[l]['title'])]
 def games(l, up, skip=''):
@@ -84,6 +84,7 @@ for l in LANGS:
 APP = lambda t, l, ty='VideoGame', cat='Game': [{'@context': 'https://schema.org', '@type': ty, 'name': t['title'], 'description': t['desc'], 'inLanguage': UI[l]['lang'], 'applicationCategory': cat, 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': 0, 'priceCurrency': 'USD'}, **({'gamePlatform': 'Web browser'} if ty == 'VideoGame' else {})}]
 def faq(items): return ''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in items)
 def two(up, l, a, b): return talk(up, 'l', P.T[l]['liya'], a) + talk(up, 'a', P.T[l]['alisa'], b)
+CHK = ('alisa', 'liya', 'cat', 'to', 'you', 'need', 'fr', 'open', 'replay', 'msg', 'seas', 'cardtx', 'rec', 'stop', 'recing', 'got', 'nothing', 'tunetx', 'friendt', 'copied')
 SIGHTS = {m[0][3:]: (float(m[1]), float(m[2])) for m in re.findall(r'\["(lm_\w+)","[^"]*","\w+",(-?[\d.]+),(-?[\d.]+),', open(f'{C}/world.js', encoding='utf-8').read())}
 for l in LANGS:
     U, up, b = UI[l], '../' * (1 + PRE[l].count('/')), 'zh' if l == 'zh-hans' else l; act = 'play' if l[:2] == 'zh' else 'home'; every = lambda p: {x: p for x in LANGS}
@@ -102,18 +103,21 @@ for l in LANGS:
     made.append(page(ROOT, 'where/', T['title'], T['desc'], main, l, every('where/'), APP(T, l), og=ogp(f'where-{l}'), typ='website', active=act, play=True, wide=' class="g wide2"',
                      scripts=data({**{k: T[k] for k in ('no', 'prac', 'left', 'cont', 'pick', 'go', 'none', 'km', 'dirs', 'l0', 'a0', 'l', 'a', 'h2', 'h4', 'near', 'win', 'lwin', 'lose', 'alose', 'map', 'copied', 'next', 'cd', 'again', 'shtx')}, 'ctry': ctry, 'places': places, 'up': up, 'lang': U['lang'], 'tab': 'as' if l != 'en' else 'eu'}) + js(up, 'confetti', 'land', 'where')))
     T = CH.T[l]
-    ck = ''.join(f'<button type="button" data-s="{k}" aria-pressed="{"true" if k == "hbd" else "false"}">{esc(T["songs"][k])}</button>' for k in CH.ORDER)
+    ck = ''.join(f'<button type="button" data-s="{k}" aria-pressed="{"true" if k == "hbd" else "false"}">{esc(T["songs"][k])}</button>' for k in CH.order(l))
     main = f'''<h1>{esc(T['h1'])}</h1><p class="lead">{esc(T['lead'])}</p>
-<div id="home"><div class="stage" id="stage"><div id="cats"></div></div></div><div class="acts" style="margin:12px 0 0"><button class="btn hot" id="rstop" hidden>■ {esc(T['stop'])}</button></div><p class="hintk">{esc(T['hint'])}<br>{esc(T['quiet'])}</p>
-<h2>{esc(T['pick'])}</h2><div class="songs" id="songs">{''.join(f'<button type="button" data-s="{k}" aria-pressed="false">{esc(T["songs"][k])}</button>' for k in CH.ORDER)}</div>
-{two(up, l, T['l'], T['a'])}
-<section class="box2 mail" id="make"><div><h2>{esc(T['ch'])}</h2><p>{esc(T['cp'])}</p><div class="fld"><div><label>{esc(T['cs'])}</label><div class="chips" id="ck">{ck}</div></div><label>{esc(T['ct'])}<input type="text" id="cto" maxlength="20" autocomplete="off"></label><label>{esc(T['cm'])}<input type="text" id="cm" maxlength="60" autocomplete="off" placeholder="{esc(T['msg']['hbd'])}"></label><label>{esc(T['cf'])}<input type="text" id="cfr" maxlength="20" autocomplete="off"></label></div><div class="acts"><button class="btn go" id="csend">{esc(T['send'])}</button><button class="btn" id="cview">{esc(T['view'])}</button></div><p class="mt">{esc(T['privacy'])}</p></div></section>
+<div id="home"><div class="stage" id="stage"><div id="cats"></div></div></div><div class="acts" style="margin:14px 0 0"><button class="btn hot" id="rstop" hidden>■ {esc(T['stop'])}</button><button class="btn go big" id="mkgo">{esc(T['cta'])}</button></div><p class="hintk">{esc(T['hint'])}<br>{esc(T['quiet'])}</p>
+<h2>{esc(T['pick'])}</h2><div class="songs" id="songs">{''.join(f'<button type="button" data-s="{k}" aria-pressed="false">{esc(T["songs"][k])}</button>' for k in CH.order(l))}</div>
+{talk(up, 'l', P.T[l]['liya'], T['l']).replace('<p>', '<p id="tl">')}{talk(up, 'a', P.T[l]['alisa'], T['a']).replace('<p>', '<p id="ta">')}
+<section class="box2 mail" id="make"><div><h2 id="mkh">{esc(T['ch'])}</h2><p id="mkp">{esc(T['cp'])}</p><div class="fld"><div><label>{esc(T['cs'])}</label><div class="chips" id="ck">{ck}</div></div><label>{esc(T['ct'])}<input type="text" id="cto" maxlength="20" autocomplete="off"></label><label>{esc(T['cm'])}<input type="text" id="cm" maxlength="60" autocomplete="off" placeholder="{esc(T['msg']['hbd'])}"></label><label>{esc(T['cf'])}<input type="text" id="cfr" maxlength="20" autocomplete="off"></label></div><div class="acts"><button class="btn go" id="csend">{esc(T['send'])}</button><button class="btn" id="cview">{esc(T['view'])}</button></div><p class="mt">{esc(T['privacy'])}</p></div></section>
 <section class="box2" id="mybox"><h2>{esc(T['mine'])}</h2><p>{esc(T['minep'])}</p><div class="acts"><button class="btn" id="rec">{esc(T['rec'])}</button></div><p id="rn" role="status" style="text-align:center;margin-top:10px"></p><div class="acts" id="mine" hidden><button class="btn" id="hear">{esc(T['hear'])}</button><button class="btn go" id="sendt">{esc(T['sendt'])}</button></div></section>
 <div class="env" id="env" hidden role="dialog" aria-modal="true" aria-labelledby="eto"><div class="in2"><h2 id="eto"></h2><p class="ef" id="efr"></p><svg class="ltr" viewBox="0 0 300 200" aria-hidden="true"><rect x="5" y="5" width="290" height="190" rx="18" fill="#fffdf6" stroke="#5a3226" stroke-width="7"/><path d="M12 18l138 100L288 18" fill="none" stroke="#5a3226" stroke-width="7" stroke-linejoin="round"/><circle cx="150" cy="118" r="34" fill="#c23f32" stroke="#5a3226" stroke-width="6"/><path d="M150 138c-14 0-18-10-10-17 6-6 14-6 20 0 8 7 4 17-10 17zM131 113a5 6 0 1 1 .1 0zM143 102a5 6 0 1 1 .1 0zM157 102a5 6 0 1 1 .1 0zM169 113a5 6 0 1 1 .1 0z" fill="#fff"/></svg><div id="estage"></div><p class="ms" id="emsg" role="status"></p><div class="acts"><button class="btn go big" id="eopen">{esc(T['open'])}</button><button class="btn" id="emk" hidden>{esc(T['mk'])}</button><button class="btn" id="ecl" hidden>{esc(T['close'])}</button></div><p class="hintk">{esc(T['quiet'])}</p></div></div>
 <section class="why"><h2>{esc(T['how'])}</h2>{''.join(f'<p>{esc(x)}</p>' for x in T['hows'])}</section>
 <h2>{esc(U['more'])}</h2>{games(l, up, 'choir/')}'''
     made.append(page(ROOT, 'choir/', T['title'], T['desc'], main, l, every('choir/'), APP(T, l), og=ogp(f'choir-{l}'), typ='website', active=act, play=True, wide=' class="g"',
-                     scripts=data({k: T[k] for k in ('alisa', 'liya', 'cat', 'to', 'you', 'need', 'fr', 'open', 'replay', 'msg', 'cardtx', 'rec', 'stop', 'recing', 'got', 'nothing', 'tunetx', 'friendt', 'copied')}) + js(up, 'confetti', 'choir')))
+                     scripts=data({k: T[k] for k in CHK}) + js(up, 'confetti', 'choir')))
+    # 卡片連結開這一頁：內容一樣，只有預覽圖和標題不同。不給搜尋引擎收
+    page(ROOT, 'choir/card/', T['card'][0], T['card'][1], main.replace(f'src="{up}', f'src="{up}../').replace(f'href="{up}', f'href="{up}../'), l, every('choir/card/'), robots='noindex,follow', og=ogp(f'choir-card-{l}'), typ='website', active=act, play=True, wide=' class="g"',
+         scripts=data({**{k: T[k] for k in CHK}, 'root': '../'}) + js(up + '../', 'confetti', 'choir'))
     T, i = EA.T[l], EA.IDX[b]
     def item(r):
         n, d = col(r, 4 + i * 2, l), col(r, 5 + i * 2, l); v = int(r[3]); lab = (T['vp'] if r[2] == 'p' else T['vd'])[v]; key = ' '.join([n, r[4], r[6], r[0]])
